@@ -9,32 +9,101 @@
   "subtitulosBanda": true,
   "transiciones": "barrido",
   "reemplazosSubtitulos": [
-    { "de": "grupo be", "a": "grupo B" }
+    {
+      "de": "grupo be",
+      "a": "grupo B"
+    }
   ],
   "escenas": [
-    { "id": "gancho", "tipo": "animada", "componente": "kefir/gancho",
-      "narracion": "Estos granitos blancos parecen pedacitos de coliflor… pero fabrican una bebida viva con hasta cincuenta cepas distintas de bacterias y levaduras que ayudan a bajar la inflamación desde adentro." },
-    { "id": "nace", "tipo": "animada", "componente": "kefir/nace", "transicion": "corte",
-      "narracion": "Así nace el kéfir, y adentro pasa algo fascinante." },
-    { "id": "nodulo", "tipo": "animada", "componente": "kefir/nodulo", "transicion": "corte",
-      "narracion": "Esos nódulos no son cereales: son una comunidad viva unida en una matriz natural llamada kefiran." },
-    { "id": "equipo", "tipo": "animada", "componente": "kefir/equipo", "transicion": "corte",
-      "narracion": "Mientras fermentan durante veinticuatro horas, las bacterias y levaduras trabajan en equipo, fabrican vitaminas del grupo be y predigieren parte de la lactosa." },
-    { "id": "lactosa", "tipo": "animada", "componente": "kefir/lactosa", "transicion": "zoom",
-      "narracion": "Por eso mucha gente a la que le cae pesada la leche común, tolera el kéfir sin problemas." },
-    { "id": "pregunta", "tipo": "animada", "componente": "kefir/pregunta", "transicion": "barrido",
-      "narracion": "¿Y qué pasa en tu cuerpo cuando sumás fermentos vivos todos los días?" },
-    { "id": "stanford", "tipo": "animada", "componente": "kefir/stanford", "transicion": "barrido",
-      "narracion": "En un ensayo clínico de la Universidad de Stanford, durante diez semanas dieron una dieta rica en fermentos como el kéfir y el yogur natural." },
-    { "id": "resultado", "tipo": "animada", "componente": "kefir/resultado", "transicion": "corte",
-      "narracion": "El resultado sorprendió a todos: no solo subió la diversidad de bacterias buenas en el intestino, sino que bajaron diecinueve marcadores de inflamación en sangre al mismo tiempo." },
-    { "id": "trampa", "tipo": "animada", "componente": "kefir/trampa", "transicion": "barrido",
-      "narracion": "Pero ojo con la trampa del supermercado: muchas bebidas comerciales se pasteurizan después de fermentar, y ese calor mata los probióticos vivos, o vienen cargadas de azúcar." },
-    { "id": "reales", "tipo": "animada", "componente": "kefir/reales", "transicion": "corte",
-      "narracion": "Por eso conviene elegir fermentos reales sin pasteurizar, combinando yogur natural con kéfir vivo… que además existe en versión de agua si evitás los lácteos." },
-    { "id": "cierre", "tipo": "animada", "componente": "kefir/cierre", "transicion": "barrido",
-      "narracion": "¿Ya probaste kéfir alguna vez o querés aprender a sumarlo en casa? Guardá este video" },
-    { "id": "redes", "tipo": "animada", "componente": "kefir/redes", "transicion": "zoom",
-      "narracion": "y seguinos en Nutrir Salta." }
+    {
+      "id": "gancho",
+      "tipo": "animada",
+      "componente": "kefir/gancho",
+      "narracion": "Estos granitos blancos parecen pedacitos de coliflor… pero fabrican una bebida viva con hasta cincuenta cepas distintas de bacterias y levaduras que ayudan a bajar la inflamación desde adentro."
+    },
+    {
+      "id": "nace",
+      "tipo": "animada",
+      "componente": "kefir/nace",
+      "transicion": "corte",
+      "narracion": "Así nace el kéfir, y adentro pasa algo fascinante."
+    },
+    {
+      "id": "nodulo",
+      "tipo": "animada",
+      "componente": "kefir/nodulo",
+      "transicion": "corte",
+      "narracion": "Esos nódulos no son cereales: son una comunidad viva unida en una matriz natural llamada kefiran."
+    },
+    {
+      "id": "equipo",
+      "tipo": "animada",
+      "componente": "kefir/equipo",
+      "transicion": "corte",
+      "narracion": "Mientras fermentan durante veinticuatro horas, las bacterias y levaduras trabajan en equipo, fabrican vitaminas del grupo be y predigieren parte de la lactosa."
+    },
+    {
+      "id": "lactosa",
+      "tipo": "animada",
+      "componente": "kefir/lactosa",
+      "transicion": "zoom",
+      "narracion": "Por eso mucha gente a la que le cae pesada la leche común, tolera el kéfir sin problemas."
+    },
+    {
+      "id": "pregunta",
+      "tipo": "animada",
+      "componente": "kefir/pregunta",
+      "transicion": "barrido",
+      "narracion": "¿Y qué pasa en tu cuerpo cuando sumás fermentos vivos todos los días?"
+    },
+    {
+      "id": "stanford",
+      "tipo": "animada",
+      "componente": "kefir/stanford",
+      "transicion": "barrido",
+      "narracion": "En un ensayo clínico de la Universidad de Stanford, durante diez semanas dieron una dieta rica en fermentos como el kéfir y el yogur natural."
+    },
+    {
+      "id": "resultado",
+      "tipo": "animada",
+      "componente": "kefir/resultado",
+      "transicion": "corte",
+      "narracion": "El resultado sorprendió a todos: no solo subió la diversidad de bacterias buenas en el intestino, sino que bajaron diecinueve marcadores de inflamación en sangre al mismo tiempo."
+    },
+    {
+      "id": "trampa",
+      "tipo": "animada",
+      "componente": "kefir/trampa",
+      "transicion": "barrido",
+      "narracion": "Pero ojo con la trampa del supermercado: muchas bebidas comerciales se pasteurizan después de fermentar, y ese calor mata los probióticos vivos, o vienen cargadas de azúcar."
+    },
+    {
+      "id": "reales",
+      "tipo": "animada",
+      "componente": "kefir/reales",
+      "transicion": "corte",
+      "narracion": "Por eso conviene elegir fermentos reales sin pasteurizar, combinando yogur natural con kéfir vivo… que además existe en versión de agua si evitás los lácteos."
+    },
+    {
+      "id": "cierre",
+      "tipo": "animada",
+      "componente": "kefir/cierre",
+      "transicion": "barrido",
+      "narracion": "¿Ya probaste kéfir alguna vez o querés aprender a sumarlo en casa? Guardá este video"
+    },
+    {
+      "id": "redes",
+      "tipo": "animada",
+      "componente": "kefir/redes",
+      "transicion": "zoom",
+      "subtitulos": "ocultos",
+      "narracion": "y seguinos en Nutrir Salta."
+    }
+  ],
+  "pausas": [
+    {
+      "enSeg": 96.8,
+      "duracionSeg": 3.6
+    }
   ]
 }

@@ -24,6 +24,7 @@ import { ESCENAS_SERIE333 } from "./serie333/escenas";
 import { ESCENAS_PRENSADO } from "./prensado/escenas";
 import { ESCENAS_GOTAS } from "./gotas/escenas";
 import { ESCENAS_HONGOS } from "./hongos/escenas";
+import { ESCENAS_KEFIR } from "./kefir/escenas";
 
 const REGISTRO: Record<string, React.FC<{ escena: EscenaAnimada }>> = {
   ...ESCENAS_OJOS_ROJOS,
@@ -49,6 +50,7 @@ const REGISTRO: Record<string, React.FC<{ escena: EscenaAnimada }>> = {
   ...ESCENAS_PRENSADO,
   ...ESCENAS_GOTAS,
   ...ESCENAS_HONGOS,
+  ...ESCENAS_KEFIR,
 };
 
 export const EscenaEspecial: React.FC<{ escena: EscenaAnimada }> = ({ escena }) => {

@@ -116,7 +116,7 @@ export const CierreNutrir: React.FC<{ titulo?: string; lineas?: string[]; desde?
     <AbsoluteFill style={{ background: `radial-gradient(circle at 50% 40%, #FFFDF6 0%, ${NUTRIR.marfil} 52%, ${NUTRIR.marfilOscuro} 100%)` }}>
       {/* hojas de esquina */}
       <svg width={1080} height={1920} style={{ position: "absolute", inset: 0, opacity: 0.9 * e }}>
-        {[[-20, 330, 30, NUTRIR.oliva], [60, 250, 70, NUTRIR.bosque], [1100, 1560, 210, NUTRIR.oliva], [1010, 1650, 250, NUTRIR.bosque]].map(([x, y, r, c], i) => (
+        {[[-20, 330, 30, NUTRIR.oliva], [60, 250, 70, NUTRIR.bosque], [1100, 1700, 200, NUTRIR.oliva], [1060, 1800, 230, NUTRIR.bosque]].map(([x, y, r, c], i) => (
           <path key={i} transform={`translate(${x} ${y}) rotate(${(r as number) + Math.sin((f + i * 20) / 30) * 3})`} d="M 0 0 C 60 -70 170 -70 230 0 C 170 60 60 60 0 0 Z" fill={c as string} opacity={0.5} />
         ))}
       </svg>

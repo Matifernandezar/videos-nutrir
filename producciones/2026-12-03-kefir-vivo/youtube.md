@@ -2,8 +2,10 @@
 
 > Borrador para subir a mano. No se publica automáticamente. Títulos y kit SEO del prompt del usuario (ajustes marcados ⚠).
 
-## Títulos
-- **Reels / TikTok:** Parecen pedacitos de coliflor… pero meten hasta 50 ESPECIES VIVAS a tu intestino 🥛✨
+## Título
+Parecen pedacitos de coliflor… pero meten hasta 50 ESPECIES VIVAS a tu intestino 🥛✨
+
+Alternativas:
 - **YouTube Shorts:** La trampa de los «fermentos» del súper (y qué pasa en tu cuerpo con el KÉFIR vivo) 🧬🌿
 - **Alternativa:** El poder oculto del KÉFIR vivo: por qué baja la inflamación (Estudio de Stanford) 👀🥛
   ⚠ Lo medido en Stanford fue una dieta rica en fermentados (yogur, kéfir y otros), no el kéfir solo: «por qué **ayuda a bajar** la inflamación» es más fiel.

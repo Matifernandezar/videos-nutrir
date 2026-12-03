@@ -21,3 +21,4 @@ export * from "./rebote";
 export * from "./hongos";
 export * from "./neuro";
 export * from "./pausa";
+export * from "./despensa";

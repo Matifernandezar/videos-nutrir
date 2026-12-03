@@ -15,6 +15,7 @@ import { PruebaCara } from "./personajes/ella/PruebaCara";
 import { HojaExpresionesElla, HojaModeloElla } from "./personajes/ella/HojaModelo";
 import { HojaArtePrensado } from "./especiales/prensado/HojaArte";
 import { HojaArteGotas } from "./especiales/gotas/HojaArte";
+import { DURACION_HOJA_MARCA, HojaMarca } from "./especiales/nutrir/HojaMarca";
 
 // VideoNutricion recibe cada video con --props=producciones/<carpeta>/.build/props.json
 // (lo hacen los scripts `npm run studio` y `npm run render`). Sin props muestra la demo.
@@ -32,10 +33,11 @@ export const RemotionRoot: React.FC = () => {
         calculateMetadata={calcularMetadatos}
       />
       <Composition id="PruebaRender" component={PruebaRender} width={1080} height={1920} fps={30} durationInFrames={90} />
+      <Composition id="Nutrir-Marca" component={HojaMarca} width={1080} height={1920} fps={30} durationInFrames={DURACION_HOJA_MARCA} />
       <Folder name="Referencias">
         <Composition id="Lupe-Poses" component={HojaDePoses} width={1080} height={1920} fps={30} durationInFrames={120} />
-        <Composition id="OjosRojos-Personajes" component={HojaPersonajes} width={1080} height={1920} fps={30} durationInFrames={60} />
-        <Composition id="OjosRojos-Esquemas" component={HojaEsquemas} width={1080} height={1920} fps={30} durationInFrames={60} />
+        <Composition id="Personajes-Hoja" component={HojaPersonajes} width={1080} height={1920} fps={30} durationInFrames={60} />
+        <Composition id="Ojo-Esquemas" component={HojaEsquemas} width={1080} height={1920} fps={30} durationInFrames={60} />
         <Composition id="Kit-Demo" component={DemoKit} width={1080} height={1920} fps={30} durationInFrames={510} />
         <Composition id="Personaje-Ella" component={HojaModeloElla} width={1080} height={1920} fps={30} durationInFrames={60} />
         <Composition id="Ella-Anterior" component={RetratoElla} width={1080} height={1920} fps={30} durationInFrames={60} />

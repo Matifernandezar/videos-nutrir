@@ -152,7 +152,7 @@ export const Tachado: React.FC<{ desde: number; ancho: number; alto: number; col
 };
 
 // ---------- texto que entra palabra por palabra (títulos, frases clave) ----------
-export const TextoPorPalabras: React.FC<{ texto: string; desde: number; paso?: number; tamano?: number; color?: string; acento?: string; peso?: number; fuente?: string; ancho?: number; alinear?: "center" | "left" }> = ({ texto, desde, paso = 4, tamano = 56, color = COLOR.tinta, acento = COLOR.acento, peso = 900, fuente, ancho = 900, alinear = "center" }) => {
+export const TextoPorPalabras: React.FC<{ texto: string; desde: number; paso?: number; tamano?: number; color?: string; acento?: string; peso?: number; fuente?: string; ancho?: number; alinear?: "center" | "left" }> = ({ texto, desde, paso = 4, tamano = 56, color = COLOR.tintaClara, acento = COLOR.acento, peso = 900, fuente, ancho = 900, alinear = "center" }) => {
   const f = useCurrentFrame();
   // *palabra* = destacada con el color de acento
   const palabras = texto.split(" ").map((p) => ({ txt: p.replace(/\*/g, ""), destacada: /^\*.*\*[^\p{L}]*$/u.test(p) }));

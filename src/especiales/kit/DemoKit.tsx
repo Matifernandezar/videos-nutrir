@@ -59,7 +59,7 @@ const Graficos: React.FC = () => {
   const f = useCurrentFrame();
   return (
     <FondoPanel acento="182,242,62">
-      <div style={{ position: "absolute", left: 0, right: 0, top: 210, textAlign: "center", fontFamily: FUENTE_TEXTO, fontWeight: 900, fontSize: 60, color: COLOR.tinta, opacity: tramoK(f, 0, 10) }}>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 210, textAlign: "center", fontFamily: FUENTE_TEXTO, fontWeight: 900, fontSize: 60, color: COLOR.tintaClara, opacity: tramoK(f, 0, 10) }}>
         Horas de sueño: <Contador valor={7.5} desde={6} decimales={1} sufijo=" h" estilo={{ color: COLOR.lima }} />
       </div>
       <BarraDato etiqueta="Atención" valor={0.82} texto="82 %" desde={14} color={COLOR.celeste} x={110} y={340} ancho={860} />

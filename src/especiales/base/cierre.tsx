@@ -30,7 +30,7 @@ export const CierreRedes: React.FC<{ titulo?: string; personaje?: boolean }> = (
         </div>
         <TextoDestacado texto={titulo} tamano={62} acento="ambar" color={COLOR.primario} anchoMax={900} desde={10} />
       </div>
-      <div style={{ position: "absolute", left: 110, width: 760, top: 1010, display: "flex", flexDirection: "column", gap: 24 }}>
+      <div style={{ position: "absolute", left: 160, width: 760, top: 1010, display: "flex", flexDirection: "column", gap: 24 }}>
         {REDES.map((r, i) => {
           const e = tramoK(f, 16 + i * 5, 28 + i * 5, CURVA.sale);
           return (

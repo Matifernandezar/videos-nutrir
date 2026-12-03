@@ -4,6 +4,10 @@ import { AbsoluteFill, Sequence, interpolate, useCurrentFrame, useVideoConfig } 
 import { COLOR } from "../marca/tema";
 import { FUENTE_TEXTO } from "../marca/fuentes";
 
+// Colores de los subtítulos (por marca). Sin paleta: los de Plato Lógico.
+export type PaletaSubtitulos = { activa: string; tinta: string; borde: string; banda: string };
+const PALETA_BASE: PaletaSubtitulos = { activa: COLOR.lima, tinta: COLOR.tinta, borde: "rgba(6,10,20,0.92)", banda: "rgba(6,10,20,0.62)" };
+
 export type PaginaSubtitulo = {
   desdeMs: number;
   hastaMs: number;
@@ -47,7 +51,7 @@ export const paginarSubtitulos = (subs: Caption[], maxCaracteres = MAX_CARACTERE
   });
 };
 
-const Pagina: React.FC<{ pagina: PaginaSubtitulo; tamano: number; anchoMax: number; banda?: boolean }> = ({ pagina, tamano, anchoMax, banda }) => {
+const Pagina: React.FC<{ pagina: PaginaSubtitulo; tamano: number; anchoMax: number; banda?: boolean; paleta: PaletaSubtitulos }> = ({ pagina, tamano, anchoMax, banda, paleta }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const ms = pagina.desdeMs + (frame / fps) * 1000;
@@ -66,7 +70,7 @@ const Pagina: React.FC<{ pagina: PaginaSubtitulo; tamano: number; anchoMax: numb
         fontSize: tamano,
         lineHeight: 1.18,
         textAlign: "center",
-        ...(banda ? { padding: `${tamano * 0.14}px ${tamano * 0.42}px`, borderRadius: tamano * 0.3, background: "rgba(6,10,20,0.62)" } : null),
+        ...(banda ? { padding: `${tamano * 0.14}px ${tamano * 0.42}px`, borderRadius: tamano * 0.3, background: paleta.banda } : null),
       }}
     >
       {pagina.palabras.map((p, i) => {
@@ -78,9 +82,9 @@ const Pagina: React.FC<{ pagina: PaginaSubtitulo; tamano: number; anchoMax: numb
           <span
             key={i}
             style={{
-              color: activa ? COLOR.lima : COLOR.tinta,
+              color: activa ? paleta.activa : paleta.tinta,
               opacity: dicha ? 1 : 0.92,
-              WebkitTextStroke: `${tamano * 0.16}px rgba(6,10,20,0.92)`,
+              WebkitTextStroke: `${tamano * 0.16}px ${paleta.borde}`,
               paintOrder: "stroke fill",
               textShadow: "0 6px 18px rgba(0,0,0,0.6)",
               scale: activa ? "1.06" : "1",
@@ -101,12 +105,14 @@ export const Subtitulos: React.FC<{
   tamano?: number;
   anchoMax?: number;
   banda?: boolean; // banda oscura semitransparente detrás del texto (máx. 4 palabras por línea)
+  paleta?: PaletaSubtitulos;
 }> = ({
   subtitulos,
   centroY,
   tamano = 66,
   anchoMax = 880,
   banda = false,
+  paleta = PALETA_BASE,
 }) => {
   const { fps } = useVideoConfig();
   const paginas = useMemo(() => paginarSubtitulos(subtitulos, MAX_CARACTERES, banda ? 4 : MAX_PALABRAS), [subtitulos, banda]);
@@ -128,7 +134,7 @@ export const Subtitulos: React.FC<{
                 justifyContent: "center",
               }}
             >
-              <Pagina pagina={p} tamano={tamano} anchoMax={anchoMax} banda={banda} />
+              <Pagina pagina={p} tamano={tamano} anchoMax={anchoMax} banda={banda} paleta={paleta} />
             </div>
           </Sequence>
         );

@@ -17,6 +17,10 @@ import { CURVA, tramoK } from "../especiales/kit/animacion";
 import type { Caption } from "@remotion/captions";
 import { normalizar } from "./texto";
 import { MarcaDeAgua } from "../componentes/MarcaDeAgua";
+import { MarcaDeAguaNutrir, NUTRIR } from "../marca/nutrir";
+import type { PaletaSubtitulos } from "../componentes/Subtitulos";
+
+const SUBTITULOS_NUTRIR: PaletaSubtitulos = { activa: NUTRIR.ocre, tinta: NUTRIR.marfil, borde: "rgba(20,31,14,0.94)", banda: "rgba(24,38,18,0.7)" };
 import { Acabado } from "../especiales/kit/ambiente";
 
 // Transiciones entre escenas: la escena que sale y la que entra hacen el mismo movimiento (salida rápida + entrada que frena),
@@ -112,7 +116,7 @@ const aplicarReemplazos = (subs: Caption[], reemplazos: { de: string; a: string 
   return salida;
 };
 
-export const VideoNutricion: React.FC<VideoProps> = ({ escenas, sincronia, audio, mostrarSubtitulos = true, mostrarGuias = false, reemplazosSubtitulos, segmentosAudio, marcaDeAgua, acabado, subtitulosBanda, modoUnificado, transiciones }) => {
+export const VideoNutricion: React.FC<VideoProps> = ({ escenas, sincronia, audio, mostrarSubtitulos = true, mostrarGuias = false, reemplazosSubtitulos, segmentosAudio, marcaDeAgua, marca, acabado, subtitulosBanda, modoUnificado, transiciones }) => {
   const general: Transicion | null = transiciones === true ? "barrido" : transiciones ? transiciones : null;
   const entradaDe = (i: number): Transicion => (i <= 0 || i >= escenas.length ? "corte" : (escenas[i].transicion ?? general ?? "corte"));
   const { fps } = useVideoConfig();
@@ -129,7 +133,7 @@ export const VideoNutricion: React.FC<VideoProps> = ({ escenas, sincronia, audio
   };
 
   return (
-    <AbsoluteFill style={{ backgroundColor: COLOR.fondo }}>
+    <AbsoluteFill style={{ backgroundColor: marca === "nutrir" ? NUTRIR.noche : COLOR.fondo }}>
       <ModoUnificado.Provider value={Boolean(modoUnificado)}>
       <ProveedorNarracion subtitulos={linea.subtitulos}>
         {escenas.map((e: Escena, i: number) => {
@@ -167,9 +171,9 @@ export const VideoNutricion: React.FC<VideoProps> = ({ escenas, sincronia, audio
           : null}
       {acabado ? <Acabado vineta={typeof acabado === "object" ? acabado.vineta : 0.42} grano={typeof acabado === "object" ? acabado.grano : 0.09} /> : null}
       {mostrarSubtitulos ? (
-        <Subtitulos subtitulos={subtitulosPantalla} centroY={ySubtitulo} tamano={d.tamSubtitulo} anchoMax={d.anchoSubtitulo} banda={subtitulosBanda} />
+        <Subtitulos subtitulos={subtitulosPantalla} centroY={ySubtitulo} tamano={d.tamSubtitulo} anchoMax={d.anchoSubtitulo} banda={subtitulosBanda} paleta={marca === "nutrir" ? SUBTITULOS_NUTRIR : undefined} />
       ) : null}
-      {marcaDeAgua ? <MarcaDeAgua /> : null}
+      {marcaDeAgua ? marca === "nutrir" ? <MarcaDeAguaNutrir /> : <MarcaDeAgua /> : null}
       {mostrarGuias ? <Guias /> : null}
     </AbsoluteFill>
   );

@@ -12,10 +12,7 @@ todavía lo utiliza. Este trabajo solo modifica composiciones de referencia.
 - `Ella-Cara`: prueba anterior de cabeza; admite `{"grilla":true}`.
 - `Ella-Anterior`: referencia del personaje antiguo.
 
-Las imágenes para la primera aprobación están en
-`producciones/2026-11-12-ella-revision/`. Se espera el OK del usuario antes
-de preparar el clip de 10–12 segundos y de integrar el personaje al video.
-No se generó narración nueva ni se modificó el guion.
+Las imágenes de referencia (modelo, expresiones, poses) están en `referencias/`.
 
 ## Uso
 

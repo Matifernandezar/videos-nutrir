@@ -21,6 +21,8 @@ fs.mkdirSync(path.join(dir, "qa"), { recursive: true });
 for (const f of ["guion.md", "fuentes.md", "youtube.md"]) {
   fs.copyFileSync(path.join(plantilla, f), path.join(dir, f));
 }
+// Biblioteca de efectos de sonido (todos los `Sfx` del kit buscan sus .wav en recursos/sfx/).
+fs.cpSync(path.join(plantilla, "recursos", "sfx"), path.join(dir, "recursos", "sfx"), { recursive: true });
 const video = leerJSON(path.join(plantilla, "video.json"));
 video.id = nombre;
 video.formato = opciones.largo ? "largo" : "short";

@@ -1,4 +1,4 @@
-// Arte de la miniserie "Matute: once días sin dormir" (Plato Lógico).
+// Arte del mundo de Matute (living, cocina, calle, objetos y efectos de la serie original).
 // Matute es el protagonista de siempre (personaje "hijo"): adulto, pelo corto, barba de días, campera violeta.
 import React from "react";
 import { random, useCurrentFrame } from "remotion";
@@ -6,15 +6,17 @@ import { Insignia } from "../../componentes/Insignia";
 import { Pared, Polvo, Resplandor } from "../kit";
 import { FUENTE_TEXTO } from "../../marca/fuentes";
 
+import { COLOR, MARCA } from "../../marca/tema";
 export const M = {
-  lima: "#B6F23E",
-  turquesa: "#2FBF9B",
-  celeste: "#4DD4EC",
-  violeta: "#9B8AFB",
-  ambar: "#FFC53D",
-  coral: "#FF5E5B",
-  tinta: "#F4F7FB",
-  fondo: "#0A1220",
+  // Paleta del mundo de Matute = tokens de la marca (src/marca/tema.ts). `tinta` es texto claro sobre oscuro.
+  lima: COLOR.lima,
+  turquesa: COLOR.turquesa,
+  celeste: COLOR.celeste,
+  violeta: COLOR.violeta,
+  ambar: COLOR.ambar,
+  coral: COLOR.coral,
+  tinta: COLOR.tintaClara,
+  fondo: COLOR.pausa,
   piel: "#D9A07A",
 };
 
@@ -106,12 +108,11 @@ export const Ventana: React.FC<{ x: number; y: number; amanecer: number }> = ({ 
 );
 
 export const Poster: React.FC<{ x: number; y: number }> = ({ x, y }) => (
-  <div style={{ position: "absolute", left: x, top: y, width: 230, height: 300, borderRadius: 10, background: "#16233A", border: "10px solid #4A6286", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 18, rotate: "-2deg" }}>
+  <div style={{ position: "absolute", left: x, top: y, width: 230, height: 300, borderRadius: 10, background: COLOR.fondo, border: "10px solid #8A6A3E", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 18, rotate: "-2deg" }}>
     <div style={{ scale: "0.7" }}>
       <Insignia tamano={28} />
     </div>
-    <div style={{ fontFamily: FUENTE_TEXTO, fontWeight: 800, fontSize: 22, color: M.tinta, textAlign: "center", lineHeight: 1.2 }}>la ciencia de
-      <br />lo cotidiano</div>
+    <div style={{ fontFamily: FUENTE_TEXTO, fontWeight: 800, fontSize: 22, color: COLOR.tinta, textAlign: "center", lineHeight: 1.2 }}>{MARCA.ciudad}</div>
   </div>
 );
 
@@ -224,8 +225,8 @@ export const Vaso: React.FC<{ rotacion?: number; roto?: number }> = ({ rotacion 
 // ---------- pausa de explicación: marco de "pausa" sobre la imagen congelada ----------
 export const MarcoPausa: React.FC<{ opacidad: number }> = ({ opacidad }) => (
   <div style={{ position: "absolute", inset: 0, opacity: opacidad, pointerEvents: "none" }}>
-    <div style={{ position: "absolute", inset: 0, background: "rgba(10,18,40,0.35)" }} />
-    <div style={{ position: "absolute", right: 60, top: 60, display: "flex", alignItems: "center", gap: 10, padding: "8px 18px", borderRadius: 999, background: "rgba(10,18,32,0.85)", border: `3px solid ${M.celeste}`, fontFamily: FUENTE_TEXTO, fontWeight: 800, fontSize: 28, color: M.tinta }}>
+    <div style={{ position: "absolute", inset: 0, background: "rgba(24,38,18,0.35)" }} />
+    <div style={{ position: "absolute", right: 60, top: 60, display: "flex", alignItems: "center", gap: 10, padding: "8px 18px", borderRadius: 999, background: COLOR.panelFuerte, border: `3px solid ${COLOR.acento}`, fontFamily: FUENTE_TEXTO, fontWeight: 800, fontSize: 28, color: COLOR.tinta }}>
       <span style={{ fontSize: 26 }}>❚❚</span> pausa
     </div>
   </div>

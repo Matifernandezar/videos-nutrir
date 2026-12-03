@@ -1,7 +1,7 @@
 import React, { useMemo } from "react";
 import type { Caption } from "@remotion/captions";
 import { AbsoluteFill, Sequence, interpolate, useCurrentFrame, useVideoConfig } from "remotion";
-import { COLOR } from "../marca/tema";
+import { COLOR, rgb } from "../marca/tema";
 import { FUENTE_TEXTO } from "../marca/fuentes";
 
 export type PaginaSubtitulo = {
@@ -66,7 +66,7 @@ const Pagina: React.FC<{ pagina: PaginaSubtitulo; tamano: number; anchoMax: numb
         fontSize: tamano,
         lineHeight: 1.18,
         textAlign: "center",
-        ...(banda ? { padding: `${tamano * 0.14}px ${tamano * 0.42}px`, borderRadius: tamano * 0.3, background: "rgba(6,10,20,0.62)" } : null),
+        ...(banda ? { padding: `${tamano * 0.14}px ${tamano * 0.42}px`, borderRadius: tamano * 0.3, background: `rgba(${rgb(COLOR.pausa)},0.68)` } : null),
       }}
     >
       {pagina.palabras.map((p, i) => {
@@ -78,9 +78,9 @@ const Pagina: React.FC<{ pagina: PaginaSubtitulo; tamano: number; anchoMax: numb
           <span
             key={i}
             style={{
-              color: activa ? COLOR.lima : COLOR.tinta,
+              color: activa ? COLOR.acento : COLOR.tintaClara,
               opacity: dicha ? 1 : 0.92,
-              WebkitTextStroke: `${tamano * 0.16}px rgba(6,10,20,0.92)`,
+              WebkitTextStroke: `${tamano * 0.16}px rgba(${rgb(COLOR.pausa)},0.92)`,
               paintOrder: "stroke fill",
               textShadow: "0 6px 18px rgba(0,0,0,0.6)",
               scale: activa ? "1.06" : "1",

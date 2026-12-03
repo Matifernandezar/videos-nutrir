@@ -31,7 +31,7 @@ export const Fondo: React.FC<{ acento?: Acento; matiz?: boolean; brillo?: number
         </defs>
         <rect width={width} height={height} fill="url(#puntos)" />
       </svg>
-      <AbsoluteFill style={{ background: "radial-gradient(ellipse 85% 75% at 50% 50%, transparent 55%, rgba(0,0,0,0.5) 100%)" }} />
+      <AbsoluteFill style={{ background: "radial-gradient(ellipse 85% 75% at 50% 50%, transparent 55%, rgba(47,71,34,0.16) 100%)" }} />
     </AbsoluteFill>
   );
 };

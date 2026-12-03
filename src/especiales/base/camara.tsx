@@ -31,7 +31,7 @@ export const Titulo: React.FC<{ texto: string; desde?: number; hasta?: number; a
   if (frame < desde) return null;
   const sale = 1 - tramo(frame, hasta, hasta + 8);
   return (
-    <div style={{ position: "absolute", left: 0, right: 0, top: 0, height: top + tamano * 3.2, opacity: sale, background: "linear-gradient(180deg, rgba(10,18,32,0.9) 0%, rgba(10,18,32,0.55) 70%, rgba(10,18,32,0) 100%)" }}>
+    <div style={{ position: "absolute", left: 0, right: 0, top: 0, height: top + tamano * 3.2, opacity: sale, background: "linear-gradient(180deg, rgba(250,245,232,0.94) 0%, rgba(250,245,232,0.62) 70%, rgba(250,245,232,0) 100%)" }}>
       <div style={{ position: "absolute", left: 80, right: 80, top, display: "flex", justifyContent: "center" }}>
         <TextoDestacado texto={texto} tamano={tamano} desde={desde} acento={acento} anchoMax={920} visibleDesdeInicio={portada} />
       </div>

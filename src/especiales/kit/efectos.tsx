@@ -9,6 +9,7 @@ import { random, useCurrentFrame } from "remotion";
 import { CURVA, limitar, ruido, tramoK } from "./animacion";
 import { FUENTE_TEXTO } from "../../marca/fuentes";
 
+import { COLOR, tintaSobre } from "../../marca/tema";
 type P2 = [number, number];
 
 // ---------- entradas ----------
@@ -52,7 +53,7 @@ export const Aparecer: React.FC<{ desde: number; x?: number; y?: number; tipo?: 
 };
 
 // ---------- estallido de partículas (cuando algo aparece o impacta) ----------
-export const Estallido: React.FC<{ x: number; y: number; desde: number; color?: string; radio?: number; cantidad?: number; duracion?: number; semilla?: string }> = ({ x, y, desde, color = "#B6F23E", radio = 130, cantidad = 12, duracion = 16, semilla = "est" }) => {
+export const Estallido: React.FC<{ x: number; y: number; desde: number; color?: string; radio?: number; cantidad?: number; duracion?: number; semilla?: string }> = ({ x, y, desde, color = COLOR.ambar, radio = 130, cantidad = 12, duracion = 16, semilla = "est" }) => {
   const f = useCurrentFrame();
   const t = (f - desde) / duracion;
   if (t < 0 || t > 1) return null;
@@ -124,7 +125,7 @@ export const Destello: React.FC<{ en: number; color?: string; fuerza?: number; d
 };
 
 // ---------- tachado a mano (una línea o cruz) sobre una caja de ancho × alto ----------
-export const Tachado: React.FC<{ desde: number; ancho: number; alto: number; color?: string; grosor?: number; cruz?: boolean }> = ({ desde, ancho, alto, color = "#FF5E5B", grosor = 12, cruz = true }) => {
+export const Tachado: React.FC<{ desde: number; ancho: number; alto: number; color?: string; grosor?: number; cruz?: boolean }> = ({ desde, ancho, alto, color = COLOR.coral, grosor = 12, cruz = true }) => {
   const f = useCurrentFrame();
   const a = tramoK(f, desde, desde + 8, CURVA.entra);
   const b = tramoK(f, desde + 5, desde + 13, CURVA.entra);
@@ -151,7 +152,7 @@ export const Tachado: React.FC<{ desde: number; ancho: number; alto: number; col
 };
 
 // ---------- texto que entra palabra por palabra (títulos, frases clave) ----------
-export const TextoPorPalabras: React.FC<{ texto: string; desde: number; paso?: number; tamano?: number; color?: string; acento?: string; peso?: number; fuente?: string; ancho?: number; alinear?: "center" | "left" }> = ({ texto, desde, paso = 4, tamano = 56, color = "#F4F7FB", acento = "#B6F23E", peso = 900, fuente, ancho = 900, alinear = "center" }) => {
+export const TextoPorPalabras: React.FC<{ texto: string; desde: number; paso?: number; tamano?: number; color?: string; acento?: string; peso?: number; fuente?: string; ancho?: number; alinear?: "center" | "left" }> = ({ texto, desde, paso = 4, tamano = 56, color = COLOR.tinta, acento = COLOR.acento, peso = 900, fuente, ancho = 900, alinear = "center" }) => {
   const f = useCurrentFrame();
   // *palabra* = destacada con el color de acento
   const palabras = texto.split(" ").map((p) => ({ txt: p.replace(/\*/g, ""), destacada: /^\*.*\*[^\p{L}]*$/u.test(p) }));
@@ -167,7 +168,7 @@ export const TextoPorPalabras: React.FC<{ texto: string; desde: number; paso?: n
 };
 
 // ---------- trayectoria con estela (objeto que viaja de A a B dejando rastro) ----------
-export const Estela: React.FC<{ desde: P2; hasta: P2; inicio: number; duracion?: number; color?: string; tam?: number; altura?: number; children?: React.ReactNode }> = ({ desde, hasta, inicio, duracion = 18, color = "#4DD4EC", tam = 18, altura = 80, children }) => {
+export const Estela: React.FC<{ desde: P2; hasta: P2; inicio: number; duracion?: number; color?: string; tam?: number; altura?: number; children?: React.ReactNode }> = ({ desde, hasta, inicio, duracion = 18, color = COLOR.celeste, tam = 18, altura = 80, children }) => {
   const f = useCurrentFrame();
   const pos = (u: number): P2 => [desde[0] + (hasta[0] - desde[0]) * u, desde[1] + (hasta[1] - desde[1]) * u - Math.sin(Math.PI * u) * altura];
   const u = tramoK(f, inicio, inicio + duracion, CURVA.suave);
@@ -189,7 +190,7 @@ export const Estela: React.FC<{ desde: P2; hasta: P2; inicio: number; duracion?:
 
 // ---------- sello de goma que cae y golpea («MITO ✕», «FALSO», «VERDADERO ✓») ----------
 // Centrado en (x, y). Cae desde grande, golpea en `desde + 5` (ahí van la Sacudida y el sonido) y queda torcido.
-export const Sello: React.FC<{ texto: string; x: number; y: number; desde: number; color?: string; tamano?: number; rot?: number; hasta?: number }> = ({ texto, x, y, desde, color = "#FF5E5B", tamano = 130, rot = -12, hasta }) => {
+export const Sello: React.FC<{ texto: string; x: number; y: number; desde: number; color?: string; tamano?: number; rot?: number; hasta?: number }> = ({ texto, x, y, desde, color = COLOR.coral, tamano = 130, rot = -12, hasta }) => {
   const f = useCurrentFrame();
   if (f < desde) return null;
   const cae = tramoK(f, desde, desde + 5, CURVA.entra);
@@ -197,7 +198,7 @@ export const Sello: React.FC<{ texto: string; x: number; y: number; desde: numbe
   const sale = hasta === undefined ? 1 : 1 - tramoK(f, hasta, hasta + 8, CURVA.sale);
   return (
     <div style={{ position: "absolute", left: x, top: y, translate: "-50% -50%", pointerEvents: "none" }}>
-      <div style={{ scale: String(2.7 - 1.7 * cae + rebote), rotate: `${rot + (1 - cae) * 10}deg`, opacity: Math.min(1, cae * 1.6) * sale, padding: `${tamano * 0.1}px ${tamano * 0.34}px`, borderRadius: tamano * 0.16, border: `${tamano * 0.09}px solid ${color}`, outline: `${tamano * 0.03}px solid ${color}`, outlineOffset: tamano * 0.05, background: "rgba(10,18,32,0.82)", color, fontFamily: FUENTE_TEXTO, fontWeight: 900, fontSize: tamano, letterSpacing: tamano * 0.04, lineHeight: 1.05, whiteSpace: "nowrap", textShadow: `0 0 ${tamano * 0.2}px ${color}88`, boxShadow: `0 ${tamano * 0.12}px ${tamano * 0.4}px rgba(0,0,0,0.6)` }}>
+      <div style={{ scale: String(2.7 - 1.7 * cae + rebote), rotate: `${rot + (1 - cae) * 10}deg`, opacity: Math.min(1, cae * 1.6) * sale, padding: `${tamano * 0.1}px ${tamano * 0.34}px`, borderRadius: tamano * 0.16, border: `${tamano * 0.09}px solid ${color}`, outline: `${tamano * 0.03}px solid ${color}`, outlineOffset: tamano * 0.05, background: "rgba(250,245,232,0.92)", color, fontFamily: FUENTE_TEXTO, fontWeight: 900, fontSize: tamano, letterSpacing: tamano * 0.04, lineHeight: 1.05, whiteSpace: "nowrap", textShadow: `0 0 ${tamano * 0.2}px ${color}88`, boxShadow: `0 ${tamano * 0.12}px ${tamano * 0.4}px rgba(0,0,0,0.6)` }}>
         {texto}
       </div>
     </div>
@@ -206,7 +207,7 @@ export const Sello: React.FC<{ texto: string; x: number; y: number; desde: numbe
 
 // ---------- desdoble: una copia translúcida («fantasma») que se separa del original ----------
 // Va por encima del original ya dibujado: `fantasma` es la copia (mismo dibujo, sin el decorado). `separa` 0..1.
-export const Desdoble: React.FC<{ separa: number; desplazamiento?: P2; color?: string; opacidad?: number; fantasma: React.ReactNode }> = ({ separa, desplazamiento = [150, -170], color = "#4DD4EC", opacidad = 0.6, fantasma }) => {
+export const Desdoble: React.FC<{ separa: number; desplazamiento?: P2; color?: string; opacidad?: number; fantasma: React.ReactNode }> = ({ separa, desplazamiento = [150, -170], color = COLOR.celeste, opacidad = 0.6, fantasma }) => {
   const f = useCurrentFrame();
   if (separa <= 0.01) return null;
   const flota = Math.sin(f / 14) * 10 * separa;
@@ -321,7 +322,7 @@ export const RayoLuz: React.FC<{ desde: P2; hasta: P2; avance?: number; t?: numb
 
 // ---------- globo de diálogo (o de pensamiento) que apunta a quien habla ----------
 // (x, y) = centro del globo; `cola` = punto al que apunta (la boca o la cabeza). Entra con pop en `desde`.
-export const Globo: React.FC<{ x: number; y: number; cola: P2; desde: number; hasta?: number; ancho?: number; color?: string; pensamiento?: boolean; children: React.ReactNode }> = ({ x, y, cola, desde, hasta, ancho = 520, color = "#F4F7FB", pensamiento = false, children }) => {
+export const Globo: React.FC<{ x: number; y: number; cola: P2; desde: number; hasta?: number; ancho?: number; color?: string; pensamiento?: boolean; children: React.ReactNode }> = ({ x, y, cola, desde, hasta, ancho = 520, color = COLOR.fondoAlto, pensamiento = false, children }) => {
   const f = useCurrentFrame();
   if (f < desde) return null;
   const e = estiloEntrada(f, desde, "pop", 12);
@@ -333,12 +334,12 @@ export const Globo: React.FC<{ x: number; y: number; cola: P2; desde: number; ha
     <div style={{ position: "absolute", inset: 0, opacity: (e.opacity as number) * sale, pointerEvents: "none" }}>
       <svg width={1080} height={1920} style={{ position: "absolute", inset: 0, overflow: "visible" }}>
         {pensamiento ? (
-          [0.35, 0.62, 0.85].map((u, i) => <circle key={i} cx={x + (cola[0] - x) * u} cy={y + (cola[1] - y) * u} r={18 - i * 5} fill={color} stroke="rgba(10,18,32,0.35)" strokeWidth={3} />)
+          [0.35, 0.62, 0.85].map((u, i) => <circle key={i} cx={x + (cola[0] - x) * u} cy={y + (cola[1] - y) * u} r={18 - i * 5} fill={color} stroke="rgba(24,38,18,0.35)" strokeWidth={3} />)
         ) : (
           <path d={`M ${base[0] + perp[0]} ${base[1] + perp[1]} L ${cola[0]} ${cola[1]} L ${base[0] - perp[0]} ${base[1] - perp[1]} Z`} fill={color} />
         )}
       </svg>
-      <div style={{ position: "absolute", left: x, top: y, translate: "-50% -50%", scale: e.scale, width: ancho, padding: "18px 26px 22px", borderRadius: pensamiento ? 60 : 34, background: color, boxShadow: "0 12px 30px rgba(0,0,0,0.4)", border: "4px solid rgba(10,18,32,0.18)", display: "flex", justifyContent: "center", alignItems: "center", textAlign: "center", fontFamily: FUENTE_TEXTO, fontWeight: 900, color: "#0A1220" }}>
+      <div style={{ position: "absolute", left: x, top: y, translate: "-50% -50%", scale: e.scale, width: ancho, padding: "18px 26px 22px", borderRadius: pensamiento ? 60 : 34, background: color, boxShadow: "0 12px 30px rgba(0,0,0,0.4)", border: "4px solid rgba(24,38,18,0.22)", display: "flex", justifyContent: "center", alignItems: "center", textAlign: "center", fontFamily: FUENTE_TEXTO, fontWeight: 900, color: COLOR.tinta }}>
         {children}
       </div>
     </div>
@@ -387,27 +388,27 @@ export const Aroma: React.FC<{ de: P2; a: P2; inicio: number; duracion?: number;
 
 // ---------- carteles de texto (salieron de «prensado»; sirven en cualquier explicación) ----------
 // Placa de dos renglones (título de color + bajada), entra con pop y se va con `hasta`.
-export const Placa: React.FC<{ titulo: string; sub?: string; x: number; y: number; desde: number; hasta?: number; color?: string; tam?: number }> = ({ titulo, sub, x, y, desde, hasta, color = "#B6F23E", tam = 44 }) => {
+export const Placa: React.FC<{ titulo: string; sub?: string; x: number; y: number; desde: number; hasta?: number; color?: string; tam?: number }> = ({ titulo, sub, x, y, desde, hasta, color = COLOR.lima, tam = 44 }) => {
   const f = useCurrentFrame();
   if (f < desde) return null;
   const sale = hasta === undefined ? 1 : 1 - tramoK(f, hasta, hasta + 8);
   return (
     <div style={{ position: "absolute", left: x, top: y, translate: "-50% -50%", ...estiloEntrada(f, desde, "pop", 12) }}>
-      <div style={{ opacity: sale, padding: "10px 26px 12px", borderRadius: 24, background: "rgba(10,18,32,0.92)", border: `5px solid ${color}`, textAlign: "center", boxShadow: `0 10px 30px rgba(0,0,0,0.5), 0 0 24px ${color}44`, whiteSpace: "nowrap" }}>
+      <div style={{ opacity: sale, padding: "10px 26px 12px", borderRadius: 24, background: COLOR.panelFuerte, border: `5px solid ${color}`, textAlign: "center", boxShadow: `0 10px 30px rgba(0,0,0,0.5), 0 0 24px ${color}44`, whiteSpace: "nowrap" }}>
         <div style={{ fontFamily: FUENTE_TEXTO, fontWeight: 900, fontSize: tam, color, letterSpacing: 1, lineHeight: 1.05 }}>{titulo}</div>
-        {sub ? <div style={{ fontFamily: FUENTE_TEXTO, fontWeight: 700, fontSize: tam * 0.62, color: "#F4F7FB", marginTop: 2 }}>{sub}</div> : null}
+        {sub ? <div style={{ fontFamily: FUENTE_TEXTO, fontWeight: 700, fontSize: tam * 0.62, color: COLOR.tinta, marginTop: 2 }}>{sub}</div> : null}
       </div>
     </div>
   );
 };
 // Píldora (una línea, grande). `children` va encima (p. ej. un <Tachado>).
-export const Pildora: React.FC<{ texto: string; x: number; y: number; desde: number; hasta?: number; color?: string; tamano?: number; children?: React.ReactNode }> = ({ texto, x, y, desde, hasta, color = "#FFD43B", tamano = 40, children }) => {
+export const Pildora: React.FC<{ texto: string; x: number; y: number; desde: number; hasta?: number; color?: string; tamano?: number; children?: React.ReactNode }> = ({ texto, x, y, desde, hasta, color = COLOR.ambar, tamano = 40, children }) => {
   const f = useCurrentFrame();
   if (f < desde) return null;
   const sale = hasta === undefined ? 1 : 1 - tramoK(f, hasta, hasta + 8);
   return (
     <div style={{ position: "absolute", left: x, top: y, translate: "-50% -50%", ...estiloEntrada(f, desde, "pop", 12) }}>
-      <div style={{ position: "relative", opacity: sale, padding: `${tamano * 0.24}px ${tamano * 0.62}px`, borderRadius: 999, background: "rgba(10,18,32,0.94)", border: `5px solid ${color}`, fontFamily: FUENTE_TEXTO, fontWeight: 900, fontSize: tamano, color, whiteSpace: "nowrap", boxShadow: `0 12px 30px rgba(0,0,0,0.5), 0 0 26px ${color}55` }}>
+      <div style={{ position: "relative", opacity: sale, padding: `${tamano * 0.24}px ${tamano * 0.62}px`, borderRadius: 999, background: COLOR.panelFuerte, border: `5px solid ${color}`, fontFamily: FUENTE_TEXTO, fontWeight: 900, fontSize: tamano, color, whiteSpace: "nowrap", boxShadow: `0 12px 30px rgba(0,0,0,0.5), 0 0 26px ${color}55` }}>
         {texto}
         {children}
       </div>
@@ -441,7 +442,7 @@ export const Centelleo: React.FC<{ x: number; y: number; desde: number; radio?: 
 };
 
 // ---------- ventana «rayos X»: círculo que muestra lo que pasa debajo (hijos con (0,0) en el centro); `e` 0..1 la abre con rebote ----------
-export const VentanaRayos: React.FC<{ x: number; y: number; r: number; e: number; color?: string; etiqueta?: string; children: React.ReactNode }> = ({ x, y, r, e, color = "#4DD4EC", etiqueta, children }) => {
+export const VentanaRayos: React.FC<{ x: number; y: number; r: number; e: number; color?: string; etiqueta?: string; children: React.ReactNode }> = ({ x, y, r, e, color = COLOR.celeste, etiqueta, children }) => {
   if (e <= 0) return null;
   return (
     <div style={{ position: "absolute", left: x - r, top: y - r, width: r * 2, height: r * 2, scale: String(0.3 + 0.7 * CURVA.rebote(limitar(e))), opacity: limitar(e * 2) }}>
@@ -450,7 +451,7 @@ export const VentanaRayos: React.FC<{ x: number; y: number; r: number; e: number
         <div style={{ position: "absolute", inset: 0, backgroundImage: "repeating-linear-gradient(0deg, rgba(120,220,255,0.06) 0 3px, transparent 3px 7px)" }} />
       </div>
       {etiqueta ? (
-        <div style={{ position: "absolute", left: r, top: -18, translate: "-50% 0", padding: "4px 16px", borderRadius: 999, background: color, color: "#0A1220", fontFamily: FUENTE_TEXTO, fontWeight: 900, fontSize: 26, letterSpacing: 2, whiteSpace: "nowrap" }}>{etiqueta}</div>
+        <div style={{ position: "absolute", left: r, top: -18, translate: "-50% 0", padding: "4px 16px", borderRadius: 999, background: color, color: tintaSobre(color), fontFamily: FUENTE_TEXTO, fontWeight: 900, fontSize: 26, letterSpacing: 2, whiteSpace: "nowrap" }}>{etiqueta}</div>
       ) : null}
     </div>
   );
@@ -466,7 +467,7 @@ export const Alerta: React.FC<{ texto: string; sub?: string; desde: number; desd
     <div style={{ position: "absolute", left: 540, top: y, translate: "-50% -50%", ...estiloEntrada(f, desde, "pop", 10) }}>
       <div style={{ padding: "12px 30px 14px", borderRadius: 26, background: "rgba(40,6,10,0.94)", border: `6px solid rgba(255,${Math.round(60 + 60 * late)},${Math.round(60 + 40 * late)},1)`, boxShadow: `0 0 ${20 + 30 * late}px rgba(255,60,60,0.7), 0 14px 30px rgba(0,0,0,0.5)`, textAlign: "center", whiteSpace: "nowrap" }}>
         <div style={{ fontFamily: FUENTE_TEXTO, fontWeight: 900, fontSize: 44, color: "#FF5E5B", letterSpacing: 0.5 }}>{texto}</div>
-        {sub && s > 0 ? <div style={{ fontFamily: FUENTE_TEXTO, fontWeight: 800, fontSize: 36, color: "#F4F7FB", marginTop: 4, opacity: s }}>{sub}</div> : null}
+        {sub && s > 0 ? <div style={{ fontFamily: FUENTE_TEXTO, fontWeight: 800, fontSize: 36, color: COLOR.tintaClara, marginTop: 4, opacity: s }}>{sub}</div> : null}
       </div>
     </div>
   );

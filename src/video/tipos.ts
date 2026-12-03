@@ -120,7 +120,7 @@ export type VideoProps = {
   mostrarGuias?: boolean;
   reemplazosSubtitulos?: { de: string; a: string }[]; // ej: "te hache ce" se lee "THC" en pantalla
   pausas?: { enSeg: number; duracionSeg: number }[];
-  marcaDeAgua?: boolean; // logo de Plato Lógico + @platologico arriba a la izquierda durante todo el video
+  marcaDeAgua?: boolean; // logo de Nutrir + @nutrir.salta arriba a la izquierda durante todo el video
   // Acabado de imagen sobre todo el video (viñeta + grano fino). true = valores por defecto.
   acabado?: boolean | { vineta?: number; grano?: number };
   modoUnificado?: boolean; // película continua: sin placas «PARTE X» ni avisos de cierre de cada episodio

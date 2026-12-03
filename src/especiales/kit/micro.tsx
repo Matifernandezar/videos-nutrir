@@ -7,6 +7,7 @@ import React from "react";
 import { random } from "remotion";
 import { FUENTE_TEXTO } from "../../marca/fuentes";
 
+import { COLOR } from "../../marca/tema";
 type P2 = [number, number];
 const lim = (x: number, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 const rango = (x: number, a: number, b: number) => lim((x - a) / (b - a));
@@ -26,21 +27,21 @@ export const VistaMicroscopio: React.FC<{ x: number; y: number; radio?: number; 
       <div style={{ position: "absolute", left: radio, top: radio, width: 0, height: 0 }}>{children}</div>
       {reticula ? (
         <svg width={radio * 2} height={radio * 2} style={{ position: "absolute", inset: 0 }}>
-          <path d={`M ${radio} ${radio * 0.12} L ${radio} ${radio * 1.88} M ${radio * 0.12} ${radio} L ${radio * 1.88} ${radio}`} stroke="rgba(10,18,32,0.22)" strokeWidth={2} strokeDasharray="10 8" />
-          <circle cx={radio} cy={radio} r={radio * 0.5} fill="none" stroke="rgba(10,18,32,0.14)" strokeWidth={2} />
+          <path d={`M ${radio} ${radio * 0.12} L ${radio} ${radio * 1.88} M ${radio * 0.12} ${radio} L ${radio * 1.88} ${radio}`} stroke="rgba(24,38,18,0.22)" strokeWidth={2} strokeDasharray="10 8" />
+          <circle cx={radio} cy={radio} r={radio * 0.5} fill="none" stroke="rgba(24,38,18,0.14)" strokeWidth={2} />
         </svg>
       ) : null}
       <div style={{ position: "absolute", inset: 0, borderRadius: "50%", background: "radial-gradient(circle, rgba(0,0,0,0) 62%, rgba(4,10,22,0.55) 88%, rgba(4,10,22,0.92) 100%)" }} />
       <div style={{ position: "absolute", left: radio * 0.28, top: radio * 0.14, width: radio * 0.8, height: radio * 0.3, borderRadius: "50%", background: "linear-gradient(170deg, rgba(255,255,255,0.28), rgba(255,255,255,0))", rotate: "-24deg" }} />
       {escala ? (
         <div style={{ position: "absolute", left: radio * 1.18, top: radio * 1.6, display: "flex", flexDirection: "column", alignItems: "center", gap: 4 }}>
-          <div style={{ width: radio * 0.32, height: 7, borderRadius: 4, background: "#0A1220", boxShadow: "0 0 0 2px rgba(255,255,255,0.6)" }} />
-          <div style={{ fontFamily: FUENTE_TEXTO, fontWeight: 800, fontSize: Math.max(18, radio * 0.07), color: "#0A1220", textShadow: "0 0 6px rgba(255,255,255,0.8)" }}>{escala}</div>
+          <div style={{ width: radio * 0.32, height: 7, borderRadius: 4, background: COLOR.pausa, boxShadow: "0 0 0 2px rgba(255,255,255,0.6)" }} />
+          <div style={{ fontFamily: FUENTE_TEXTO, fontWeight: 800, fontSize: Math.max(18, radio * 0.07), color: COLOR.pausa, textShadow: "0 0 6px rgba(255,255,255,0.8)" }}>{escala}</div>
         </div>
       ) : null}
     </div>
     {aumento ? (
-      <div style={{ position: "absolute", left: radio * 1.52, top: radio * 0.02, padding: "6px 16px", borderRadius: 999, background: "rgba(10,18,32,0.9)", border: "3px solid #AFC0D8", fontFamily: FUENTE_TEXTO, fontWeight: 900, fontSize: Math.max(22, radio * 0.07), color: "#F4F7FB" }}>{aumento}</div>
+      <div style={{ position: "absolute", left: radio * 1.52, top: radio * 0.02, padding: "6px 16px", borderRadius: 999, background: COLOR.panelFuerte, border: `3px solid ${COLOR.secundario}`, fontFamily: FUENTE_TEXTO, fontWeight: 900, fontSize: Math.max(22, radio * 0.07), color: COLOR.tinta }}>{aumento}</div>
     ) : null}
   </div>
 );
@@ -243,10 +244,10 @@ export const Termometro: React.FC<{ x: number; y: number; alto?: number; valor: 
         <circle cx={0} cy={alto - w * 0.8} r={w * 0.8} fill={color} stroke="#6E7C93" strokeWidth={4} />
         <circle cx={-w * 0.25} cy={alto - w * 1.05} r={w * 0.22} fill="#FFFFFF" opacity={0.55} />
         {Array.from({ length: 6 }, (_, i) => (
-          <line key={i} x1={w * 0.5} x2={w * 0.85} y1={w * 0.6 + (i * tubo) / 6} y2={w * 0.6 + (i * tubo) / 6} stroke="#AFC0D8" strokeWidth={3} />
+          <line key={i} x1={w * 0.5} x2={w * 0.85} y1={w * 0.6 + (i * tubo) / 6} y2={w * 0.6 + (i * tubo) / 6} stroke={COLOR.tintaClaraSuave} strokeWidth={3} />
         ))}
       </svg>
-      {titulo ? <div style={{ textAlign: "center", fontFamily: FUENTE_TEXTO, fontWeight: 800, fontSize: Math.max(22, alto * 0.09), color: "#F4F7FB", whiteSpace: "nowrap", marginLeft: -60, marginRight: -60 }}>{titulo}</div> : null}
+      {titulo ? <div style={{ textAlign: "center", fontFamily: FUENTE_TEXTO, fontWeight: 800, fontSize: Math.max(22, alto * 0.09), color: COLOR.tintaClara, whiteSpace: "nowrap", marginLeft: -60, marginRight: -60 }}>{titulo}</div> : null}
     </div>
   );
 };

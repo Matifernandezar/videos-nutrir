@@ -1,31 +1,71 @@
-// Identidad visual del canal. Cambiá acá colores y nombre; todo el sistema los toma de este archivo.
+// Design system de «Nutrir · Productos Naturales • Salta» (@nutrir.salta).
+// Única fuente de colores, tipografía y zonas seguras: el motor, el kit y las escenas toman todo de acá.
+//
+// Regla de uso:
+// - ESCENAS: claras (fondo marfil, texto verde bosque).
+// - PAUSAS científicas: oscuras (verde bosque nocturno + partículas doradas, texto marfil) → `FondoPausa` del kit.
+// - TARJETAS, chips y placas: siempre marfil con texto bosque y borde de color (se leen en los dos contextos).
+// - Subtítulos: texto marfil con contorno y banda verde noche; la palabra activa en ocre.
 import canal from "../../config/canal.json";
 
 export const MARCA = {
   nombre: canal.nombre,
+  nombreCorto: canal.nombreCorto,
   usuario: canal.usuario,
+  ciudad: canal.ciudad,
   personaje: canal.personaje.nombre,
 };
 
+// Colores exactos del logo.
+export const NUTRIR = {
+  marfil: "#FAF5E8", // fondo claro / tarjetas
+  bosque: "#2F4722", // primario / textos oscuros
+  oliva: "#5E7A38", // secundario botánico
+  ocre: "#C7944A", // acento cálido / palabra activa
+  bosqueNoche: "#182612", // fondo de las pausas científicas
+} as const;
+
+// Tonos derivados del logo (para roles que el logo no cubre). Los acentos son tonos intermedios:
+// se leen con contraste ≥ 3:1 tanto sobre marfil como sobre el verde noche.
+export const DERIVADO = {
+  marfilAlto: "#FFFCF3", // brillo del fondo
+  marfilHondo: "#EFE5CC", // sombra del fondo / tarjeta secundaria
+  bosqueHondo: "#0F190B", // borde de la viñeta en pausas
+  brote: "#7A9A45", // verde brote (marca sobre oscuro)
+  terracota: "#C2603F", // mito / alerta
+  agua: "#4F8078", // diagramas neutros
+  ciruela: "#8A6A90", // tercera serie de datos
+  miel: "#E2BC7E", // ocre claro: brillos y partículas sobre oscuro
+  salvia: "#C5CFAE", // texto secundario sobre oscuro
+} as const;
+
 export const COLOR = {
-  // Fondos (azul tinta profundo)
-  fondo: "#0A1220",
-  fondoAlto: "#12233C",
-  fondoMatiz: "#1D1630",
-  panel: "rgba(255,255,255,0.06)",
-  panelFuerte: "rgba(10,18,32,0.78)",
-  borde: "rgba(255,255,255,0.14)",
+  // Fondos de escena (claros)
+  fondo: NUTRIR.marfil,
+  fondoAlto: DERIVADO.marfilAlto,
+  fondoMatiz: DERIVADO.marfilHondo,
+  panel: "rgba(47,71,34,0.06)",
+  panelFuerte: "rgba(250,245,232,0.97)", // tarjetas y chips
+  borde: "rgba(47,71,34,0.22)",
+  // Pausas (oscuro)
+  pausa: NUTRIR.bosqueNoche,
   // Texto
-  tinta: "#F4F7FB",
-  tintaSuave: "#AFC0D8",
-  tintaOscura: "#0A1220",
-  // Acentos semánticos
-  lima: "#B6F23E", // dato clave / positivo
-  coral: "#FF5E5B", // mito / alerta
-  ambar: "#FFC53D", // matiz / precaución
-  celeste: "#4DD4EC", // diagrama / neutro
-  turquesa: "#2FBF9B", // marca
-  violeta: "#9B8AFB",
+  tinta: NUTRIR.bosque, // sobre claro y dentro de tarjetas
+  tintaSuave: NUTRIR.oliva,
+  tintaOscura: NUTRIR.bosqueNoche,
+  tintaClara: NUTRIR.marfil, // sobre oscuro (pausas, subtítulos)
+  tintaClaraSuave: DERIVADO.salvia,
+  // Marca
+  primario: NUTRIR.bosque,
+  secundario: NUTRIR.oliva,
+  acento: NUTRIR.ocre,
+  // Acentos semánticos (los nombres se mantienen para que el kit y los video.json sigan funcionando)
+  lima: NUTRIR.oliva, // dato clave / positivo
+  ambar: NUTRIR.ocre, // matiz / precaución / destacado
+  coral: DERIVADO.terracota, // mito / alerta
+  turquesa: DERIVADO.brote, // marca
+  celeste: DERIVADO.agua, // diagrama / neutro
+  violeta: DERIVADO.ciruela,
 } as const;
 
 export type Acento = "lima" | "coral" | "ambar" | "celeste" | "turquesa" | "violeta";
@@ -33,10 +73,36 @@ export type Acento = "lima" | "coral" | "ambar" | "celeste" | "turquesa" | "viol
 export const colorAcento = (a: Acento | undefined, porDefecto: Acento = "lima"): string =>
   COLOR[a ?? porDefecto];
 
-export const SOMBRA_TEXTO =
-  "0 6px 0 rgba(0,0,0,0.35), 0 0 28px rgba(0,0,0,0.55)";
+// "#RRGGBB" → "r,g,b" (para rgba(...) con opacidad variable).
+export const rgb = (hex: string) => {
+  const h = hex.replace("#", "");
+  return [0, 2, 4].map((i) => parseInt(h.slice(i, i + 2), 16)).join(",");
+};
 
-// Zonas seguras. En Shorts la interfaz de YouTube tapa la franja inferior y el lateral derecho.
+const luminancia = (hex: string) => {
+  const h = hex.replace("#", "");
+  if (h.length !== 6) return 0.5;
+  const [r, g, b] = [0, 2, 4].map((i) => {
+    const c = parseInt(h.slice(i, i + 2), 16) / 255;
+    return c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;
+  });
+  return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+};
+export const esClaro = (hex: string) => luminancia(hex) > 0.4;
+// Texto que mejor se lee sobre un relleno de color (marfil o verde noche).
+export const tintaSobre = (fondo: string) => {
+  const l = luminancia(fondo);
+  const conMarfil = (luminancia(NUTRIR.marfil) + 0.05) / (l + 0.05);
+  const conNoche = (l + 0.05) / (luminancia(NUTRIR.bosqueNoche) + 0.05);
+  return conMarfil >= conNoche ? COLOR.tintaClara : COLOR.tintaOscura;
+};
+
+// Sombra de texto para texto claro sobre imagen u oscuro, y halo suave para texto oscuro sobre claro.
+export const SOMBRA_TEXTO = "0 5px 0 rgba(15,25,11,0.4), 0 0 26px rgba(15,25,11,0.55)";
+export const SOMBRA_TEXTO_SOBRE_CLARO = "0 3px 0 rgba(255,252,243,0.9), 0 0 22px rgba(255,252,243,0.75)";
+export const sombraPara = (color: string) => (esClaro(color) ? SOMBRA_TEXTO : SOMBRA_TEXTO_SOBRE_CLARO);
+
+// Zonas seguras. En Shorts/Reels la interfaz tapa la franja inferior y el lateral derecho.
 export const zonas = (ancho: number, alto: number) => {
   const vertical = alto > ancho;
   if (vertical) {
@@ -51,7 +117,7 @@ export const zonas = (ancho: number, alto: number) => {
       escenarioArriba: Math.round(640 * k),
       escenarioAbajo: Math.round(1500 * k),
       subtitulosCentroY: Math.round(1330 * k),
-      inferiorUI: Math.round(400 * k), // franja con título/canal de YouTube
+      inferiorUI: Math.round(400 * k), // franja con título/canal de la plataforma
     };
   }
   const k = alto / 1080;

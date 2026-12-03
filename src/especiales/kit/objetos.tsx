@@ -4,6 +4,7 @@ import React from "react";
 import { FUENTE_TEXTO } from "../../marca/fuentes";
 import { SombraPiso } from "./ambiente";
 
+import { COLOR } from "../../marca/tema";
 type P2 = [number, number];
 const lim = (x: number, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 
@@ -98,7 +99,7 @@ export const PrensaHidraulica: React.FC<{ x: number; y: number; ancho?: number; 
 // ---------- balanza de dos platos ----------
 // (x, y) = pivote del brazo. `inclinacion` −1..1 (positivo: baja el plato derecho). `izquierda`/`derecha` se apoyan
 // sobre cada plato (su base en el borde de arriba del plato, centrados). `etiquetas` debajo de cada plato.
-export const BalanzaPlatos: React.FC<{ x: number; y: number; ancho?: number; altoPie?: number; inclinacion: number; izquierda?: React.ReactNode; derecha?: React.ReactNode; etiquetas?: [string, string]; colores?: [string, string]; o?: number }> = ({ x, y, ancho = 720, altoPie = 520, inclinacion, izquierda, derecha, etiquetas, colores = ["#B6F23E", "#FF5E5B"], o = 1 }) => {
+export const BalanzaPlatos: React.FC<{ x: number; y: number; ancho?: number; altoPie?: number; inclinacion: number; izquierda?: React.ReactNode; derecha?: React.ReactNode; etiquetas?: [string, string]; colores?: [string, string]; o?: number }> = ({ x, y, ancho = 720, altoPie = 520, inclinacion, izquierda, derecha, etiquetas, colores = [COLOR.lima, COLOR.coral], o = 1 }) => {
   const th = (lim(inclinacion, -1, 1) * 17 * Math.PI) / 180;
   const L = ancho / 2;
   const cad = 210;
@@ -140,7 +141,7 @@ export const BalanzaPlatos: React.FC<{ x: number; y: number; ancho?: number; alt
       ))}
       {etiquetas
         ? etiquetas.map((txt, i) => (
-            <div key={i} style={{ position: "absolute", left: platos[i][0], top: platos[i][1] + 64, translate: "-50% 0", padding: "8px 22px", borderRadius: 999, background: "rgba(10,18,32,0.9)", border: `4px solid ${colores[i]}`, fontFamily: FUENTE_TEXTO, fontWeight: 900, fontSize: 36, color: colores[i], whiteSpace: "nowrap" }}>
+            <div key={i} style={{ position: "absolute", left: platos[i][0], top: platos[i][1] + 64, translate: "-50% 0", padding: "8px 22px", borderRadius: 999, background: COLOR.panelFuerte, border: `4px solid ${colores[i]}`, fontFamily: FUENTE_TEXTO, fontWeight: 900, fontSize: 36, color: colores[i], whiteSpace: "nowrap" }}>
               {txt}
             </div>
           ))

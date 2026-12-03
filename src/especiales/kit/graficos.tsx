@@ -2,19 +2,19 @@
 // Mismo lenguaje en todos los videos: fondo profundo con grilla, un color de acento por idea, todo entra animado.
 import React from "react";
 import { AbsoluteFill, random, spring, useCurrentFrame, useVideoConfig } from "remotion";
-import { COLOR } from "../../marca/tema";
+import { COLOR, rgb, tintaSobre } from "../../marca/tema";
 import { FUENTE_TEXTO } from "../../marca/fuentes";
 import { CURVA, limitar, ruido, tramoK } from "./animacion";
 
 type P2 = [number, number];
 
 // Fondo de los paneles de "pausa" / mecanismo: degradado profundo, grilla de puntos, halo del color de la idea y partículas.
-export const FondoPanel: React.FC<{ opacidad?: number; acento?: string; centro?: P2; children?: React.ReactNode }> = ({ opacidad = 1, acento = "77,212,236", centro = [540, 760], children }) => {
+export const FondoPanel: React.FC<{ opacidad?: number; acento?: string; centro?: P2; children?: React.ReactNode }> = ({ opacidad = 1, acento = rgb(COLOR.acento), centro = [540, 760], children }) => {
   const f = useCurrentFrame();
   return (
     <AbsoluteFill style={{ opacity: opacidad }}>
-      <AbsoluteFill style={{ background: `radial-gradient(circle at ${centro[0]}px ${centro[1]}px, #16294A 0%, #0C1628 55%, #070D18 100%)` }} />
-      <AbsoluteFill style={{ backgroundImage: "radial-gradient(rgba(175,192,216,0.16) 2px, transparent 2.5px)", backgroundSize: "54px 54px", backgroundPosition: `${(f * 0.15) % 54}px ${(f * 0.1) % 54}px`, maskImage: `radial-gradient(circle at ${centro[0]}px ${centro[1]}px, #000 0%, transparent 75%)`, WebkitMaskImage: `radial-gradient(circle at ${centro[0]}px ${centro[1]}px, #000 0%, transparent 75%)` }} />
+      <AbsoluteFill style={{ background: `radial-gradient(circle at ${centro[0]}px ${centro[1]}px, #24381A 0%, ${COLOR.pausa} 55%, #0F190B 100%)` }} />
+      <AbsoluteFill style={{ backgroundImage: "radial-gradient(rgba(226,188,126,0.14) 2px, transparent 2.5px)", backgroundSize: "54px 54px", backgroundPosition: `${(f * 0.15) % 54}px ${(f * 0.1) % 54}px`, maskImage: `radial-gradient(circle at ${centro[0]}px ${centro[1]}px, #000 0%, transparent 75%)`, WebkitMaskImage: `radial-gradient(circle at ${centro[0]}px ${centro[1]}px, #000 0%, transparent 75%)` }} />
       <div style={{ position: "absolute", left: centro[0] - 520, top: centro[1] - 520, width: 1040, height: 1040, borderRadius: "50%", background: `radial-gradient(circle, rgba(${acento},${(0.16 + 0.03 * ruido(f, 4, 0.7)).toFixed(3)}) 0%, rgba(${acento},0) 62%)`, mixBlendMode: "screen" }} />
       <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
         {Array.from({ length: 18 }, (_, i) => {
@@ -51,7 +51,7 @@ export const BarraDato: React.FC<{ etiqueta: string; valor: number; desde: numbe
   const aparece = tramoK(f, desde, desde + 8);
   return (
     <div style={{ position: "absolute", left: x, top: y, width: ancho, opacity: aparece, translate: `0px ${(1 - aparece) * 16}px` }}>
-      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", fontFamily: FUENTE_TEXTO, fontWeight: 800, fontSize: tamano, color: COLOR.tinta, marginBottom: 10 }}>
+      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", fontFamily: FUENTE_TEXTO, fontWeight: 800, fontSize: tamano, color: COLOR.tintaClara, marginBottom: 10 }}>
         <span>{etiqueta}</span>
         {texto ? <span style={{ color, fontWeight: 900 }}>{texto}</span> : null}
       </div>
@@ -76,7 +76,7 @@ export const ColumnaDato: React.FC<{ etiqueta: string; valor: number; desde: num
         <div style={{ position: "absolute", left: 10, top: 10, width: ancho * 0.22, bottom: 0, borderRadius: 12, background: "rgba(255,255,255,0.18)" }} />
       </div>
       {texto ? <div style={{ position: "absolute", left: x - 150, width: 300, top: y - h - 62, textAlign: "center", fontFamily: FUENTE_TEXTO, fontWeight: 900, fontSize: 40, color, opacity: tramoK(f, desde + 10, desde + 18) }}>{texto}</div> : null}
-      <div style={{ position: "absolute", left: x - 160, width: 320, top: y + 18, textAlign: "center", fontFamily: FUENTE_TEXTO, fontWeight: 800, fontSize: 34, color: COLOR.tinta, opacity: tramoK(f, desde - 2, desde + 6), whiteSpace: "nowrap" }}>{etiqueta}</div>
+      <div style={{ position: "absolute", left: x - 160, width: 320, top: y + 18, textAlign: "center", fontFamily: FUENTE_TEXTO, fontWeight: 800, fontSize: 34, color: COLOR.tintaClara, opacity: tramoK(f, desde - 2, desde + 6), whiteSpace: "nowrap" }}>{etiqueta}</div>
     </>
   );
 };
@@ -104,12 +104,12 @@ export const Ejes: React.FC<{ x0: number; y0: number; x1: number; y1: number; de
   const o = tramoK(f, desde + 8, desde + 16);
   return (
     <>
-      <Trazo d={`M ${x0} ${y1} L ${x0} ${y0} L ${x1} ${y0}`} desde={desde} duracion={16} color="#AFC0D8" grosor={4} brillo={false} />
+      <Trazo d={`M ${x0} ${y1} L ${x0} ${y0} L ${x1} ${y0}`} desde={desde} duracion={16} color={COLOR.tintaClaraSuave} grosor={4} brillo={false} />
       {[0.25, 0.5, 0.75].map((u) => (
         <line key={u} x1={x0} x2={x1} y1={y0 + (y1 - y0) * u} y2={y0 + (y1 - y0) * u} stroke="rgba(175,192,216,0.14)" strokeWidth={2} opacity={o} />
       ))}
-      {etiquetaX ? <text x={x1} y={y0 + 40} textAnchor="end" fontFamily="Inter" fontWeight={700} fontSize={26} fill="#AFC0D8" opacity={o}>{etiquetaX}</text> : null}
-      {etiquetaY ? <text x={x0} y={y1 - 18} fontFamily="Inter" fontWeight={800} fontSize={30} fill={COLOR.tinta} opacity={o}>{etiquetaY}</text> : null}
+      {etiquetaX ? <text x={x1} y={y0 + 40} textAnchor="end" fontFamily="Inter" fontWeight={700} fontSize={26} fill={COLOR.tintaClaraSuave} opacity={o}>{etiquetaX}</text> : null}
+      {etiquetaY ? <text x={x0} y={y1 - 18} fontFamily="Inter" fontWeight={800} fontSize={30} fill={COLOR.tintaClara} opacity={o}>{etiquetaY}</text> : null}
     </>
   );
 };
@@ -128,7 +128,7 @@ export const Llamada: React.FC<{ punto: P2; etiqueta: P2; texto: string; desde: 
         <circle cx={punto[0]} cy={punto[1]} r={9} fill={color} />
         <Trazo d={`M ${punto[0]} ${punto[1]} L ${etiqueta[0]} ${etiqueta[1]}`} desde={desde} duracion={10} color={color} grosor={4} brillo={false} />
       </svg>
-      <div style={{ position: "absolute", left: etiqueta[0], top: etiqueta[1], translate: `${aLaDerecha ? "0%" : "-100%"} -50%`, scale: String(0.7 + 0.3 * e), opacity: limitar(e * 1.5), transformOrigin: aLaDerecha ? "0% 50%" : "100% 50%", padding: `${tamano * 0.24}px ${tamano * 0.5}px`, borderRadius: 16, background: "rgba(10,18,32,0.92)", border: `3px solid ${color}`, fontFamily: FUENTE_TEXTO, fontWeight: 800, fontSize: tamano, color: COLOR.tinta, whiteSpace: "nowrap", boxShadow: `0 10px 30px rgba(0,0,0,0.45), 0 0 22px ${color}33` }}>
+      <div style={{ position: "absolute", left: etiqueta[0], top: etiqueta[1], translate: `${aLaDerecha ? "0%" : "-100%"} -50%`, scale: String(0.7 + 0.3 * e), opacity: limitar(e * 1.5), transformOrigin: aLaDerecha ? "0% 50%" : "100% 50%", padding: `${tamano * 0.24}px ${tamano * 0.5}px`, borderRadius: 16, background: COLOR.panelFuerte, border: `3px solid ${color}`, fontFamily: FUENTE_TEXTO, fontWeight: 800, fontSize: tamano, color: COLOR.tinta, whiteSpace: "nowrap", boxShadow: `0 10px 30px rgba(0,0,0,0.45), 0 0 22px ${color}33` }}>
         {texto}
       </div>
     </>
@@ -146,7 +146,7 @@ export const Anillo: React.FC<{ x: number; y: number; radio?: number; valor: num
         <circle r={radio} fill="none" stroke="rgba(255,255,255,0.1)" strokeWidth={22} />
         <circle r={radio} fill="none" stroke={color} strokeWidth={22} strokeLinecap="round" strokeDasharray={`${c * u} ${c}`} style={{ filter: `drop-shadow(0 0 10px ${color})` }} />
       </svg>
-      <div style={{ position: "absolute", inset: 0, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: FUENTE_TEXTO, fontWeight: 900, fontSize: radio * 0.5, color: COLOR.tinta }}>{texto ?? `${Math.round(u * 100)} %`}</div>
+      <div style={{ position: "absolute", inset: 0, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: FUENTE_TEXTO, fontWeight: 900, fontSize: radio * 0.5, color: COLOR.tintaClara }}>{texto ?? `${Math.round(u * 100)} %`}</div>
     </div>
   );
 };
@@ -159,7 +159,7 @@ export const Dato: React.FC<{ texto: string; x: number; y: number; desde: number
   const sale = hasta === undefined ? 1 : 1 - tramoK(f, hasta, hasta + 8);
   return (
     <div style={{ position: "absolute", left: x, top: y, translate: "-50% -50%" }}>
-      <div style={{ ...pop.estilo, opacity: Number(pop.estilo.opacity) * sale, padding: `${tamano * 0.26}px ${tamano * 0.6}px`, borderRadius: 999, background: relleno ? color : "rgba(10,18,32,0.92)", border: `${Math.max(3, tamano * 0.08)}px solid ${color}`, fontFamily: FUENTE_TEXTO, fontWeight: 800, fontSize: tamano, color: relleno ? COLOR.tintaOscura : COLOR.tinta, whiteSpace: "nowrap", boxShadow: `0 10px 30px rgba(0,0,0,0.45), 0 0 24px ${color}44` }}>
+      <div style={{ ...pop.estilo, opacity: Number(pop.estilo.opacity) * sale, padding: `${tamano * 0.26}px ${tamano * 0.6}px`, borderRadius: 999, background: relleno ? color : COLOR.panelFuerte, border: `${Math.max(3, tamano * 0.08)}px solid ${color}`, fontFamily: FUENTE_TEXTO, fontWeight: 800, fontSize: tamano, color: relleno ? tintaSobre(color) : COLOR.tinta, whiteSpace: "nowrap", boxShadow: `0 10px 30px rgba(0,0,0,0.45), 0 0 24px ${color}44` }}>
         {texto}
       </div>
     </div>
@@ -185,11 +185,11 @@ export const LineaDeTiempo: React.FC<{ x0: number; x1: number; y: number; avance
           const late = f >= h.desde ? ((f - h.desde) % 44) / 44 : 0;
           return (
             <g key={i}>
-              <circle cx={cx} cy={y} r={11} fill="#0C1628" stroke="rgba(175,192,216,0.5)" strokeWidth={4} />
+              <circle cx={cx} cy={y} r={11} fill={COLOR.pausa} stroke="rgba(197,207,174,0.5)" strokeWidth={4} />
               {f >= h.desde ? (
                 <>
                   <circle cx={cx} cy={y} r={18 + 26 * late} fill="none" stroke={c} strokeWidth={4} opacity={0.7 * (1 - late)} />
-                  <circle cx={cx} cy={y} r={20 * e} fill={c} stroke="#0C1628" strokeWidth={5} />
+                  <circle cx={cx} cy={y} r={20 * e} fill={c} stroke={COLOR.pausa} strokeWidth={5} />
                 </>
               ) : null}
             </g>
@@ -205,7 +205,7 @@ export const LineaDeTiempo: React.FC<{ x0: number; x1: number; y: number; avance
           <React.Fragment key={i}>
             <div style={{ position: "absolute", left: cx, top: y - 34, translate: "-50% -100%", scale: String(0.5 + 0.5 * e), opacity: limitar(e * 1.6), transformOrigin: "50% 100%", fontFamily: FUENTE_TEXTO, fontWeight: 900, fontSize: tamano, color: c, whiteSpace: "nowrap", textShadow: `0 4px 0 rgba(0,0,0,0.5), 0 0 22px ${c}77` }}>{h.titulo}</div>
             {h.texto ? (
-              <div style={{ position: "absolute", left: cx, top: y + 36, translate: "-50% 0%", opacity: tramoK(f, h.desde + 4, h.desde + 12), fontFamily: FUENTE_TEXTO, fontWeight: 800, fontSize: tamano * 0.6, lineHeight: 1.18, color: COLOR.tinta, textAlign: "center", whiteSpace: "pre", padding: "6px 12px", borderRadius: 14, background: "rgba(10,18,32,0.86)", border: `3px solid ${c}` }}>{h.texto}</div>
+              <div style={{ position: "absolute", left: cx, top: y + 36, translate: "-50% 0%", opacity: tramoK(f, h.desde + 4, h.desde + 12), fontFamily: FUENTE_TEXTO, fontWeight: 800, fontSize: tamano * 0.6, lineHeight: 1.18, color: COLOR.tinta, textAlign: "center", whiteSpace: "pre", padding: "6px 12px", borderRadius: 14, background: COLOR.panelFuerte, border: `3px solid ${c}` }}>{h.texto}</div>
             ) : null}
           </React.Fragment>
         );
@@ -231,7 +231,7 @@ export const Medidor: React.FC<{ x: number; y: number; radio?: number; valor: nu
   return (
     <div style={{ position: "absolute", left: x, top: y, opacity: o, pointerEvents: "none" }}>
       <svg width={m * 2} height={m + 50} viewBox={`${-m} ${-m} ${m * 2} ${m + 50}`} style={{ position: "absolute", left: -m, top: -m, overflow: "visible" }}>
-        <path d={`M ${pt(Math.PI, radio + 16)} A ${radio + 16} ${radio + 16} 0 0 1 ${pt(0, radio + 16)} L ${pt(0, radio * 0.2)} L ${pt(Math.PI, radio * 0.2)} Z`} fill="rgba(10,18,32,0.9)" stroke="rgba(175,192,216,0.35)" strokeWidth={3} />
+        <path d={`M ${pt(Math.PI, radio + 16)} A ${radio + 16} ${radio + 16} 0 0 1 ${pt(0, radio + 16)} L ${pt(0, radio * 0.2)} L ${pt(Math.PI, radio * 0.2)} Z`} fill="rgba(24,38,18,0.92)" stroke="rgba(250,245,232,0.35)" strokeWidth={3} />
         {Array.from({ length: N }, (_, i) => {
           const a0 = Math.PI * (1 - i / N) - 0.012;
           const a1 = Math.PI * (1 - (i + 1) / N) + 0.012;
@@ -240,10 +240,10 @@ export const Medidor: React.FC<{ x: number; y: number; radio?: number; valor: nu
         {[0, 0.25, 0.5, 0.75, 1].map((u) => (
           <path key={u} d={`M ${pt(Math.PI * (1 - u), radio * 0.8)} L ${pt(Math.PI * (1 - u), radio * 0.7)}`} stroke="rgba(244,247,251,0.6)" strokeWidth={4} strokeLinecap="round" />
         ))}
-        <path d={`M ${pt(ang + Math.PI / 2, 9)} L ${pt(ang, radio * 0.86)} L ${pt(ang - Math.PI / 2, 9)} Z`} fill="#F4F7FB" style={{ filter: `drop-shadow(0 0 8px ${color(v)})` }} />
-        <circle r={16} fill="#F4F7FB" />
-        <circle r={7} fill="#0A1220" />
-        {titulo ? <text y={-radio * 0.36} textAnchor="middle" fontFamily={FUENTE_TEXTO} fontWeight={900} fontSize={tamano} fill="#F4F7FB">{titulo}</text> : null}
+        <path d={`M ${pt(ang + Math.PI / 2, 9)} L ${pt(ang, radio * 0.86)} L ${pt(ang - Math.PI / 2, 9)} Z`} fill={COLOR.tintaClara} style={{ filter: `drop-shadow(0 0 8px ${color(v)})` }} />
+        <circle r={16} fill={COLOR.tintaClara} />
+        <circle r={7} fill={COLOR.pausa} />
+        {titulo ? <text y={-radio * 0.36} textAnchor="middle" fontFamily={FUENTE_TEXTO} fontWeight={900} fontSize={tamano} fill={COLOR.tintaClara}>{titulo}</text> : null}
         {izquierda ? <text x={-radio} y={38} textAnchor="middle" fontFamily={FUENTE_TEXTO} fontWeight={800} fontSize={tamano * 0.86} fill={color(0)}>{izquierda}</text> : null}
         {derecha ? <text x={radio} y={38} textAnchor="middle" fontFamily={FUENTE_TEXTO} fontWeight={800} fontSize={tamano * 0.86} fill={color(1)}>{derecha}</text> : null}
       </svg>
@@ -253,7 +253,7 @@ export const Medidor: React.FC<{ x: number; y: number; radio?: number; valor: nu
 
 // ---------- globo de diálogo (o de pensamiento) con cola hacia quien habla ----------
 // (x, y) = centro del globo; `cola` = punto al que apunta (la boca o la cabeza). `pensamiento` cambia la cola por burbujitas.
-export const GloboHabla: React.FC<{ x: number; y: number; cola: P2; desde: number; hasta?: number; children: React.ReactNode; color?: string; fondo?: string; tinta?: string; tamano?: number; ancho?: number; pensamiento?: boolean }> = ({ x, y, cola, desde, hasta, children, color = COLOR.lima, fondo = "#F4F7FB", tinta = "#0A1220", tamano = 44, ancho, pensamiento = false }) => {
+export const GloboHabla: React.FC<{ x: number; y: number; cola: P2; desde: number; hasta?: number; children: React.ReactNode; color?: string; fondo?: string; tinta?: string; tamano?: number; ancho?: number; pensamiento?: boolean }> = ({ x, y, cola, desde, hasta, children, color = COLOR.lima, fondo = COLOR.fondoAlto, tinta = COLOR.tinta, tamano = 44, ancho, pensamiento = false }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   if (f < desde) return null;

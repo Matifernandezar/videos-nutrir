@@ -63,7 +63,7 @@ export const Ella:React.FC<EllaProps>=({ancho=600,expresion,mirada=[0,0],parpado
   const bocaActual=habla?.length?bocaEnClaves(claves,frame,exp.boca):{...exp.boca,...boca};
   const baja=limitar(cabezaBaja+exp.cabezaBaja,-0.5,1);
   const y=Math.cos(fase*2)*2*cam+aire*-1.1;
-  return <svg viewBox="-300 -40 600 1100" width={ancho} height={ancho*1100/600} role="img" aria-label="Ella, protagonista adulta de Plato Lógico" style={{display:"block",position:"absolute",left:-ancho/2,top:0,overflow:"visible"}}>
+  return <svg viewBox="-300 -40 600 1100" width={ancho} height={ancho*1100/600} role="img" aria-label="Ella, protagonista adulta de Nutrir" style={{display:"block",position:"absolute",left:-ancho/2,top:0,overflow:"visible"}}>
     <defs><filter id={`${id}-piso`} x="-60%" y="-200%" width="220%" height="500%"><feGaussianBlur stdDeviation="6"/></filter></defs>
     {capa==="todo"&&sombraPiso?<ellipse cx={0} cy={1048-sentado*54} rx={126+sentado*30} ry={11} fill="#030A17" opacity={0.4} filter={`url(#${id}-piso)`}/>:null}
     <g transform={`translate(${sway*3+peso*4} ${y}) rotate(${peso*1.7+sway*.65} 0 570)`}>

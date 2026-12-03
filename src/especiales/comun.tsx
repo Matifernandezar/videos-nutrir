@@ -5,6 +5,7 @@ import { Easing, Sequence, interpolate, spring, staticFile, useCurrentFrame, use
 import { useAperturaBoca, useDisparador, useEscena } from "../video/contexto";
 import { FUENTE_TEXTO } from "../marca/fuentes";
 
+import { COLOR } from "../marca/tema";
 // Modo película continua: oculta las placas «PARTE X» y los avisos de cierre de cada episodio.
 export const ModoUnificado = createContext(false);
 export const useModoUnificado = () => useContext(ModoUnificado);
@@ -63,7 +64,7 @@ export const Rotulo: React.FC<{
   color?: string;
   tamano?: number;
   ancla?: "centro" | "izquierda" | "derecha";
-}> = ({ texto, x, y, aparece, color = "#B6F23E", tamano = 52, ancla = "centro" }) => {
+}> = ({ texto, x, y, aparece, color = COLOR.lima, tamano = 52, ancla = "centro" }) => {
   const e = useResorte(aparece, { damping: 12 });
   const frame = useCurrentFrame();
   if (frame < aparece) return null;
@@ -79,9 +80,9 @@ export const Rotulo: React.FC<{
         opacity: Math.min(1, e * 1.5),
         padding: `${tamano * 0.22}px ${tamano * 0.5}px`,
         borderRadius: 999,
-        background: "rgba(10,18,32,0.92)",
+        background: COLOR.panelFuerte,
         border: `${Math.max(3, tamano * 0.07)}px solid ${color}`,
-        color: "#F4F7FB",
+        color: COLOR.tinta,
         fontFamily: FUENTE_TEXTO,
         fontWeight: 800,
         fontSize: tamano,

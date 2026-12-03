@@ -8,6 +8,7 @@ import React from "react";
 import { FUENTE_TEXTO } from "../../marca/fuentes";
 import { limitar, ruido } from "./animacion";
 
+import { COLOR } from "../../marca/tema";
 type P2 = [number, number];
 
 // ---------- átomos ----------
@@ -204,7 +205,7 @@ export const MOL_ISOHUMULONA: DatosMolecula = {
 // (x, y) = centro del equipo. `encendido` 0..1 prende la columna y las luces; un pulso recorre la columna enrollada.
 // `muestra` 0..1 hace brillar el puerto de inyección (arriba a la izquierda) cuando entra el aroma.
 export const PUERTO_CROMATOGRAFO: P2 = [-200, -318]; // puerto de inyección, relativo al centro y en unidades del ancho 760
-export const Cromatografo: React.FC<{ x: number; y: number; ancho?: number; t?: number; encendido?: number; muestra?: number; rotulo?: string; acento?: string }> = ({ x, y, ancho = 760, t = 0, encendido = 1, muestra = 0, rotulo = "CROMATÓGRAFO", acento = "#4DD4EC" }) => {
+export const Cromatografo: React.FC<{ x: number; y: number; ancho?: number; t?: number; encendido?: number; muestra?: number; rotulo?: string; acento?: string }> = ({ x, y, ancho = 760, t = 0, encendido = 1, muestra = 0, rotulo = "CROMATÓGRAFO", acento = COLOR.celeste }) => {
   const vueltas = 6;
   const espiral = Array.from({ length: vueltas * 40 + 1 }, (_, i) => {
     const u = i / 40;
@@ -264,11 +265,11 @@ export const Cromatografo: React.FC<{ x: number; y: number; ancho?: number; t?: 
       <polyline
         points={Array.from({ length: 30 }, (_, i) => `${100 + i * 9},${-80 - (encendido * 60 * Math.exp(-(((i - 8 - (t / 6) % 22) / 2) ** 2)) + 6 * Math.abs(ruido(t + i * 7, 3, 3)) * encendido)}`).join(" ")}
         fill="none"
-        stroke="#B6F23E"
+        stroke={COLOR.acento}
         strokeWidth={5}
         strokeLinejoin="round"
       />
-      <text x={110} y={-150} fontFamily={FUENTE_TEXTO} fontWeight={800} fontSize={24} fill="#4DD4EC" opacity={0.85}>
+      <text x={110} y={-150} fontFamily={FUENTE_TEXTO} fontWeight={800} fontSize={24} fill={COLOR.celeste} opacity={0.85}>
         GC × GC
       </text>
       {[0, 1, 2].map((i) => (
@@ -285,7 +286,7 @@ export const Cromatografo: React.FC<{ x: number; y: number; ancho?: number; t?: 
       })}
       {/* placa con el nombre */}
       <rect x={-372} y={240} width={744} height={46} rx={12} fill="#1C2738" />
-      <text x={0} y={274} textAnchor="middle" fontFamily={FUENTE_TEXTO} fontWeight={900} fontSize={30} letterSpacing={4} fill="#F4F7FB">
+      <text x={0} y={274} textAnchor="middle" fontFamily={FUENTE_TEXTO} fontWeight={900} fontSize={30} letterSpacing={4} fill={COLOR.tintaClara}>
         {rotulo}
       </text>
     </svg>
@@ -332,11 +333,11 @@ export const Cromatograma: React.FC<{ x: number; y: number; ancho: number; alto:
         ))}
         <line x1={PAD.izq} y1={base} x2={ancho - PAD.der} y2={base} stroke="rgba(175,192,216,0.6)" strokeWidth={3} />
         <line x1={PAD.izq} y1={PAD.arr - 10} x2={PAD.izq} y2={base} stroke="rgba(175,192,216,0.6)" strokeWidth={3} />
-        <text x={ancho - PAD.der} y={alto - 16} textAnchor="end" fontFamily={FUENTE_TEXTO} fontWeight={700} fontSize={24} fill="#AFC0D8">
+        <text x={ancho - PAD.der} y={alto - 16} textAnchor="end" fontFamily={FUENTE_TEXTO} fontWeight={700} fontSize={24} fill={COLOR.tintaClaraSuave}>
           {eje}
         </text>
         {titulo ? (
-          <text x={PAD.izq + 10} y={PAD.arr - 8} fontFamily={FUENTE_TEXTO} fontWeight={800} fontSize={24} fill="#AFC0D8">
+          <text x={PAD.izq + 10} y={PAD.arr - 8} fontFamily={FUENTE_TEXTO} fontWeight={800} fontSize={24} fill={COLOR.tintaClaraSuave}>
             {titulo}
           </text>
         ) : null}
@@ -350,19 +351,19 @@ export const Cromatograma: React.FC<{ x: number; y: number; ancho: number; alto:
             const ate = atenuar.includes(i) ? 0.35 : 1;
             return (
               <g key={i} opacity={ate}>
-                {resaltado === i ? <path d={d} fill={p.color ?? "#4DD4EC"} opacity={0.6 + 0.3 * Math.sin(t / 4)} filter={`url(#${id}-glow)`} /> : null}
-                <path d={d} fill={p.color ?? "#4DD4EC"} opacity={0.42} />
+                {resaltado === i ? <path d={d} fill={p.color ?? COLOR.celeste} opacity={0.6 + 0.3 * Math.sin(t / 4)} filter={`url(#${id}-glow)`} /> : null}
+                <path d={d} fill={p.color ?? COLOR.celeste} opacity={0.42} />
               </g>
             );
           })}
-          <path d={linea} fill="none" stroke="#4DD4EC" strokeWidth={9} opacity={0.25} filter={`url(#${id}-glow)`} />
+          <path d={linea} fill="none" stroke={COLOR.celeste} strokeWidth={9} opacity={0.25} filter={`url(#${id}-glow)`} />
           <path d={linea} fill="none" stroke="#E8FBFF" strokeWidth={4.5} strokeLinejoin="round" />
         </g>
         {/* cursor de lectura */}
         {avance > 0 && avance < 1 ? (
           <g>
-            <line x1={corte} x2={corte} y1={PAD.arr - 6} y2={base} stroke="#B6F23E" strokeWidth={3} opacity={0.7} />
-            <circle cx={corte} cy={base - limitar(senal(limitar(avance)), 0, 1.05) * h} r={10} fill="#B6F23E" />
+            <line x1={corte} x2={corte} y1={PAD.arr - 6} y2={base} stroke={COLOR.acento} strokeWidth={3} opacity={0.7} />
+            <circle cx={corte} cy={base - limitar(senal(limitar(avance)), 0, 1.05) * h} r={10} fill={COLOR.acento} />
             <circle cx={corte} cy={base - limitar(senal(limitar(avance)), 0, 1.05) * h} r={22} fill="rgba(182,242,62,0.3)" />
           </g>
         ) : null}

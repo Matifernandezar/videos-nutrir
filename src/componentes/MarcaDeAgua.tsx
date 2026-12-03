@@ -1,13 +1,28 @@
-// Marca del canal visible durante todo el video (arriba a la izquierda, dentro de los márgenes seguros).
+// Marca permanente (arriba a la izquierda, dentro de los márgenes seguros): logo de Nutrir + @nutrir.salta.
 import React from "react";
+import { COLOR, MARCA, rgb } from "../marca/tema";
 import { FUENTE_TEXTO } from "../marca/fuentes";
-import { Insignia } from "./Insignia";
+import { LogoNutrir } from "./LogoNutrir";
 
 export const MarcaDeAgua: React.FC = () => (
-  <div style={{ position: "absolute", left: 44, top: 58, display: "flex", alignItems: "center", gap: 12, padding: "8px 16px 8px 10px", borderRadius: 999, background: "rgba(10,18,32,0.55)", opacity: 0.85, pointerEvents: "none" }}>
-    <div style={{ scale: "0.82", transformOrigin: "0 50%" }}>
-      <Insignia tamano={26} />
-    </div>
-    <span style={{ fontFamily: FUENTE_TEXTO, fontWeight: 800, fontSize: 26, color: "#F4F7FB", textShadow: "0 2px 6px rgba(0,0,0,0.6)" }}>@platologico</span>
+  <div
+    style={{
+      position: "absolute",
+      left: 48,
+      top: 60,
+      display: "flex",
+      alignItems: "center",
+      gap: 12,
+      padding: "6px 20px 6px 6px",
+      borderRadius: 999,
+      background: `rgba(${rgb(COLOR.fondo)},0.82)`,
+      border: `2px solid rgba(${rgb(COLOR.primario)},0.25)`,
+      boxShadow: "0 6px 16px rgba(24,38,18,0.18)",
+      opacity: 0.94,
+      pointerEvents: "none",
+    }}
+  >
+    <LogoNutrir diametro={74} sombra={false} />
+    <span style={{ fontFamily: FUENTE_TEXTO, fontWeight: 800, fontSize: 27, color: COLOR.primario, letterSpacing: 0.2 }}>{MARCA.usuario}</span>
   </div>
 );

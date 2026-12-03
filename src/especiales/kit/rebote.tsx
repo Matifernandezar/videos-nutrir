@@ -8,6 +8,7 @@ import { useCurrentFrame } from "remotion";
 import { FUENTE_TEXTO } from "../../marca/fuentes";
 import { CURVA, lerp, limitar } from "./animacion";
 
+import { COLOR } from "../../marca/tema";
 type P2 = [number, number];
 
 export type CicloRebote = { baja: number; sube: number }; // cuánto baja con la dosis y hasta dónde rebota (0 = normal)
@@ -63,7 +64,7 @@ export const CurvaRebote: React.FC<{
   const d = pts.map((p, i) => `${i ? "L" : "M"} ${p[0].toFixed(1)} ${p[1].toFixed(1)}`).join(" ");
   const fin = pts[pts.length - 1];
   const vFin = valorRebote(limitar(avance), ciclos, inicio);
-  const colorFin = vFin > 0.05 ? "#FF5E5B" : vFin < -0.05 ? "#F4F7FB" : "#FFC53D";
+  const colorFin = vFin > 0.05 ? COLOR.coral : vFin < -0.05 ? COLOR.tintaClara : COLOR.ambar;
   return (
     <svg width={ancho} height={alto} viewBox={`${x} ${y} ${ancho} ${alto}`} style={{ position: "absolute", left: x, top: y, overflow: "visible", opacity: o }}>
       <defs>
@@ -79,16 +80,16 @@ export const CurvaRebote: React.FC<{
           <feGaussianBlur stdDeviation="6" />
         </filter>
       </defs>
-      <rect x={x} y={y} width={ancho} height={alto} rx={28} fill="rgba(10,18,32,0.85)" stroke="rgba(175,192,216,0.35)" strokeWidth={3} />
+      <rect x={x} y={y} width={ancho} height={alto} rx={28} fill="rgba(24,38,18,0.88)" stroke="rgba(250,245,232,0.3)" strokeWidth={3} />
       <rect x={g.x0} y={y + 60} width={g.x1 - g.x0} height={g.base - y - 60} fill="url(#rebote-arriba)" />
       <rect x={g.x0} y={g.base} width={g.x1 - g.x0} height={y + alto - 54 - g.base} fill="url(#rebote-abajo)" />
       <text x={g.x0 + 12} y={y + 92} fontFamily={FUENTE_TEXTO} fontWeight={900} fontSize={30} fill="#FF8A88">
         {arriba} ↑
       </text>
-      <text x={g.x0 + 12} y={y + alto - 70} fontFamily={FUENTE_TEXTO} fontWeight={900} fontSize={30} fill="#F4F7FB">
+      <text x={g.x0 + 12} y={y + alto - 70} fontFamily={FUENTE_TEXTO} fontWeight={900} fontSize={30} fill={COLOR.tintaClara}>
         {abajo} ↓
       </text>
-      <text x={x + 40} y={g.base} fontFamily={FUENTE_TEXTO} fontWeight={800} fontSize={26} fill="#AFC0D8" transform={`rotate(-90 ${x + 40} ${g.base})`} textAnchor="middle">
+      <text x={x + 40} y={g.base} fontFamily={FUENTE_TEXTO} fontWeight={800} fontSize={26} fill={COLOR.tintaClaraSuave} transform={`rotate(-90 ${x + 40} ${g.base})`} textAnchor="middle">
         {titulo}
       </text>
       <line x1={g.x0} y1={g.base} x2={g.x1} y2={g.base} stroke="#FFC53D" strokeWidth={4} strokeDasharray="14 12" />
@@ -104,7 +105,7 @@ export const CurvaRebote: React.FC<{
           <g key={i} opacity={visible ? 1 : 0.25}>
             <line x1={px} y1={y + 56} x2={px} y2={y + alto - 50} stroke="rgba(77,212,236,0.35)" strokeWidth={3} strokeDasharray="6 8" />
             <path d={`M ${px} ${y + 18} q 14 20 14 30 a 14 14 0 0 1 -28 0 q 0 -10 14 -30 Z`} fill="#4DD4EC" stroke="#E6FBFF" strokeWidth={2.5} />
-            <text x={px} y={y + alto - 16} fontFamily={FUENTE_TEXTO} fontWeight={800} fontSize={26} fill="#AFC0D8" textAnchor="middle">
+            <text x={px} y={y + alto - 16} fontFamily={FUENTE_TEXTO} fontWeight={800} fontSize={26} fill={COLOR.tintaClaraSuave} textAnchor="middle">
               {dosis} {i + 1}
             </text>
           </g>
@@ -114,7 +115,7 @@ export const CurvaRebote: React.FC<{
         <>
           <path d={d} stroke="#FF5E5B" strokeWidth={14} fill="none" opacity={0.45} filter="url(#rebote-brillo)" strokeLinejoin="round" />
           <path d={d} stroke="#FF7A78" strokeWidth={7} fill="none" strokeLinejoin="round" strokeLinecap="round" />
-          <circle cx={fin[0]} cy={fin[1]} r={16 + 3 * Math.sin(f / 4)} fill={colorFin} stroke="#0A1220" strokeWidth={4} />
+          <circle cx={fin[0]} cy={fin[1]} r={16 + 3 * Math.sin(f / 4)} fill={colorFin} stroke={COLOR.pausa} strokeWidth={4} />
         </>
       ) : null}
     </svg>
@@ -123,7 +124,7 @@ export const CurvaRebote: React.FC<{
 
 // Rueda de pasos (círculo vicioso). `avance` = cuántos pasos se ven (puede ser fraccionario); las flechas corren con `giro`.
 export type PasoCiclo = { texto: string; color: string; icono?: React.ReactNode };
-export const CicloVicioso: React.FC<{ x: number; y: number; radio?: number; pasos: PasoCiclo[]; avance: number; centro?: string; colorCentro?: string; tamano?: number; o?: number }> = ({ x, y, radio = 300, pasos, avance, centro, colorCentro = "#FF5E5B", tamano = 34, o = 1 }) => {
+export const CicloVicioso: React.FC<{ x: number; y: number; radio?: number; pasos: PasoCiclo[]; avance: number; centro?: string; colorCentro?: string; tamano?: number; o?: number }> = ({ x, y, radio = 300, pasos, avance, centro, colorCentro = COLOR.coral, tamano = 34, o = 1 }) => {
   const f = useCurrentFrame();
   const n = pasos.length;
   const ang = (i: number) => -Math.PI / 2 + (i / n) * Math.PI * 2;
@@ -133,7 +134,7 @@ export const CicloVicioso: React.FC<{ x: number; y: number; radio?: number; paso
       <svg width={1080} height={1920} style={{ position: "absolute", inset: 0, overflow: "visible" }}>
         <defs>
           <marker id="ciclo-punta" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto">
-            <path d="M 0 0 L 10 5 L 0 10 Z" fill="#F4F7FB" />
+            <path d="M 0 0 L 10 5 L 0 10 Z" fill={COLOR.tintaClara} />
           </marker>
         </defs>
         {pasos.map((_, i) => {
@@ -158,7 +159,7 @@ export const CicloVicioso: React.FC<{ x: number; y: number; radio?: number; paso
         if (e <= 0) return null;
         const [px, py] = pos(i);
         return (
-          <div key={i} style={{ position: "absolute", left: px, top: py, translate: "-50% -50%", scale: String(0.4 + 0.6 * e), opacity: limitar(e * 2), display: "flex", alignItems: "center", gap: 10, padding: `${tamano * 0.26}px ${tamano * 0.56}px`, borderRadius: 999, background: "rgba(10,18,32,0.94)", border: `5px solid ${p.color}`, fontFamily: FUENTE_TEXTO, fontWeight: 900, fontSize: tamano, color: p.color, whiteSpace: "nowrap", boxShadow: `0 10px 26px rgba(0,0,0,0.5), 0 0 22px ${p.color}55` }}>
+          <div key={i} style={{ position: "absolute", left: px, top: py, translate: "-50% -50%", scale: String(0.4 + 0.6 * e), opacity: limitar(e * 2), display: "flex", alignItems: "center", gap: 10, padding: `${tamano * 0.26}px ${tamano * 0.56}px`, borderRadius: 999, background: COLOR.panelFuerte, border: `5px solid ${p.color}`, fontFamily: FUENTE_TEXTO, fontWeight: 900, fontSize: tamano, color: p.color, whiteSpace: "nowrap", boxShadow: `0 10px 26px rgba(0,0,0,0.5), 0 0 22px ${p.color}55` }}>
             {p.icono}
             {p.texto}
           </div>

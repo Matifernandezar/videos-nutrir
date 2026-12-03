@@ -4,8 +4,9 @@ import React from "react";
 import { useCurrentFrame } from "remotion";
 import { FUENTE_TEXTO } from "../../marca/fuentes";
 
-const CORAL = "#FF5E5B";
-const CELESTE = "#4DD4EC";
+import { COLOR } from "../../marca/tema";
+const CORAL = COLOR.coral;
+const CELESTE = COLOR.celeste;
 
 // Corazón que late. `periodo` = cuadros entre latidos (30 = 60 por minuto; 8 = muy acelerado).
 export const CorazonLatido: React.FC<{ x: number; y: number; o?: number; tam?: number; periodo?: number; color?: string; halo?: boolean }> = ({ x, y, o = 1, tam = 70, periodo = 8, color = CORAL, halo = true }) => {
@@ -33,7 +34,7 @@ export const Electro: React.FC<{ x: number; y: number; o?: number; ancho?: numbe
   }).join(" ");
   return (
     <svg width={ancho} height={110} viewBox={`0 -55 ${ancho} 110`} style={{ position: "absolute", left: x, top: y, opacity: o }}>
-      <rect x={0} y={-55} width={ancho} height={110} rx={18} fill="rgba(10,18,32,0.88)" stroke={color} strokeWidth={4} />
+      <rect x={0} y={-55} width={ancho} height={110} rx={18} fill="rgba(24,38,18,0.9)" stroke={color} strokeWidth={4} />
       <polyline points={pts} fill="none" stroke={color} strokeWidth={5} strokeLinejoin="round" />
     </svg>
   );
@@ -46,15 +47,15 @@ export const Tanque: React.FC<{ x: number; y?: number; alto?: number; nivel: num
   const ola = Math.sin(f / 6) * 6 * (nivel > 0.02 ? 1 : 0);
   return (
     <>
-      <div style={{ position: "absolute", left: x, top: y - 70, translate: "-50% 0", fontFamily: FUENTE_TEXTO, fontWeight: 900, fontSize: 34, color: "#F4F7FB", whiteSpace: "nowrap" }}>{titulo}</div>
-      <div style={{ position: "absolute", left: x - 140, top: y, width: 280, height: alto, borderRadius: 40, border: "8px solid rgba(244,247,251,0.75)", overflow: "hidden", background: "rgba(10,18,32,0.6)" }}>
+      <div style={{ position: "absolute", left: x, top: y - 70, translate: "-50% 0", fontFamily: FUENTE_TEXTO, fontWeight: 900, fontSize: 34, color: COLOR.tintaClara, whiteSpace: "nowrap" }}>{titulo}</div>
+      <div style={{ position: "absolute", left: x - 140, top: y, width: 280, height: alto, borderRadius: 40, border: "8px solid rgba(250,245,232,0.75)", overflow: "hidden", background: "rgba(24,38,18,0.55)" }}>
         <div style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: Math.max(0, h + ola), overflow: "hidden", background: `linear-gradient(180deg, ${color} 0%, ${color}CC 100%)` }}>
           {fibras
             ? Array.from({ length: Math.ceil(alto / 56) }, (_, i) => <div key={i} style={{ position: "absolute", left: 16, right: 16, bottom: 14 + i * 56, height: 22, borderRadius: 11, background: "rgba(120,30,50,0.45)", opacity: i * 56 + 30 < h ? 1 : 0 }} />)
             : Array.from({ length: 7 }, (_, i) => <div key={i} style={{ position: "absolute", left: 30 + ((i * 67) % 200), bottom: 20 + ((i * 91 + f * 1.5) % Math.max(60, h - 40)), width: 40, height: 40, borderRadius: 20, background: "rgba(255,255,255,0.25)" }} />)}
         </div>
       </div>
-      {estado ? <div style={{ position: "absolute", left: x, top: y + alto + 40, translate: "-50% 0", padding: "10px 22px", borderRadius: 999, background: "rgba(10,18,32,0.92)", border: `4px solid ${colorEstado}`, fontFamily: FUENTE_TEXTO, fontWeight: 900, fontSize: 30, color: "#F4F7FB", whiteSpace: "nowrap", opacity: oEstado }}>{estado}</div> : null}
+      {estado ? <div style={{ position: "absolute", left: x, top: y + alto + 40, translate: "-50% 0", padding: "10px 22px", borderRadius: 999, background: COLOR.panelFuerte, border: `4px solid ${colorEstado}`, fontFamily: FUENTE_TEXTO, fontWeight: 900, fontSize: 30, color: COLOR.tinta, whiteSpace: "nowrap", opacity: oEstado }}>{estado}</div> : null}
     </>
   );
 };

@@ -22,7 +22,7 @@ export const Etiqueta2: React.FC<{ x: number; y: number; t1: string; t2: string;
         <line x1={x} y1={y} x2={punto[0]} y2={punto[1]} stroke={color} strokeWidth={4} strokeDasharray="2 10" strokeLinecap="round" />
         <circle cx={punto[0]} cy={punto[1]} r={8} fill={color} />
       </svg>
-      <div style={{ position: "absolute", left: x, top: y, translate: "-50% -50%", opacity: o, padding: "10px 26px", borderRadius: 18, background: "rgba(10,18,32,0.92)", border: `4px solid ${color}`, textAlign: "center", fontFamily: FUENTE_TEXTO, whiteSpace: "nowrap" }}>
+      <div style={{ position: "absolute", left: x, top: y, translate: "-50% -50%", opacity: o, padding: "10px 26px", borderRadius: 18, background: COLOR.panelFuerte, border: `4px solid ${color}`, textAlign: "center", fontFamily: FUENTE_TEXTO, whiteSpace: "nowrap" }}>
         <div style={{ fontWeight: 900, fontSize: 32, color: COLOR.tinta }}>{t1}</div>
         <div style={{ fontWeight: 700, fontSize: 26, color }}>{t2}</div>
       </div>

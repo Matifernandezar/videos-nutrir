@@ -7,6 +7,7 @@ import { Aparecer, CURVA, Dato, Tachado, tramoK } from "../kit";
 import { M } from "../matute/arte";
 import { ORO_K } from "../ketamina/arte";
 
+import { COLOR } from "../../marca/tema";
 export const IconoPersona: React.FC<{ tam?: number; color?: string }> = ({ tam = 150, color = M.celeste }) => (
   <svg width={tam} height={tam} viewBox="-60 -60 120 120" style={{ display: "block", filter: `drop-shadow(0 0 14px ${color}88)` }}>
     <circle cx={0} cy={-26} r={22} fill={color} />
@@ -29,10 +30,10 @@ export const ChipTachado: React.FC<{ texto: string; x: number; y: number; desde:
 export const AvisoInformativo: React.FC<{ desde?: number; lineas: string[]; x?: number; y?: number; ancho?: number }> = ({ desde = 10, lineas, x = 50, y = 1108, ancho = 650 }) => {
   const f = useCurrentFrame();
   return (
-    <div style={{ position: "absolute", left: x, top: y, width: ancho, padding: "12px 20px 14px", borderRadius: 22, background: "rgba(10,18,32,0.94)", border: `4px solid ${ORO_K}`, opacity: tramo(f, desde, desde + 8), translate: `0px ${(1 - tramoK(f, desde, desde + 10, CURVA.entra)) * 30}px`, boxShadow: "0 10px 30px rgba(0,0,0,0.5)" }}>
+    <div style={{ position: "absolute", left: x, top: y, width: ancho, padding: "12px 20px 14px", borderRadius: 22, background: COLOR.panelFuerte, border: `4px solid ${ORO_K}`, opacity: tramo(f, desde, desde + 8), translate: `0px ${(1 - tramoK(f, desde, desde + 10, CURVA.entra)) * 30}px`, boxShadow: "0 10px 30px rgba(0,0,0,0.5)" }}>
       <div style={{ fontFamily: FUENTE_TEXTO, fontWeight: 900, fontSize: 30, color: ORO_K, letterSpacing: 1, marginBottom: 6 }}>⚠ AVISO</div>
       {lineas.map((l, i) => (
-        <div key={i} style={{ fontFamily: FUENTE_TEXTO, fontWeight: 700, fontSize: 27, lineHeight: 1.22, color: M.tinta }}>{l}</div>
+        <div key={i} style={{ fontFamily: FUENTE_TEXTO, fontWeight: 700, fontSize: 27, lineHeight: 1.22, color: COLOR.tinta }}>{l}</div>
       ))}
     </div>
   );

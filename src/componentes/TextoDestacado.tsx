@@ -1,6 +1,6 @@
 import React from "react";
 import { interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
-import { COLOR, SOMBRA_TEXTO, colorAcento, type Acento } from "../marca/tema";
+import { COLOR, colorAcento, sombraPara, type Acento } from "../marca/tema";
 import { FUENTE_TITULO } from "../marca/fuentes";
 import { palabrasConDestacado } from "../video/texto";
 
@@ -58,7 +58,7 @@ export const TextoDestacado: React.FC<{
         lineHeight: interlineado,
         letterSpacing: "-0.01em",
         color,
-        textShadow: SOMBRA_TEXTO,
+        textShadow: sombraPara(color),
         textAlign: alineacion,
       }}
     >
@@ -80,14 +80,14 @@ export const TextoDestacado: React.FC<{
               translate: `0px ${(1 - s) * tamano * 0.45}px`,
               scale: String((0.7 + 0.3 * s) * latido),
               color,
-              textShadow: SOMBRA_TEXTO,
+              textShadow: sombraPara(color),
               whiteSpace: "nowrap",
             }}
           >
             {p.partes.map((parte, j) => (
               <span
                 key={j}
-                style={parte.destacado ? { color: tono, textShadow: `${SOMBRA_TEXTO}, 0 0 34px ${tono}66` } : undefined}
+                style={parte.destacado ? { color: tono, textShadow: `${sombraPara(color)}, 0 0 34px ${tono}66` } : undefined}
               >
                 {parte.texto}
               </span>

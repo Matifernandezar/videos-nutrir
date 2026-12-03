@@ -113,7 +113,7 @@ export const MatuteDePie: React.FC<{ x: number; top: number; t: number; camina?:
 const rebotar = Easing.out(Easing.back(2.2));
 
 export const Chip: React.FC<{ texto: string; x: number; y: number; o: number; borde?: string; tam?: number }> = ({ texto, x, y, o, borde = M.violeta, tam = 34 }) => (
-  <div style={{ position: "absolute", left: x, top: y, translate: `-50% calc(-50% + ${((1 - o) * 14).toFixed(1)}px)`, scale: String(0.6 + 0.4 * rebotar(Math.min(1, Math.max(0, o)))), padding: "10px 22px", borderRadius: 999, background: "rgba(10,18,32,0.88)", border: `4px solid ${borde}`, fontFamily: FUENTE_TEXTO, fontWeight: 800, fontSize: tam, color: M.tinta, whiteSpace: "nowrap", opacity: Math.min(1, o * 1.4) }}>
+  <div style={{ position: "absolute", left: x, top: y, translate: `-50% calc(-50% + ${((1 - o) * 14).toFixed(1)}px)`, scale: String(0.6 + 0.4 * rebotar(Math.min(1, Math.max(0, o)))), padding: "10px 22px", borderRadius: 999, background: COLOR.panelFuerte, border: `4px solid ${borde}`, fontFamily: FUENTE_TEXTO, fontWeight: 800, fontSize: tam, color: COLOR.tinta, whiteSpace: "nowrap", opacity: Math.min(1, o * 1.4) }}>
     {texto}
   </div>
 );
@@ -122,7 +122,7 @@ export const Chip: React.FC<{ texto: string; x: number; y: number; o: number; bo
 export const Tarjeta: React.FC<{ arriba: string; abajo: string; e: number; y?: number }> = ({ arriba, abajo, e, y = 420 }) => {
   if (useModoUnificado()) return null; // en la película continua no hay placas de parte
   return (
-  <div style={{ position: "absolute", left: 540, top: y, translate: "-50% -50%", scale: String(e), opacity: Math.min(1, e * 1.5), padding: "26px 44px", borderRadius: 28, background: "rgba(10,18,32,0.94)", border: `6px solid ${M.lima}`, textAlign: "center" }}>
+  <div style={{ position: "absolute", left: 540, top: y, translate: "-50% -50%", scale: String(e), opacity: Math.min(1, e * 1.5), padding: "26px 44px", borderRadius: 28, background: COLOR.panelFuerte, border: `6px solid ${M.lima}`, textAlign: "center" }}>
     <div style={{ fontFamily: FUENTE_TEXTO, fontWeight: 800, fontSize: 36, color: COLOR.tintaSuave, letterSpacing: 3 }}>{arriba}</div>
     <div style={{ fontFamily: FUENTE_TEXTO, fontWeight: 900, fontSize: 66, color: M.lima, whiteSpace: "nowrap" }}>{abajo}</div>
   </div>

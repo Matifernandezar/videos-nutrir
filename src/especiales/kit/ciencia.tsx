@@ -6,8 +6,9 @@ import { FUENTE_TEXTO } from "../../marca/fuentes";
 import { CURVA, limitar, tramoK } from "./animacion";
 import { Trazo } from "./graficos";
 
+import { COLOR, tintaSobre } from "../../marca/tema";
 type P2 = [number, number];
-const TINTA = "#F4F7FB";
+const TINTA = COLOR.tintaClara;
 
 // ---------- luz que viaja como onda ----------
 // Recorre la poligonal `puntos` (fuente → impacto → rebote o salida) a partir de `desde` a `velocidad` px por cuadro.
@@ -249,7 +250,7 @@ export const EquipoCromatografo: React.FC<{ x: number; y: number; ancho?: number
 // (x, y) = esquina superior izquierda del área. Cada pico: posición `u` (0..1), `alto` (0..1), `ancho` (0..1, sigma),
 // color y etiqueta opcional. `resaltar` = índice del pico que brilla y late (el «responsable»).
 export type PicoCromatograma = { u: number; alto: number; ancho?: number; color?: string; etiqueta?: string };
-export const CromatogramaPicos: React.FC<{ x: number; y: number; ancho: number; alto: number; picos: PicoCromatograma[]; avance: number; resaltar?: number; brilloResalte?: number; color?: string; tamano?: number; ejeX?: string }> = ({ x, y, ancho, alto, picos, avance, resaltar, brilloResalte = 1, color = "#4DD4EC", tamano = 26, ejeX = "tiempo →" }) => {
+export const CromatogramaPicos: React.FC<{ x: number; y: number; ancho: number; alto: number; picos: PicoCromatograma[]; avance: number; resaltar?: number; brilloResalte?: number; color?: string; tamano?: number; ejeX?: string }> = ({ x, y, ancho, alto, picos, avance, resaltar, brilloResalte = 1, color = COLOR.celeste, tamano = 26, ejeX = "tiempo →" }) => {
   const f = useCurrentFrame();
   const base = alto - 20;
   const valor = (u: number) => picos.reduce((acc, p) => acc + p.alto * Math.exp(-((u - p.u) ** 2) / (2 * (p.ancho ?? 0.012) ** 2)), 0);
@@ -303,7 +304,7 @@ export const CromatogramaPicos: React.FC<{ x: number; y: number; ancho: number; 
 // Tronco desde la raíz (x, y) hacia arriba que se abre en ramas; cada rama termina en un ícono con su etiqueta.
 // `desde`: cuadro en que empieza a crecer. `enlace`: arco punteado entre las dos primeras puntas con un texto («primos»).
 export type RamaArbol = { texto: string; color: string; icono: React.ReactNode; desde?: number };
-export const ArbolFamilia: React.FC<{ x: number; y: number; ancho: number; alto: number; desde: number; raiz: string; ramas: RamaArbol[]; enlace?: { texto: string; desde: number; color?: string }; color?: string; tamano?: number; radioIcono?: number }> = ({ x, y, ancho, alto, desde, raiz, ramas, enlace, color = "#4DD4EC", tamano = 38, radioIcono = 110 }) => {
+export const ArbolFamilia: React.FC<{ x: number; y: number; ancho: number; alto: number; desde: number; raiz: string; ramas: RamaArbol[]; enlace?: { texto: string; desde: number; color?: string }; color?: string; tamano?: number; radioIcono?: number }> = ({ x, y, ancho, alto, desde, raiz, ramas, enlace, color = COLOR.celeste, tamano = 38, radioIcono = 110 }) => {
   const f = useCurrentFrame();
   const horquilla: P2 = [x, y - alto * 0.42];
   const puntas: P2[] = ramas.map((_, i) => [x - ancho / 2 + (ramas.length === 1 ? ancho / 2 : (ancho * i) / (ramas.length - 1)), y - alto]);
@@ -327,7 +328,7 @@ export const ArbolFamilia: React.FC<{ x: number; y: number; ancho: number; alto:
         if (e <= 0) return null;
         return (
           <div key={i} style={{ position: "absolute", left: p[0], top: p[1], translate: "-50% -50%", scale: String(0.4 + 0.6 * e), opacity: limitar(e * 1.5) }}>
-            <div style={{ position: "relative", width: radioIcono * 2, height: radioIcono * 2, borderRadius: "50%", background: "radial-gradient(circle at 40% 35%, #1D3456 0%, #0C1628 80%)", border: `7px solid ${ramas[i].color}`, boxShadow: `0 0 34px ${ramas[i].color}66, 0 14px 30px rgba(0,0,0,0.5)` }}>
+            <div style={{ position: "relative", width: radioIcono * 2, height: radioIcono * 2, borderRadius: "50%", background: "radial-gradient(circle at 40% 35%, #2E4521 0%, #182612 80%)", border: `7px solid ${ramas[i].color}`, boxShadow: `0 0 34px ${ramas[i].color}66, 0 14px 30px rgba(0,0,0,0.5)` }}>
               {ramas[i].icono}
             </div>
             <div style={{ position: "absolute", left: "50%", top: radioIcono * 2 + 16, translate: "-50% 0", fontFamily: FUENTE_TEXTO, fontWeight: 900, fontSize: tamano, color: ramas[i].color, whiteSpace: "nowrap", textShadow: "0 3px 10px rgba(0,0,0,0.7)" }}>{ramas[i].texto}</div>
@@ -335,12 +336,12 @@ export const ArbolFamilia: React.FC<{ x: number; y: number; ancho: number; alto:
         );
       })}
       {eRaiz > 0 ? (
-        <div style={{ position: "absolute", left: x, top: y, translate: "-50% -50%", scale: String(0.5 + 0.5 * eRaiz), opacity: limitar(eRaiz * 1.5), padding: `${tamano * 0.3}px ${tamano * 0.7}px`, borderRadius: 999, background: "rgba(10,18,32,0.94)", border: `5px solid ${color}`, fontFamily: FUENTE_TEXTO, fontWeight: 900, fontSize: tamano, color: TINTA, whiteSpace: "nowrap", boxShadow: `0 0 30px ${color}55` }}>
+        <div style={{ position: "absolute", left: x, top: y, translate: "-50% -50%", scale: String(0.5 + 0.5 * eRaiz), opacity: limitar(eRaiz * 1.5), padding: `${tamano * 0.3}px ${tamano * 0.7}px`, borderRadius: 999, background: COLOR.panelFuerte, border: `5px solid ${color}`, fontFamily: FUENTE_TEXTO, fontWeight: 900, fontSize: tamano, color: COLOR.tinta, whiteSpace: "nowrap", boxShadow: `0 0 30px ${color}55` }}>
           {raiz}
         </div>
       ) : null}
       {enlace && puntas.length > 1 && f >= enlace.desde + 8 ? (
-        <div style={{ position: "absolute", left: (puntas[0][0] + puntas[1][0]) / 2, top: puntas[0][1] - radioIcono * 1.2, translate: "-50% -50%", scale: String(0.5 + 0.5 * tramoK(f, enlace.desde + 8, enlace.desde + 20, CURVA.rebote)), padding: "10px 26px", borderRadius: 999, background: enlace.color ?? "#FFC53D", fontFamily: FUENTE_TEXTO, fontWeight: 900, fontSize: tamano * 0.9, color: "#0A1220", whiteSpace: "nowrap", boxShadow: "0 10px 26px rgba(0,0,0,0.45)" }}>
+        <div style={{ position: "absolute", left: (puntas[0][0] + puntas[1][0]) / 2, top: puntas[0][1] - radioIcono * 1.2, translate: "-50% -50%", scale: String(0.5 + 0.5 * tramoK(f, enlace.desde + 8, enlace.desde + 20, CURVA.rebote)), padding: "10px 26px", borderRadius: 999, background: enlace.color ?? COLOR.ambar, fontFamily: FUENTE_TEXTO, fontWeight: 900, fontSize: tamano * 0.9, color: tintaSobre(enlace.color ?? COLOR.ambar), whiteSpace: "nowrap", boxShadow: "0 10px 26px rgba(0,0,0,0.45)" }}>
           {enlace.texto}
         </div>
       ) : null}
@@ -358,7 +359,7 @@ export const LupaAumento: React.FC<{ x: number; y: number; radio?: number; angul
         <line x1={mango[0][0]} y1={mango[0][1]} x2={mango[1][0]} y2={mango[1][1]} stroke="#3A2A20" strokeWidth={radio * 0.34} strokeLinecap="round" />
         <line x1={mango[0][0]} y1={mango[0][1]} x2={mango[1][0]} y2={mango[1][1]} stroke="#6B4A36" strokeWidth={radio * 0.2} strokeLinecap="round" />
       </svg>
-      <div style={{ position: "absolute", left: x - radio, top: y - radio, width: radio * 2, height: radio * 2, borderRadius: "50%", overflow: "hidden", background: "radial-gradient(circle at 40% 35%, #1D3456 0%, #0C1628 85%)", border: `${radio * 0.12}px solid ${color}`, boxShadow: `0 0 0 4px #5A6578, 0 16px 34px rgba(0,0,0,0.5)` }}>
+      <div style={{ position: "absolute", left: x - radio, top: y - radio, width: radio * 2, height: radio * 2, borderRadius: "50%", overflow: "hidden", background: "radial-gradient(circle at 40% 35%, #2E4521 0%, #182612 85%)", border: `${radio * 0.12}px solid ${color}`, boxShadow: `0 0 0 4px #5A6578, 0 16px 34px rgba(0,0,0,0.5)` }}>
         <div style={{ position: "absolute", left: radio, top: radio, width: 0, height: 0 }}>{children}</div>
         <div style={{ position: "absolute", left: radio * 0.25, top: radio * 0.18, width: radio * 0.7, height: radio * 0.36, borderRadius: "50%", background: "rgba(255,255,255,0.18)", rotate: "-30deg" }} />
       </div>

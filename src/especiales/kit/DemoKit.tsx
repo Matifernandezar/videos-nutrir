@@ -79,7 +79,7 @@ const Graficos: React.FC = () => {
 
 // Efectos y gráficos del cuerpo (kit/efectos.tsx y kit/cuerpo.tsx).
 const Pildora: React.FC<{ texto: string; color: string }> = ({ texto, color }) => (
-  <div style={{ padding: "12px 26px", borderRadius: 999, background: "rgba(10,18,32,0.92)", border: `5px solid ${color}`, fontFamily: FUENTE_TEXTO, fontWeight: 900, fontSize: 36, color: COLOR.tinta, whiteSpace: "nowrap" }}>{texto}</div>
+  <div style={{ padding: "12px 26px", borderRadius: 999, background: COLOR.panelFuerte, border: `5px solid ${color}`, fontFamily: FUENTE_TEXTO, fontWeight: 900, fontSize: 36, color: COLOR.tinta, whiteSpace: "nowrap" }}>{texto}</div>
 );
 const Efectos: React.FC = () => {
   const f = useCurrentFrame();
@@ -94,7 +94,7 @@ const Efectos: React.FC = () => {
         <Aparecer desde={40} x={270} y={500} tipo="desliza"><Pildora texto="desliza" color={COLOR.violeta} /></Aparecer>
         <Aparecer desde={48} x={790} y={500} tipo="gira"><Pildora texto="gira" color={COLOR.ambar} /></Aparecer>
         <div style={{ position: "absolute", left: 540, top: 650, translate: "-50% -50%" }}>
-          <div style={{ position: "relative", padding: "14px 34px", borderRadius: 24, background: "rgba(10,18,32,0.92)", fontFamily: FUENTE_TEXTO, fontWeight: 900, fontSize: 52, color: COLOR.tinta, whiteSpace: "nowrap" }}>
+          <div style={{ position: "relative", padding: "14px 34px", borderRadius: 24, background: COLOR.panelFuerte, fontFamily: FUENTE_TEXTO, fontWeight: 900, fontSize: 52, color: COLOR.tinta, whiteSpace: "nowrap" }}>
             “Un mito cualquiera”
             <div style={{ position: "absolute", left: 10, top: 4 }}>
               <Tachado desde={56} ancho={520} alto={76} />

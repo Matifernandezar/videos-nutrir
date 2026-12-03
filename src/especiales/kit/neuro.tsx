@@ -5,6 +5,7 @@
 import React from "react";
 import { useCurrentFrame } from "remotion";
 import { FUENTE_TEXTO } from "../../marca/fuentes";
+import { COLOR } from "../../marca/tema";
 import type { Atomo, Enlace } from "./ciencia";
 
 type P2 = [number, number];
@@ -111,7 +112,7 @@ export const ReceptorMembrana: React.FC<{ x: number; y: number; ancho?: number; 
         <g>
           <ellipse cx={x + 40} cy={y + 150} rx={90} ry={44} fill={color} opacity={0.25 + 0.5 * activo} />
           {activo > 0.05 ? <ellipse cx={x + 40} cy={y + 150} rx={120} ry={62} fill={color} opacity={0.5 * activo} filter={`url(#${id}-halo)`} /> : null}
-          <text x={x + 40} y={y + 160} textAnchor="middle" fontFamily={FUENTE_TEXTO} fontWeight={900} fontSize={28} fill="#F4F7FB" opacity={0.5 + 0.5 * activo}>proteína G</text>
+          <text x={x + 40} y={y + 160} textAnchor="middle" fontFamily={FUENTE_TEXTO} fontWeight={900} fontSize={28} fill="#FAF5E8" opacity={0.5 + 0.5 * activo}>proteína G</text>
         </g>
       ) : null}
       {/* hélices / subunidades */}
@@ -130,7 +131,7 @@ export const ReceptorMembrana: React.FC<{ x: number; y: number; ancho?: number; 
       {tipo === "gpcr" ? (
         <g>
           {ocupado > 0.02 ? <ellipse cx={x} cy={y - 100} rx={110} ry={50} fill="#FFE08A" opacity={0.7 * ocupado} filter={`url(#${id}-halo)`} /> : null}
-          <path d={`M ${x - 92} ${y - 96} Q ${x - 70} ${y - 30} ${x} ${y - 34} Q ${x + 70} ${y - 30} ${x + 92} ${y - 96}`} fill="rgba(10,10,30,0.55)" stroke={ocupado > 0.5 ? "#FFE08A" : "#F4F7FB"} strokeWidth={4} strokeDasharray={ocupado > 0.5 ? undefined : "10 8"} />
+          <path d={`M ${x - 92} ${y - 96} Q ${x - 70} ${y - 30} ${x} ${y - 34} Q ${x + 70} ${y - 30} ${x + 92} ${y - 96}`} fill="rgba(10,10,30,0.55)" stroke={ocupado > 0.5 ? "#FFE08A" : "#FAF5E8"} strokeWidth={4} strokeDasharray={ocupado > 0.5 ? undefined : "10 8"} />
         </g>
       ) : (
         <g>
@@ -149,7 +150,7 @@ export const ReceptorMembrana: React.FC<{ x: number; y: number; ancho?: number; 
         </g>
       )}
       {etiqueta ? (
-        <text x={x} y={y + (tipo === "gpcr" ? 240 : 150)} textAnchor="middle" fontFamily={FUENTE_TEXTO} fontWeight={900} fontSize={44} fill={color} stroke="#0A1220" strokeWidth={8} paintOrder="stroke">
+        <text x={x} y={y + (tipo === "gpcr" ? 240 : 150)} textAnchor="middle" fontFamily={FUENTE_TEXTO} fontWeight={900} fontSize={44} fill={color} stroke="#182612" strokeWidth={8} paintOrder="stroke">
           {etiqueta}
         </text>
       ) : null}
@@ -260,11 +261,11 @@ export const CablesCerebro: React.FC<{ puntos: P2[]; pares: [number, number][]; 
 };
 
 // ---------- nodo que brilla (centro de una red) ----------
-export const NodoRed: React.FC<{ x: number; y: number; r?: number; luz: number; color?: string }> = ({ x, y, r = 34, luz, color = "#FFC53D" }) => {
+export const NodoRed: React.FC<{ x: number; y: number; r?: number; luz: number; color?: string }> = ({ x, y, r = 34, luz, color = COLOR.acento }) => {
   const f = useCurrentFrame();
   const late = 1 + 0.08 * Math.sin(f / 6) * luz;
   return (
-    <div style={{ position: "absolute", left: x - r, top: y - r, width: 2 * r, height: 2 * r, borderRadius: "50%", scale: String(late), background: `radial-gradient(circle at 40% 35%, #FFFFFF 0%, ${color} 45%, rgba(0,0,0,0.6) 100%)`, opacity: 0.25 + 0.75 * luz, boxShadow: `0 0 ${50 * luz}px ${18 * luz}px ${color}88`, border: "4px solid rgba(10,18,32,0.8)" }} />
+    <div style={{ position: "absolute", left: x - r, top: y - r, width: 2 * r, height: 2 * r, borderRadius: "50%", scale: String(late), background: `radial-gradient(circle at 40% 35%, #FFFFFF 0%, ${color} 45%, rgba(0,0,0,0.6) 100%)`, opacity: 0.25 + 0.75 * luz, boxShadow: `0 0 ${50 * luz}px ${18 * luz}px ${color}88`, border: "4px solid rgba(24,38,18,0.8)" }} />
   );
 };
 
@@ -278,8 +279,8 @@ export const Mascara: React.FC<{ x: number; y: number; ancho?: number; rot?: num
       <path d="M -122 -18 Q -120 -60 -70 -58 Q -30 -56 0 -34 Q 30 -56 70 -58 Q 120 -60 122 -18 Q 118 30 74 38 Q 30 42 0 14 Q -30 42 -74 38 Q -118 30 -122 -18 Z" fill={color} stroke="#2A1A5C" strokeWidth={4} />
       <path d="M -112 -22 Q -110 -52 -70 -50 Q -34 -48 -6 -28" stroke="#FFE08A" strokeWidth={5} fill="none" strokeLinecap="round" />
       <path d="M 112 -22 Q 110 -52 70 -50 Q 34 -48 6 -28" stroke="#FFE08A" strokeWidth={5} fill="none" strokeLinecap="round" />
-      <ellipse cx={-58} cy={-12} rx={30} ry={18} fill="#0A1220" />
-      <ellipse cx={58} cy={-12} rx={30} ry={18} fill="#0A1220" />
+      <ellipse cx={-58} cy={-12} rx={30} ry={18} fill="#182612" />
+      <ellipse cx={58} cy={-12} rx={30} ry={18} fill="#182612" />
       <path d="M -118 -40 Q -150 -90 -100 -110 Q -120 -70 -96 -52 Z" fill="#FF7AD9" stroke="#2A1A5C" strokeWidth={3} />
       {[-90, -30, 30, 90].map((cx, i) => <circle key={i} cx={cx} cy={24 - Math.abs(cx) * 0.1} r={5} fill="#FFE08A" />)}
       {texto ? (

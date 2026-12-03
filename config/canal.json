@@ -1,8 +1,18 @@
 {
-  "nombre": "Plato Lógico",
-  "nombreProvisional": true,
-  "usuario": "",
-  "tema": "Nutrición y bienestar basados en evidencia",
+  "nombre": "Nutrir · Productos Naturales",
+  "nombreCorto": "Nutrir",
+  "ciudad": "Salta",
+  "nombreProvisional": false,
+  "usuario": "@nutrir.salta",
+  "redes": [
+    {
+      "red": "instagram",
+      "nombre": "Instagram",
+      "usuario": "@nutrir.salta"
+    }
+  ],
+  "logo": "src/marca/logo-nutrir.png",
+  "tema": "Nutrición, alimentos reales y productos naturales, basados en evidencia",
   "idioma": "es-419",
   "tratamiento": "vos",
   "estiloDeHabla": "Español natural para Argentina y Latinoamérica: cálido, claro y sin modismos muy locales. Voseo suave; vocabulario entendible en toda la región.",
@@ -13,7 +23,10 @@
       "fps": 30,
       "duracionObjetivoSeg": 55,
       "duracionMaximaSeg": 89,
-      "duracionIdealSeg": [50, 59],
+      "duracionIdealSeg": [
+        50,
+        59
+      ],
       "reglaDuracion": "Ideal 50–59 s. Si el contenido lo justifica se puede extender hasta 30 s más (≈ 1:29). Sin relleno y sin acelerar la voz.",
       "palabrasObjetivo": [
         125,

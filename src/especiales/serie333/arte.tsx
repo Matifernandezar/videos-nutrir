@@ -8,6 +8,7 @@ import { IconoRed } from "../cafe/arte";
 import { LivingFondo, SillonAtras, SillonFrente } from "../matute/arte2";
 import { Plato, RelojPared } from "../brownie/arte";
 
+import canal from "../../../config/canal.json";
 type P2 = [number, number];
 export const ROJO = "#FF3B3B";
 export const RELOJ_LIVING: P2 = [830, 600];
@@ -540,11 +541,10 @@ export const PreguntaDecision: React.FC<{ o: number; texto?: string }> = ({ o, t
 export const CierreSerie: React.FC<{ desde: number; proximo: number; llamada?: [string, string] }> = ({ desde, proximo, llamada = ["Síguenos para ver", "cómo sigue"] }) => {
   const f = useCurrentFrame();
   const o = Easing.inOut(Easing.cubic)(limitar((f - desde) / 10));
-  const redes: { red: "facebook" | "instagram" | "youtube"; nombre: string; usuario: string }[] = [
-    { red: "facebook", nombre: "Facebook", usuario: "plato logico" },
-    { red: "instagram", nombre: "Instagram", usuario: "plato.logico" },
-    { red: "youtube", nombre: "YouTube", usuario: "@platologico" },
-  ];
+  // Las redes salen de config/canal.json (solo las que tienen ícono).
+  const redes = (canal.redes as { red: string; nombre: string; usuario: string }[]).filter(
+    (r): r is { red: "facebook" | "instagram" | "youtube"; nombre: string; usuario: string } => r.red === "facebook" || r.red === "instagram" || r.red === "youtube",
+  );
   if (o <= 0) return null;
   return (
     <AbsoluteFill style={{ background: AZUL_NOCHE, opacity: o }}>

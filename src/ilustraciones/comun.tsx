@@ -39,7 +39,7 @@ export const PALETA = {
   trigo: "#E3B36B",
   trigoOscuro: "#C48A3E",
   violeta: "#9B8AFB",
-  tinta: "#0A1220",
+  tinta: "#182612",
 };
 
 // Id único y válido para clipPath/gradientes dentro de SVG (useId puede traer símbolos).

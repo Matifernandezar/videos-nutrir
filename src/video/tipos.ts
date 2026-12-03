@@ -124,7 +124,7 @@ export type VideoProps = {
   // Acabado de imagen sobre todo el video (viñeta + grano fino). true = valores por defecto.
   acabado?: boolean | { vineta?: number; grano?: number };
   modoUnificado?: boolean; // película continua: sin placas «PARTE X» ni avisos de cierre de cada episodio
-  subtitulosBanda?: boolean; // subtítulos sobre banda oscura semitransparente (2–4 palabras por línea)
+  subtitulosBanda?: boolean; // subtítulos sobre banda verde noche semitransparente (2–4 palabras por línea)
   // Transición general entre escenas (las escenas pueden pisarla con `transicion`). Sin esto: corte con un leve golpe de cámara.
   transiciones?: boolean | Transicion;
   segmentosAudio?: { desdeSeg: number; hastaSeg: number; enSeg: number }[]; // lo arma construirProps

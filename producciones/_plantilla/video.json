@@ -4,6 +4,8 @@
   "mostrarSubtitulos": true,
   "mostrarGuias": false,
   "acabado": true,
+  "subtitulosBanda": true,
+  "marcaDeAgua": true,
   "escenas": [
     {
       "id": "gancho",

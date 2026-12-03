@@ -1,17 +1,19 @@
 # Animación: identidad, escenas y componentes
 
-## Identidad (original del canal)
-- Género de referencia: explicativos 2D con fondos oscuros, texto grande, palabras destacadas, diagramas, flechas y acercamientos. **No copiar** personajes, logos, insignias, paletas ni encuadres de otros canales.
-- Paleta (`src/marca/tema.ts`): fondo azul tinta `#0A1220`; lima `#B6F23E` (dato clave), coral `#FF5E5B` (mito/alerta), ámbar `#FFC53D` (matiz), celeste `#4DD4EC` (diagrama), turquesa `#2FBF9B` (marca), violeta `#9B8AFB` (comparación).
+## Identidad: Nutrir · Productos Naturales • Salta (@nutrir.salta)
+- Género de referencia: explicativos 2D cálidos, escenas claras de cocina/alacena, texto grande, palabras destacadas, diagramas y acercamientos. **No copiar** personajes, logos, paletas ni encuadres de otros canales.
+- Paleta (`src/marca/tema.ts`, colores exactos del logo): marfil `#FAF5E8` (fondo claro / tarjetas), verde bosque `#2F4722` (primario / textos oscuros), verde oliva `#5E7A38` (secundario botánico, dato clave), ocre dorado `#C7944A` (acento cálido, palabra activa), verde bosque nocturno `#182612` (fondo de las pausas científicas, con partículas doradas). Derivados: brote `#7A9A45`, terracota `#C2603F` (mito/alerta), agua `#4F8078` (diagramas), ciruela `#8A6A90`, miel `#E2BC7E`, salvia `#C5CFAE`.
+- Regla de uso: **escenas claras** (fondo marfil, texto bosque); **pausas oscuras** (`FondoPausa`, texto marfil); **tarjetas, chips y placas siempre marfil** con texto bosque y borde de color; subtítulos con texto marfil, contorno y banda verde noche y la palabra activa en ocre. Los nombres viejos de acentos (`lima`, `coral`, `ambar`, `celeste`, `turquesa`, `violeta`) siguen existiendo y apuntan a la paleta nueva.
 - Tipografía local: Inter Display Black/ExtraBold para títulos, Inter Bold/SemiBold para subtítulos y etiquetas (`src/marca/fuentes.ts`).
 - Palabra destacada: color de acento + subrayado a mano que se dibuja solo.
-- Insignia: píldora lima→turquesa con plato y hoja + nombre del canal (`config/canal.json → nombre`).
+- Logo: `src/marca/logo-nutrir.png` (circular, fondo transparente) → `LogoNutrir`, `Insignia`, `MarcaDeAgua` (logo + @nutrir.salta arriba a la izquierda) y `CierreRedes` (placa final con las redes de `config/canal.json → redes`).
+- Escenario de la marca: `AlacenaNutrir` + `MesadaAlacena` (`src/especiales/nutrir/arte.tsx`). Hoja de referencia: composición `Nutrir-Marca`.
 - **Lupe** (`src/personajes/Lupe.tsx`): presentadora por capas (pelo, cara, cejas, ojos con parpadeo, anteojos, boca que se mueve con la voz, torso que respira, brazos con hombro/codo/mano). Poses: neutral, explica, senala, saluda, celebra, encoge, sorprendida, preocupada, pulgar. Expresiones: feliz, sorprendida, pensativa, preocupada, seria. Revisar consistencia en la composición `Lupe-Poses`.
 
 ## Zonas (Short 1080×1920) — `src/escenas/disposicion.ts`
 - Título: desde y=170, ancho 920. Escenario: y 600–1040 (con Lupe) o 600–1320 (sin Lupe).
 - Lupe: centrada abajo (cabeza ≈ y 1200). Subtítulos: y≈1120 si Lupe está en cuadro, y≈1430 si no.
-- Zonas tapadas por YouTube: franja inferior 400 px y lateral derecho 150 px (ver con `mostrarGuias: true`).
+- Zonas tapadas por la interfaz (Reels/Shorts): franja inferior 400 px y lateral derecho 150 px (ver con `mostrarGuias: true`).
 - Mínimos de texto: títulos 84 px, apoyo 44 px, créditos 32–36 px.
 - Largo (1920×1080): contenido a la izquierda, Lupe a la derecha, subtítulos y≈960.
 

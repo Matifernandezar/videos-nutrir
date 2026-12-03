@@ -3,7 +3,7 @@
 import React from "react";
 import { AbsoluteFill } from "remotion";
 import { BanoFondo, GoteroG, GotaCristal, Gotero, Lavatorio, VidrioEspejo, type TipoGotero } from "../kit";
-import { Ubicar } from "../ojos-rojos/escenas";
+import { Ubicar } from "../base/camara";
 import { Persona, brazoNatural, mezclarBrazo, posMano, type Brazo, type PropsPersona } from "../ojos-rojos/personajes";
 
 type P2 = [number, number];

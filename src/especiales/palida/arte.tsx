@@ -3,7 +3,7 @@
 import React from "react";
 import { Persona, brazoNatural, mezclarBrazo, type Brazo } from "../ojos-rojos/personajes";
 import { LivingFondo, SillonAtras, SillonFrente } from "../matute/arte2";
-import { MatuteDePie, REPOSO_D, REPOSO_I, caraDe, type Gesto } from "../matute/ep2";
+import { MatuteDePie, REPOSO_D, REPOSO_I, caraDe, type Gesto } from "../base/matute";
 import { Planta } from "../kit";
 
 export type P2 = [number, number];

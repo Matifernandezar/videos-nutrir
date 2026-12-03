@@ -1,0 +1,72 @@
+{
+  "id": "2026-11-12-matute-4",
+  "formato": "short",
+  "mostrarSubtitulos": true,
+  "mostrarGuias": false,
+  "marcaDeAgua": true,
+  "acabado": true,
+  "reemplazosSubtitulos": [],
+  "subtitulosBanda": true,
+  "escenas": [
+    {
+      "id": "adelanto",
+      "tipo": "animada",
+      "componente": "matute4/adelanto",
+      "narracion": "Él es Matute. Va a terminar en pelotas en Nueva York, peleándose con un tacho de basura. Pero antes, en su quinta noche sin dormir, escuchó que alguien lo llamaba desde la cocina… estando completamente solo."
+    },
+    {
+      "id": "cocina",
+      "tipo": "animada",
+      "componente": "matute4/cocina",
+      "narracion": "Entra despacio a revisar. No hay nadie: solo el motor de la heladera zumbando. De golpe siente que algo le camina por el brazo, se sacude desesperado y no tiene nada."
+    },
+    {
+      "id": "alucinacion",
+      "tipo": "animada",
+      "componente": "matute4/alucinacion",
+      "narracion": "Ya no es solo una sombra confusa. Ahora su cerebro genera percepciones que no existen. Tras tantos días despierto, la frontera entre estar despierto y soñar se rompe. Pequeños fragmentos parecidos a los sueños se filtran en plena vigilia: el cerebro proyecta voces o sensaciones en la piel como si vinieran de afuera."
+    },
+    {
+      "id": "enchufe",
+      "tipo": "animada",
+      "componente": "matute4/enchufe",
+      "narracion": "Matute desenchufa la heladera para callar el ruido, pero sigue buscando quién le habló."
+    },
+    {
+      "id": "espejo",
+      "tipo": "animada",
+      "componente": "matute4/espejo",
+      "narracion": "Para el séptimo día, se mira al espejo y siente que la persona del reflejo no es él, sino un extraño. ¿Alguna vez dormiste tan poco que te sentiste raro, como afuera de tu propio cuerpo?"
+    },
+    {
+      "id": "despersonalizacion",
+      "tipo": "animada",
+      "componente": "matute4/despersonalizacion",
+      "narracion": "Eso se llama despersonalización. Y acá pasa lo más peligroso: los primeros días dudás de lo que ves, pero cuando la falta de sueño avanza, el cerebro pierde la capacidad de cuestionar sus errores y toma el delirio como real."
+    },
+    {
+      "id": "toalla",
+      "tipo": "animada",
+      "componente": "matute4/toalla",
+      "narracion": "Matute tapa el espejo con una toalla, convencido de que ese ni siquiera es su departamento."
+    },
+    {
+      "id": "puerta",
+      "tipo": "animada",
+      "componente": "matute4/puerta",
+      "narracion": "En la parte final, va a abrir la puerta para escapar de su propia cabeza… y vamos a llegar a la noche once en Nueva York."
+    },
+    {
+      "id": "redes",
+      "tipo": "animada",
+      "componente": "matute4/redes",
+      "narracion": "Seguinos para no perderte el final en la parte cinco."
+    }
+  ],
+  "pausas": [
+    {
+      "enSeg": 96.5,
+      "duracionSeg": 1.6
+    }
+  ]
+}

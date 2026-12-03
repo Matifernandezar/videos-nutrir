@@ -1,0 +1,75 @@
+{
+  "id": "2026-11-14-brownie-11-hidroxi-thc",
+  "formato": "short",
+  "mostrarSubtitulos": true,
+  "mostrarGuias": false,
+  "marcaDeAgua": true,
+  "acabado": true,
+  "subtitulosBanda": true,
+  "reemplazosSubtitulos": [
+    {
+      "de": "once hidroxi te hache ce",
+      "a": "11-hidroxi-THC"
+    },
+    {
+      "de": "te hache ce",
+      "a": "THC"
+    }
+  ],
+  "escenas": [
+    {
+      "id": "gancho",
+      "tipo": "animada",
+      "componente": "brownie/gancho",
+      "narracion": "«Che, esto no pega nada, me como otro pedazo». Esa es la frase famosa antes de pasar seis horas mirando el techo. ¿Por qué un brownie de marihuana tarda hasta dos horas en subir, pero cuando llega pega mucho más fuerte que fumar?"
+    },
+    {
+      "id": "pulmon",
+      "tipo": "animada",
+      "componente": "brownie/pulmon",
+      "narracion": "Cuando inhalás, el te hache ce pasa directo de los pulmones a la sangre y llega al cerebro en pocos minutos. El pico es rápido y se va relativamente pronto.",
+      "transicion": "corte"
+    },
+    {
+      "id": "digestiva",
+      "tipo": "animada",
+      "componente": "brownie/digestiva",
+      "narracion": "Pero cuando te comés un brownie, el viaje es completamente distinto. Primero tiene que pasar por el estómago y el intestino, y recién ahí entra al hígado. Por eso durante la primera hora no sentís casi nada y mucha gente comete el error de repetir la porción.",
+      "transicion": "corte"
+    },
+    {
+      "id": "higado",
+      "tipo": "animada",
+      "componente": "brownie/higado",
+      "narracion": "Y acá viene el giro clave: en ese paso por el hígado, unas enzimas transforman parte del te hache ce normal en otra molécula llamada once hidroxi te hache ce.",
+      "transicion": "zoom"
+    },
+    {
+      "id": "barrera",
+      "tipo": "animada",
+      "componente": "brownie/barrera",
+      "narracion": "Esa nueva versión atraviesa la barrera protectora del cerebro con mucha más facilidad y genera un efecto mucho más intenso y duradero, que puede seguir subiendo durante horas.",
+      "transicion": "barrido"
+    },
+    {
+      "id": "consecuencia",
+      "tipo": "animada",
+      "componente": "brownie/consecuencia",
+      "narracion": "Así que cuando por fin sube el primer pedazo… el segundo ya viene en camino atrás. Mandáselo a ese amigo que dijo «esto no hace nada»",
+      "transicion": "corte"
+    },
+    {
+      "id": "redes",
+      "tipo": "animada",
+      "componente": "brownie/redes",
+      "narracion": "y seguinos en Plato Lógico.",
+      "transicion": "barrido"
+    }
+  ],
+  "pausas": [
+    {
+      "enSeg": 70.16,
+      "duracionSeg": 3.0
+    }
+  ]
+}

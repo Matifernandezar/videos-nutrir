@@ -1,0 +1,706 @@
+{
+  "origen": "elevenlabs-api-alineacion",
+  "hash": "1783bee4cb628046",
+  "palabras": [
+    {
+      "texto": "¿Por",
+      "inicio": 0,
+      "fin": 0.24
+    },
+    {
+      "texto": "qué",
+      "inicio": 0.28,
+      "fin": 0.32
+    },
+    {
+      "texto": "el",
+      "inicio": 0.36,
+      "fin": 0.4
+    },
+    {
+      "texto": "café",
+      "inicio": 0.48,
+      "fin": 0.8
+    },
+    {
+      "texto": "te",
+      "inicio": 0.88,
+      "fin": 0.96
+    },
+    {
+      "texto": "manda",
+      "inicio": 1.08,
+      "fin": 1.2
+    },
+    {
+      "texto": "a",
+      "inicio": 1.24,
+      "fin": 1.28
+    },
+    {
+      "texto": "cagar",
+      "inicio": 1.36,
+      "fin": 1.68
+    },
+    {
+      "texto": "tan",
+      "inicio": 1.76,
+      "fin": 2
+    },
+    {
+      "texto": "rápido?",
+      "inicio": 2.08,
+      "fin": 2.64
+    },
+    {
+      "texto": "Todavía",
+      "inicio": 2.96,
+      "fin": 3.36
+    },
+    {
+      "texto": "no",
+      "inicio": 3.44,
+      "fin": 3.52
+    },
+    {
+      "texto": "terminaste",
+      "inicio": 3.68,
+      "fin": 4
+    },
+    {
+      "texto": "la",
+      "inicio": 4.08,
+      "fin": 4.16
+    },
+    {
+      "texto": "taza",
+      "inicio": 4.24,
+      "fin": 4.56
+    },
+    {
+      "texto": "y",
+      "inicio": 4.64,
+      "fin": 4.72
+    },
+    {
+      "texto": "tu",
+      "inicio": 4.8,
+      "fin": 4.88
+    },
+    {
+      "texto": "intestino",
+      "inicio": 4.96,
+      "fin": 5.36
+    },
+    {
+      "texto": "ya",
+      "inicio": 5.44,
+      "fin": 5.52
+    },
+    {
+      "texto": "está",
+      "inicio": 5.6,
+      "fin": 5.72
+    },
+    {
+      "texto": "gritando:",
+      "inicio": 5.76,
+      "fin": 6.44
+    },
+    {
+      "texto": "¡Todos",
+      "inicio": 6.56,
+      "fin": 6.96
+    },
+    {
+      "texto": "afuera!",
+      "inicio": 7.08,
+      "fin": 7.68
+    },
+    {
+      "texto": "En",
+      "inicio": 8.16,
+      "fin": 8.32
+    },
+    {
+      "texto": "algunas",
+      "inicio": 8.36,
+      "fin": 8.64
+    },
+    {
+      "texto": "personas,",
+      "inicio": 8.72,
+      "fin": 9.44
+    },
+    {
+      "texto": "el",
+      "inicio": 9.52,
+      "fin": 9.6
+    },
+    {
+      "texto": "café",
+      "inicio": 9.68,
+      "fin": 9.92
+    },
+    {
+      "texto": "estimula",
+      "inicio": 10,
+      "fin": 10.4
+    },
+    {
+      "texto": "las",
+      "inicio": 10.48,
+      "fin": 10.56
+    },
+    {
+      "texto": "contracciones",
+      "inicio": 10.68,
+      "fin": 11.12
+    },
+    {
+      "texto": "del",
+      "inicio": 11.2,
+      "fin": 11.28
+    },
+    {
+      "texto": "colon",
+      "inicio": 11.44,
+      "fin": 11.76
+    },
+    {
+      "texto": "en",
+      "inicio": 11.84,
+      "fin": 12
+    },
+    {
+      "texto": "pocos",
+      "inicio": 12.08,
+      "fin": 12.32
+    },
+    {
+      "texto": "minutos.",
+      "inicio": 12.4,
+      "fin": 13.12
+    },
+    {
+      "texto": "Tu",
+      "inicio": 13.28,
+      "fin": 13.36
+    },
+    {
+      "texto": "aparato",
+      "inicio": 13.4,
+      "fin": 13.68
+    },
+    {
+      "texto": "digestivo",
+      "inicio": 13.76,
+      "fin": 14.32
+    },
+    {
+      "texto": "coordina",
+      "inicio": 14.4,
+      "fin": 14.8
+    },
+    {
+      "texto": "sus",
+      "inicio": 14.88,
+      "fin": 15.04
+    },
+    {
+      "texto": "movimientos",
+      "inicio": 15.12,
+      "fin": 15.68
+    },
+    {
+      "texto": "mediante",
+      "inicio": 15.76,
+      "fin": 16.08
+    },
+    {
+      "texto": "señales",
+      "inicio": 16.16,
+      "fin": 16.56
+    },
+    {
+      "texto": "nerviosas",
+      "inicio": 16.64,
+      "fin": 17.28
+    },
+    {
+      "texto": "y",
+      "inicio": 17.36,
+      "fin": 17.4
+    },
+    {
+      "texto": "hormonales.",
+      "inicio": 17.44,
+      "fin": 18.16
+    },
+    {
+      "texto": "Cuando",
+      "inicio": 18.4,
+      "fin": 18.64
+    },
+    {
+      "texto": "el",
+      "inicio": 18.68,
+      "fin": 18.72
+    },
+    {
+      "texto": "estómago",
+      "inicio": 18.8,
+      "fin": 19.12
+    },
+    {
+      "texto": "recibe",
+      "inicio": 19.24,
+      "fin": 19.52
+    },
+    {
+      "texto": "comida",
+      "inicio": 19.6,
+      "fin": 20.08
+    },
+    {
+      "texto": "o",
+      "inicio": 20.12,
+      "fin": 20.16
+    },
+    {
+      "texto": "bebida,",
+      "inicio": 20.24,
+      "fin": 20.88
+    },
+    {
+      "texto": "puede",
+      "inicio": 20.92,
+      "fin": 21.04
+    },
+    {
+      "texto": "activar",
+      "inicio": 21.12,
+      "fin": 21.44
+    },
+    {
+      "texto": "movimientos",
+      "inicio": 21.52,
+      "fin": 22.08
+    },
+    {
+      "texto": "en",
+      "inicio": 22.16,
+      "fin": 22.24
+    },
+    {
+      "texto": "el",
+      "inicio": 22.28,
+      "fin": 22.32
+    },
+    {
+      "texto": "colon.",
+      "inicio": 22.4,
+      "fin": 22.96
+    },
+    {
+      "texto": "Es",
+      "inicio": 23.12,
+      "fin": 23.2
+    },
+    {
+      "texto": "el",
+      "inicio": 23.28,
+      "fin": 23.32
+    },
+    {
+      "texto": "reflejo",
+      "inicio": 23.36,
+      "fin": 23.84
+    },
+    {
+      "texto": "gastrocólico.",
+      "inicio": 23.88,
+      "fin": 24.88
+    },
+    {
+      "texto": "Las",
+      "inicio": 25.04,
+      "fin": 25.2
+    },
+    {
+      "texto": "contracciones",
+      "inicio": 25.32,
+      "fin": 25.92
+    },
+    {
+      "texto": "empujan",
+      "inicio": 26,
+      "fin": 26.48
+    },
+    {
+      "texto": "hacia",
+      "inicio": 26.52,
+      "fin": 26.72
+    },
+    {
+      "texto": "el",
+      "inicio": 26.76,
+      "fin": 26.8
+    },
+    {
+      "texto": "recto",
+      "inicio": 26.88,
+      "fin": 27.16
+    },
+    {
+      "texto": "las",
+      "inicio": 27.2,
+      "fin": 27.36
+    },
+    {
+      "texto": "heces",
+      "inicio": 27.44,
+      "fin": 27.76
+    },
+    {
+      "texto": "que",
+      "inicio": 27.84,
+      "fin": 27.92
+    },
+    {
+      "texto": "ya",
+      "inicio": 28,
+      "fin": 28.16
+    },
+    {
+      "texto": "estaban",
+      "inicio": 28.24,
+      "fin": 28.56
+    },
+    {
+      "texto": "en",
+      "inicio": 28.6,
+      "fin": 28.64
+    },
+    {
+      "texto": "tu",
+      "inicio": 28.72,
+      "fin": 28.76
+    },
+    {
+      "texto": "intestino.",
+      "inicio": 28.8,
+      "fin": 29.52
+    },
+    {
+      "texto": "Cuando",
+      "inicio": 29.68,
+      "fin": 29.84
+    },
+    {
+      "texto": "el",
+      "inicio": 29.92,
+      "fin": 29.96
+    },
+    {
+      "texto": "recto",
+      "inicio": 30,
+      "fin": 30.32
+    },
+    {
+      "texto": "se",
+      "inicio": 30.36,
+      "fin": 30.4
+    },
+    {
+      "texto": "estira,",
+      "inicio": 30.52,
+      "fin": 31.04
+    },
+    {
+      "texto": "aparecen",
+      "inicio": 31.12,
+      "fin": 31.52
+    },
+    {
+      "texto": "las",
+      "inicio": 31.56,
+      "fin": 31.6
+    },
+    {
+      "texto": "ganas",
+      "inicio": 31.68,
+      "fin": 31.92
+    },
+    {
+      "texto": "de",
+      "inicio": 31.96,
+      "fin": 32
+    },
+    {
+      "texto": "ir",
+      "inicio": 32.04,
+      "fin": 32.08
+    },
+    {
+      "texto": "al",
+      "inicio": 32.16,
+      "fin": 32.24
+    },
+    {
+      "texto": "baño.",
+      "inicio": 32.32,
+      "fin": 32.64
+    },
+    {
+      "texto": "Y",
+      "inicio": 32.96,
+      "fin": 33.04
+    },
+    {
+      "texto": "hay",
+      "inicio": 33.12,
+      "fin": 33.2
+    },
+    {
+      "texto": "un",
+      "inicio": 33.24,
+      "fin": 33.28
+    },
+    {
+      "texto": "detalle:",
+      "inicio": 33.52,
+      "fin": 34.08
+    },
+    {
+      "texto": "el",
+      "inicio": 34.16,
+      "fin": 34.24
+    },
+    {
+      "texto": "descafeinado",
+      "inicio": 34.32,
+      "fin": 35.12
+    },
+    {
+      "texto": "también",
+      "inicio": 35.2,
+      "fin": 35.6
+    },
+    {
+      "texto": "puede",
+      "inicio": 35.68,
+      "fin": 35.84
+    },
+    {
+      "texto": "estimular",
+      "inicio": 35.92,
+      "fin": 36.4
+    },
+    {
+      "texto": "el",
+      "inicio": 36.44,
+      "fin": 36.48
+    },
+    {
+      "texto": "colon.",
+      "inicio": 36.56,
+      "fin": 37.12
+    },
+    {
+      "texto": "La",
+      "inicio": 37.28,
+      "fin": 37.36
+    },
+    {
+      "texto": "cafeína",
+      "inicio": 37.44,
+      "fin": 37.92
+    },
+    {
+      "texto": "no",
+      "inicio": 38,
+      "fin": 38.08
+    },
+    {
+      "texto": "explica",
+      "inicio": 38.2,
+      "fin": 38.56
+    },
+    {
+      "texto": "todo",
+      "inicio": 38.64,
+      "fin": 38.8
+    },
+    {
+      "texto": "el",
+      "inicio": 38.84,
+      "fin": 38.88
+    },
+    {
+      "texto": "efecto.",
+      "inicio": 38.96,
+      "fin": 39.68
+    },
+    {
+      "texto": "Por",
+      "inicio": 39.72,
+      "fin": 39.76
+    },
+    {
+      "texto": "eso",
+      "inicio": 39.84,
+      "fin": 40.08
+    },
+    {
+      "texto": "podés",
+      "inicio": 40.16,
+      "fin": 40.32
+    },
+    {
+      "texto": "sentir",
+      "inicio": 40.4,
+      "fin": 40.64
+    },
+    {
+      "texto": "ganas",
+      "inicio": 40.72,
+      "fin": 41.04
+    },
+    {
+      "texto": "tan",
+      "inicio": 41.16,
+      "fin": 41.28
+    },
+    {
+      "texto": "rápido:",
+      "inicio": 41.36,
+      "fin": 42.08
+    },
+    {
+      "texto": "se",
+      "inicio": 42.16,
+      "fin": 42.24
+    },
+    {
+      "texto": "mueve",
+      "inicio": 42.32,
+      "fin": 42.48
+    },
+    {
+      "texto": "contenido",
+      "inicio": 42.56,
+      "fin": 43.04
+    },
+    {
+      "texto": "de",
+      "inicio": 43.12,
+      "fin": 43.2
+    },
+    {
+      "texto": "comidas",
+      "inicio": 43.28,
+      "fin": 43.6
+    },
+    {
+      "texto": "anteriores,",
+      "inicio": 43.76,
+      "fin": 44.4
+    },
+    {
+      "texto": "sin",
+      "inicio": 44.52,
+      "fin": 44.64
+    },
+    {
+      "texto": "esperar",
+      "inicio": 44.8,
+      "fin": 45.04
+    },
+    {
+      "texto": "a",
+      "inicio": 45.08,
+      "fin": 45.12
+    },
+    {
+      "texto": "que",
+      "inicio": 45.2,
+      "fin": 45.28
+    },
+    {
+      "texto": "ese",
+      "inicio": 45.4,
+      "fin": 45.52
+    },
+    {
+      "texto": "café",
+      "inicio": 45.6,
+      "fin": 45.92
+    },
+    {
+      "texto": "recorra",
+      "inicio": 46.04,
+      "fin": 46.48
+    },
+    {
+      "texto": "todo",
+      "inicio": 46.56,
+      "fin": 46.64
+    },
+    {
+      "texto": "el",
+      "inicio": 46.72,
+      "fin": 46.8
+    },
+    {
+      "texto": "intestino.",
+      "inicio": 46.88,
+      "fin": 47.84
+    },
+    {
+      "texto": "Seguinos",
+      "inicio": 47.92,
+      "fin": 48.4
+    },
+    {
+      "texto": "para",
+      "inicio": 48.48,
+      "fin": 48.64
+    },
+    {
+      "texto": "descubrir",
+      "inicio": 48.76,
+      "fin": 49.12
+    },
+    {
+      "texto": "la",
+      "inicio": 49.2,
+      "fin": 49.28
+    },
+    {
+      "texto": "ciencia",
+      "inicio": 49.44,
+      "fin": 49.84
+    },
+    {
+      "texto": "detrás",
+      "inicio": 49.88,
+      "fin": 50.24
+    },
+    {
+      "texto": "de",
+      "inicio": 50.28,
+      "fin": 50.32
+    },
+    {
+      "texto": "lo",
+      "inicio": 50.36,
+      "fin": 50.4
+    },
+    {
+      "texto": "cotidiano.",
+      "inicio": 50.48,
+      "fin": 51.28
+    }
+  ]
+}

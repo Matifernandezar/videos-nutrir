@@ -1,0 +1,90 @@
+{
+  "id": "2026-11-20-serie-333-cap2",
+  "formato": "short",
+  "ficcion": true,
+  "serie": "3:33",
+  "capitulo": 2,
+  "voz": {
+    "voiceId": "851ejYcv2BoNPjrkw93G",
+    "nombre": "Tony - Expressive, Fast and Spontaneous",
+    "modelo": "eleven_v4",
+    "modeloApi": "eleven_v4"
+  },
+  "mostrarSubtitulos": true,
+  "mostrarGuias": false,
+  "marcaDeAgua": true,
+  "acabado": true,
+  "subtitulosBanda": true,
+  "transiciones": "barrido",
+  "reemplazosSubtitulos": [
+    {
+      "de": "tres y treinta y tres",
+      "a": "3:33"
+    }
+  ],
+  "escenas": [
+    {
+      "id": "recap",
+      "tipo": "animada",
+      "componente": "serie333/c2-recap",
+      "narracion": "Ha ganado la A. Abres la puerta. El pasillo huele a chocolate."
+    },
+    {
+      "id": "plato",
+      "tipo": "animada",
+      "componente": "serie333/c2-plato",
+      "narracion": "Coges el plato… y está caliente. Como si alguien acabara de sacar el brownie del horno.",
+      "transicion": "corte"
+    },
+    {
+      "id": "encerrado",
+      "tipo": "animada",
+      "componente": "serie333/c2-encerrado",
+      "narracion": "Detrás de ti, la puerta se cierra sola. Clic. Las llaves están dentro.",
+      "transicion": "corte"
+    },
+    {
+      "id": "ascensor",
+      "tipo": "animada",
+      "componente": "serie333/c2-ascensor",
+      "narracion": "La luz del pasillo parpadea. Una vez. Dos. Y entonces suena el ascensor. El indicador marca tu planta, la cuarta. Pero nadie lo ha llamado.",
+      "transicion": "corte"
+    },
+    {
+      "id": "dentro",
+      "tipo": "animada",
+      "componente": "serie333/c2-dentro",
+      "narracion": "Las puertas se abren despacio. Dentro no hay nadie. Solo hay una zapatilla. La de Matute.",
+      "transicion": "corte"
+    },
+    {
+      "id": "movil",
+      "tipo": "animada",
+      "componente": "serie333/c2-movil",
+      "narracion": "Y su móvil, en el suelo, con la pantalla encendida. Tiene un mensaje sin leer. Es tuyo. Enviado a las tres y treinta y tres. Dice: «No te lo comas». Miras el plato que tienes en la mano.",
+      "transicion": "corte"
+    },
+    {
+      "id": "pasos",
+      "tipo": "animada",
+      "componente": "serie333/c2-pasos",
+      "narracion": "Desde la escalera llegan pasos. Alguien baja. Despacio. Y en el ascensor, el botón del sótano se enciende solo.",
+      "transicion": "corte"
+    },
+    {
+      "id": "decision",
+      "tipo": "animada",
+      "componente": "serie333/c2-decision",
+      "narracion": "¿Qué haces? La A: bajas por la escalera, detrás de los pasos. O la B: entras en el ascensor y bajas al sótano.",
+      "transicion": "destello"
+    },
+    {
+      "id": "cierre",
+      "tipo": "animada",
+      "componente": "serie333/c2-cierre",
+      "narracion": "Comenta A o B. Lo más votado es lo que pasa en la parte tres.",
+      "transicion": "corte"
+    }
+  ],
+  "pausas": []
+}

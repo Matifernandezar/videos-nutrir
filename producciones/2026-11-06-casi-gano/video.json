@@ -1,0 +1,126 @@
+{
+  "id": "2026-11-06-casi-gano",
+  "formato": "short",
+  "mostrarSubtitulos": true,
+  "mostrarGuias": false,
+  "escenas": [
+    {
+      "id": "gancho",
+      "tipo": "gancho",
+      "narracion": "Te faltó un símbolo para ganar. Perdiste plata, pero pensás: «Una más». Ese «casi gano» puede aumentar tus ganas de seguir.",
+      "titulo": "¿POR QUÉ SEGUÍS *APOSTANDO*?",
+      "acento": "coral",
+      "ilustracion": "tragamonedas",
+      "personaje": {
+        "pose": "encoge",
+        "expresion": "preocupada",
+        "lado": "centro"
+      }
+    },
+    {
+      "id": "experimento",
+      "tipo": "explicacion",
+      "narracion": "Los científicos lo observaron en un experimento con una tragamonedas simulada: los resultados que parecían quedar cerca del premio activaban regiones cerebrales que también respondían a las ganancias.",
+      "titulo": "EL *CASI* ACIERTO",
+      "acento": "celeste",
+      "pasos": [
+        {
+          "ilustracion": "tragamonedas",
+          "etiqueta": "Casi acierto",
+          "entraEn": "tragamonedas",
+          "acento": "coral"
+        },
+        {
+          "ilustracion": "cerebro",
+          "etiqueta": "Zona de premio",
+          "entraEn": "regiones",
+          "acento": "lima"
+        }
+      ],
+      "personaje": {
+        "pose": "explica",
+        "expresion": "pensativa",
+        "lado": "centro"
+      }
+    },
+    {
+      "id": "eleccion",
+      "tipo": "explicacion",
+      "narracion": "Y cuando los participantes elegían su jugada, esos casi aciertos aumentaban el deseo de continuar. No habían ganado, pero querían volver a apostar.",
+      "titulo": "MÁS *GANAS* DE SEGUIR",
+      "acento": "lima",
+      "pasos": [
+        {
+          "ilustracion": "tragamonedas",
+          "etiqueta": "Elegís jugada",
+          "entraEn": "elegían",
+          "acento": "violeta"
+        },
+        {
+          "ilustracion": "monedas",
+          "etiqueta": "Otra apuesta",
+          "entraEn": "volver a apostar",
+          "acento": "coral"
+        }
+      ],
+      "personaje": {
+        "pose": "senala",
+        "expresion": "sorprendida",
+        "lado": "centro"
+      }
+    },
+    {
+      "id": "dopamina",
+      "tipo": "explicacion",
+      "narracion": "A eso se suma la incertidumbre: la posibilidad de que la próxima vez llegue el premio puede sostener la búsqueda. En ese aprendizaje participa la dopamina, que interviene en la motivación y en cómo respondemos a las recompensas.",
+      "titulo": "*INCERTIDUMBRE* + DOPAMINA",
+      "acento": "ambar",
+      "pasos": [
+        {
+          "ilustracion": "interrogacion",
+          "etiqueta": "¿Y si sale?",
+          "entraEn": "incertidumbre",
+          "acento": "violeta"
+        },
+        {
+          "ilustracion": "cerebro",
+          "etiqueta": "Dopamina",
+          "entraEn": "dopamina",
+          "acento": "celeste"
+        },
+        {
+          "ilustracion": "llama",
+          "etiqueta": "Motivación",
+          "entraEn": "motivación",
+          "acento": "ambar"
+        }
+      ]
+    },
+    {
+      "id": "matiz",
+      "tipo": "matiz",
+      "narracion": "La vulnerabilidad personal y el entorno también influyen. En la ludopatía, apostar se vuelve difícil de controlar y continúa pese al daño.",
+      "titulo": "PERO *OJO*",
+      "texto": "Influyen la vulnerabilidad y el entorno. En la *ludopatía*, apostar sigue pese al daño.",
+      "evidencia": "moderado",
+      "fuente": "Clark y col., 2009 · OMS",
+      "personaje": {
+        "pose": "neutral",
+        "expresion": "seria",
+        "lado": "centro"
+      }
+    },
+    {
+      "id": "cierre",
+      "tipo": "cierre",
+      "narracion": "El saldo puede bajar mientras las ganas de seguir permanecen. Si te pasa, pedí ayuda: tiene tratamiento.",
+      "texto": "Si te pasa, *pedí ayuda*",
+      "cta": "Tiene tratamiento",
+      "personaje": {
+        "pose": "explica",
+        "expresion": "feliz",
+        "lado": "centro"
+      }
+    }
+  ]
+}

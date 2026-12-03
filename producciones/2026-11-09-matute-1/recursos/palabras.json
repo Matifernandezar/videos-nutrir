@@ -1,0 +1,861 @@
+{
+  "origen": "elevenlabs-api-alineacion",
+  "hash": "b7fd50efc4f285cf",
+  "palabras": [
+    {
+      "texto": "Él",
+      "inicio": 0,
+      "fin": 0.16
+    },
+    {
+      "texto": "es",
+      "inicio": 0.2,
+      "fin": 0.24
+    },
+    {
+      "texto": "Matute.",
+      "inicio": 0.32,
+      "fin": 1.2
+    },
+    {
+      "texto": "Lleva",
+      "inicio": 1.24,
+      "fin": 1.68
+    },
+    {
+      "texto": "once",
+      "inicio": 1.76,
+      "fin": 2.08
+    },
+    {
+      "texto": "días",
+      "inicio": 2.16,
+      "fin": 2.4
+    },
+    {
+      "texto": "sin",
+      "inicio": 2.48,
+      "fin": 2.56
+    },
+    {
+      "texto": "dormir.",
+      "inicio": 2.64,
+      "fin": 3.44
+    },
+    {
+      "texto": "Cree",
+      "inicio": 3.48,
+      "fin": 3.68
+    },
+    {
+      "texto": "que",
+      "inicio": 3.76,
+      "fin": 3.84
+    },
+    {
+      "texto": "está",
+      "inicio": 3.92,
+      "fin": 4.027
+    },
+    {
+      "texto": "en",
+      "inicio": 4.053,
+      "fin": 4.08
+    },
+    {
+      "texto": "su",
+      "inicio": 4.16,
+      "fin": 4.24
+    },
+    {
+      "texto": "departamento…",
+      "inicio": 4.4,
+      "fin": 5.52
+    },
+    {
+      "texto": "pero",
+      "inicio": 5.6,
+      "fin": 5.733
+    },
+    {
+      "texto": "está",
+      "inicio": 5.787,
+      "fin": 5.92
+    },
+    {
+      "texto": "en",
+      "inicio": 6.04,
+      "fin": 6.16
+    },
+    {
+      "texto": "pelotas",
+      "inicio": 6.28,
+      "fin": 6.72
+    },
+    {
+      "texto": "en",
+      "inicio": 6.8,
+      "fin": 6.96
+    },
+    {
+      "texto": "plena",
+      "inicio": 7.04,
+      "fin": 7.28
+    },
+    {
+      "texto": "calle",
+      "inicio": 7.36,
+      "fin": 7.6
+    },
+    {
+      "texto": "de",
+      "inicio": 7.64,
+      "fin": 7.68
+    },
+    {
+      "texto": "Nueva",
+      "inicio": 7.76,
+      "fin": 7.92
+    },
+    {
+      "texto": "York,",
+      "inicio": 8.08,
+      "fin": 8.4
+    },
+    {
+      "texto": "invitando",
+      "inicio": 8.52,
+      "fin": 8.88
+    },
+    {
+      "texto": "a",
+      "inicio": 8.92,
+      "fin": 8.96
+    },
+    {
+      "texto": "pelear",
+      "inicio": 9,
+      "fin": 9.28
+    },
+    {
+      "texto": "a",
+      "inicio": 9.32,
+      "fin": 9.36
+    },
+    {
+      "texto": "un",
+      "inicio": 9.44,
+      "fin": 9.52
+    },
+    {
+      "texto": "tacho",
+      "inicio": 9.6,
+      "fin": 9.76
+    },
+    {
+      "texto": "de",
+      "inicio": 9.84,
+      "fin": 9.88
+    },
+    {
+      "texto": "basura.",
+      "inicio": 9.92,
+      "fin": 10.84
+    },
+    {
+      "texto": "Regresemos",
+      "inicio": 11.28,
+      "fin": 11.84
+    },
+    {
+      "texto": "al",
+      "inicio": 11.92,
+      "fin": 12
+    },
+    {
+      "texto": "primer",
+      "inicio": 12.16,
+      "fin": 12.32
+    },
+    {
+      "texto": "día.",
+      "inicio": 12.48,
+      "fin": 12.88
+    },
+    {
+      "texto": "Matute",
+      "inicio": 13.12,
+      "fin": 13.6
+    },
+    {
+      "texto": "está",
+      "inicio": 13.68,
+      "fin": 13.84
+    },
+    {
+      "texto": "frente",
+      "inicio": 13.92,
+      "fin": 14.16
+    },
+    {
+      "texto": "a",
+      "inicio": 14.2,
+      "fin": 14.24
+    },
+    {
+      "texto": "la",
+      "inicio": 14.28,
+      "fin": 14.32
+    },
+    {
+      "texto": "computadora.",
+      "inicio": 14.4,
+      "fin": 15.44
+    },
+    {
+      "texto": "Le",
+      "inicio": 15.52,
+      "fin": 15.6
+    },
+    {
+      "texto": "llega",
+      "inicio": 15.64,
+      "fin": 15.84
+    },
+    {
+      "texto": "la",
+      "inicio": 15.92,
+      "fin": 16
+    },
+    {
+      "texto": "hora",
+      "inicio": 16.08,
+      "fin": 16.16
+    },
+    {
+      "texto": "de",
+      "inicio": 16.24,
+      "fin": 16.32
+    },
+    {
+      "texto": "dormir,",
+      "inicio": 16.36,
+      "fin": 16.96
+    },
+    {
+      "texto": "pero",
+      "inicio": 17.04,
+      "fin": 17.2
+    },
+    {
+      "texto": "decide",
+      "inicio": 17.36,
+      "fin": 17.68
+    },
+    {
+      "texto": "quedarse",
+      "inicio": 17.76,
+      "fin": 18.08
+    },
+    {
+      "texto": "un",
+      "inicio": 18.16,
+      "fin": 18.2
+    },
+    {
+      "texto": "ratito",
+      "inicio": 18.24,
+      "fin": 18.64
+    },
+    {
+      "texto": "más.",
+      "inicio": 18.72,
+      "fin": 19.44
+    },
+    {
+      "texto": "Mientras",
+      "inicio": 19.547,
+      "fin": 19.76
+    },
+    {
+      "texto": "tanto,",
+      "inicio": 19.84,
+      "fin": 20.4
+    },
+    {
+      "texto": "en",
+      "inicio": 20.48,
+      "fin": 20.56
+    },
+    {
+      "texto": "su",
+      "inicio": 20.64,
+      "fin": 20.72
+    },
+    {
+      "texto": "cerebro",
+      "inicio": 20.76,
+      "fin": 21.2
+    },
+    {
+      "texto": "aumenta",
+      "inicio": 21.36,
+      "fin": 21.84
+    },
+    {
+      "texto": "la",
+      "inicio": 21.92,
+      "fin": 22
+    },
+    {
+      "texto": "adenosina.",
+      "inicio": 22.16,
+      "fin": 23.2
+    },
+    {
+      "texto": "Esa",
+      "inicio": 23.24,
+      "fin": 23.44
+    },
+    {
+      "texto": "sustancia",
+      "inicio": 23.48,
+      "fin": 24.08
+    },
+    {
+      "texto": "contribuye",
+      "inicio": 24.16,
+      "fin": 24.72
+    },
+    {
+      "texto": "a",
+      "inicio": 24.76,
+      "fin": 24.8
+    },
+    {
+      "texto": "la",
+      "inicio": 24.84,
+      "fin": 24.88
+    },
+    {
+      "texto": "presión",
+      "inicio": 24.96,
+      "fin": 25.28
+    },
+    {
+      "texto": "de",
+      "inicio": 25.36,
+      "fin": 25.4
+    },
+    {
+      "texto": "sueño:",
+      "inicio": 25.44,
+      "fin": 26.16
+    },
+    {
+      "texto": "cuanto",
+      "inicio": 26.2,
+      "fin": 26.48
+    },
+    {
+      "texto": "más",
+      "inicio": 26.56,
+      "fin": 26.72
+    },
+    {
+      "texto": "tiempo",
+      "inicio": 26.8,
+      "fin": 27.12
+    },
+    {
+      "texto": "sigue",
+      "inicio": 27.2,
+      "fin": 27.4
+    },
+    {
+      "texto": "despierto,",
+      "inicio": 27.44,
+      "fin": 28.24
+    },
+    {
+      "texto": "más",
+      "inicio": 28.32,
+      "fin": 28.48
+    },
+    {
+      "texto": "necesita",
+      "inicio": 28.56,
+      "fin": 29.04
+    },
+    {
+      "texto": "descansar.",
+      "inicio": 29.16,
+      "fin": 29.96
+    },
+    {
+      "texto": "Matute",
+      "inicio": 30.24,
+      "fin": 30.64
+    },
+    {
+      "texto": "se",
+      "inicio": 30.72,
+      "fin": 30.8
+    },
+    {
+      "texto": "prepara",
+      "inicio": 30.88,
+      "fin": 31.12
+    },
+    {
+      "texto": "un",
+      "inicio": 31.16,
+      "fin": 31.2
+    },
+    {
+      "texto": "café",
+      "inicio": 31.28,
+      "fin": 31.6
+    },
+    {
+      "texto": "y",
+      "inicio": 31.84,
+      "fin": 31.92
+    },
+    {
+      "texto": "cree",
+      "inicio": 32.08,
+      "fin": 32.32
+    },
+    {
+      "texto": "que",
+      "inicio": 32.4,
+      "fin": 32.48
+    },
+    {
+      "texto": "remontó.",
+      "inicio": 32.6,
+      "fin": 33.24
+    },
+    {
+      "texto": "La",
+      "inicio": 33.44,
+      "fin": 33.52
+    },
+    {
+      "texto": "cafeína",
+      "inicio": 33.6,
+      "fin": 34.16
+    },
+    {
+      "texto": "bloquea",
+      "inicio": 34.24,
+      "fin": 34.64
+    },
+    {
+      "texto": "receptores",
+      "inicio": 34.72,
+      "fin": 35.28
+    },
+    {
+      "texto": "de",
+      "inicio": 35.32,
+      "fin": 35.36
+    },
+    {
+      "texto": "adenosina;",
+      "inicio": 35.48,
+      "fin": 36.32
+    },
+    {
+      "texto": "reduce",
+      "inicio": 36.56,
+      "fin": 36.8
+    },
+    {
+      "texto": "temporalmente",
+      "inicio": 36.88,
+      "fin": 37.68
+    },
+    {
+      "texto": "la",
+      "inicio": 37.76,
+      "fin": 37.84
+    },
+    {
+      "texto": "señal,",
+      "inicio": 37.92,
+      "fin": 38.48
+    },
+    {
+      "texto": "pero",
+      "inicio": 38.56,
+      "fin": 38.72
+    },
+    {
+      "texto": "no",
+      "inicio": 38.88,
+      "fin": 38.96
+    },
+    {
+      "texto": "reemplaza",
+      "inicio": 39.04,
+      "fin": 39.52
+    },
+    {
+      "texto": "el",
+      "inicio": 39.56,
+      "fin": 39.6
+    },
+    {
+      "texto": "sueño.",
+      "inicio": 39.68,
+      "fin": 40.08
+    },
+    {
+      "texto": "Amanece.",
+      "inicio": 40.72,
+      "fin": 41.36
+    },
+    {
+      "texto": "Ya",
+      "inicio": 41.68,
+      "fin": 41.84
+    },
+    {
+      "texto": "lleva",
+      "inicio": 41.88,
+      "fin": 42.16
+    },
+    {
+      "texto": "veinticuatro",
+      "inicio": 42.24,
+      "fin": 43.04
+    },
+    {
+      "texto": "horas",
+      "inicio": 43.12,
+      "fin": 43.36
+    },
+    {
+      "texto": "despierto.",
+      "inicio": 43.44,
+      "fin": 44.4
+    },
+    {
+      "texto": "Relee",
+      "inicio": 44.48,
+      "fin": 44.8
+    },
+    {
+      "texto": "el",
+      "inicio": 44.84,
+      "fin": 44.88
+    },
+    {
+      "texto": "mismo",
+      "inicio": 44.96,
+      "fin": 45.2
+    },
+    {
+      "texto": "mensaje",
+      "inicio": 45.52,
+      "fin": 45.84
+    },
+    {
+      "texto": "y",
+      "inicio": 46,
+      "fin": 46.08
+    },
+    {
+      "texto": "tarda",
+      "inicio": 46.24,
+      "fin": 46.48
+    },
+    {
+      "texto": "en",
+      "inicio": 46.52,
+      "fin": 46.56
+    },
+    {
+      "texto": "reaccionar",
+      "inicio": 46.64,
+      "fin": 47.12
+    },
+    {
+      "texto": "cuando",
+      "inicio": 47.2,
+      "fin": 47.36
+    },
+    {
+      "texto": "se",
+      "inicio": 47.44,
+      "fin": 47.52
+    },
+    {
+      "texto": "le",
+      "inicio": 47.6,
+      "fin": 47.68
+    },
+    {
+      "texto": "cae",
+      "inicio": 47.8,
+      "fin": 47.92
+    },
+    {
+      "texto": "un",
+      "inicio": 47.96,
+      "fin": 48
+    },
+    {
+      "texto": "vaso.",
+      "inicio": 48.08,
+      "fin": 48.48
+    },
+    {
+      "texto": "En",
+      "inicio": 48.96,
+      "fin": 49.04
+    },
+    {
+      "texto": "una",
+      "inicio": 49.12,
+      "fin": 49.28
+    },
+    {
+      "texto": "prueba",
+      "inicio": 49.32,
+      "fin": 49.52
+    },
+    {
+      "texto": "de",
+      "inicio": 49.6,
+      "fin": 49.64
+    },
+    {
+      "texto": "coordinación,",
+      "inicio": 49.68,
+      "fin": 50.56
+    },
+    {
+      "texto": "el",
+      "inicio": 50.6,
+      "fin": 50.64
+    },
+    {
+      "texto": "deterioro",
+      "inicio": 50.72,
+      "fin": 51.28
+    },
+    {
+      "texto": "tras",
+      "inicio": 51.4,
+      "fin": 51.52
+    },
+    {
+      "texto": "veinticuatro",
+      "inicio": 51.56,
+      "fin": 52.16
+    },
+    {
+      "texto": "horas",
+      "inicio": 52.24,
+      "fin": 52.4
+    },
+    {
+      "texto": "despierto",
+      "inicio": 52.48,
+      "fin": 53.04
+    },
+    {
+      "texto": "fue",
+      "inicio": 53.2,
+      "fin": 53.28
+    },
+    {
+      "texto": "comparable",
+      "inicio": 53.36,
+      "fin": 53.92
+    },
+    {
+      "texto": "al",
+      "inicio": 53.96,
+      "fin": 54
+    },
+    {
+      "texto": "de",
+      "inicio": 54.08,
+      "fin": 54.16
+    },
+    {
+      "texto": "una",
+      "inicio": 54.24,
+      "fin": 54.32
+    },
+    {
+      "texto": "alcoholemia",
+      "inicio": 54.4,
+      "fin": 54.96
+    },
+    {
+      "texto": "de",
+      "inicio": 55,
+      "fin": 55.04
+    },
+    {
+      "texto": "cero",
+      "inicio": 55.2,
+      "fin": 55.36
+    },
+    {
+      "texto": "coma",
+      "inicio": 55.52,
+      "fin": 55.76
+    },
+    {
+      "texto": "uno",
+      "inicio": 55.84,
+      "fin": 55.92
+    },
+    {
+      "texto": "por",
+      "inicio": 56,
+      "fin": 56.16
+    },
+    {
+      "texto": "ciento.",
+      "inicio": 56.24,
+      "fin": 57.12
+    },
+    {
+      "texto": "Y",
+      "inicio": 57.16,
+      "fin": 57.2
+    },
+    {
+      "texto": "Matute",
+      "inicio": 57.32,
+      "fin": 57.76
+    },
+    {
+      "texto": "sigue",
+      "inicio": 57.92,
+      "fin": 58.16
+    },
+    {
+      "texto": "convencido",
+      "inicio": 58.24,
+      "fin": 58.8
+    },
+    {
+      "texto": "de",
+      "inicio": 58.88,
+      "fin": 58.96
+    },
+    {
+      "texto": "que",
+      "inicio": 59,
+      "fin": 59.04
+    },
+    {
+      "texto": "está",
+      "inicio": 59.12,
+      "fin": 59.28
+    },
+    {
+      "texto": "bien.",
+      "inicio": 59.36,
+      "fin": 60
+    },
+    {
+      "texto": "En",
+      "inicio": 60.04,
+      "fin": 60.08
+    },
+    {
+      "texto": "la",
+      "inicio": 60.16,
+      "fin": 60.24
+    },
+    {
+      "texto": "próxima",
+      "inicio": 60.32,
+      "fin": 60.64
+    },
+    {
+      "texto": "parte,",
+      "inicio": 60.8,
+      "fin": 61.28
+    },
+    {
+      "texto": "va",
+      "inicio": 61.36,
+      "fin": 61.4
+    },
+    {
+      "texto": "a",
+      "inicio": 61.44,
+      "fin": 61.48
+    },
+    {
+      "texto": "perder",
+      "inicio": 61.52,
+      "fin": 61.84
+    },
+    {
+      "texto": "segundos",
+      "inicio": 62,
+      "fin": 62.64
+    },
+    {
+      "texto": "sin",
+      "inicio": 62.88,
+      "fin": 63.12
+    },
+    {
+      "texto": "darse",
+      "inicio": 63.16,
+      "fin": 63.44
+    },
+    {
+      "texto": "cuenta.",
+      "inicio": 63.52,
+      "fin": 64.32
+    },
+    {
+      "texto": "Seguinos",
+      "inicio": 64.4,
+      "fin": 64.88
+    },
+    {
+      "texto": "para",
+      "inicio": 65,
+      "fin": 65.12
+    },
+    {
+      "texto": "no",
+      "inicio": 65.2,
+      "fin": 65.28
+    },
+    {
+      "texto": "perderte",
+      "inicio": 65.36,
+      "fin": 65.76
+    },
+    {
+      "texto": "la",
+      "inicio": 65.84,
+      "fin": 65.92
+    },
+    {
+      "texto": "parte",
+      "inicio": 66,
+      "fin": 66.2
+    },
+    {
+      "texto": "dos.",
+      "inicio": 66.24,
+      "fin": 66.72
+    }
+  ]
+}

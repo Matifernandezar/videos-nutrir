@@ -1,0 +1,1022 @@
+{
+  "hash": "ee7c57d24b9186c5",
+  "metodo": "alineacion-api",
+  "duracionSeg": 56.34,
+  "escenas": [
+    {
+      "id": "gancho",
+      "inicioSeg": 0,
+      "finSeg": 7.44
+    },
+    {
+      "id": "thc",
+      "inicioSeg": 7.8,
+      "finSeg": 13.92
+    },
+    {
+      "id": "estudio",
+      "inicioSeg": 14.2,
+      "finSeg": 22.2
+    },
+    {
+      "id": "sinvent",
+      "inicioSeg": 22.36,
+      "finSeg": 32.76
+    },
+    {
+      "id": "orina",
+      "inicioSeg": 32.84,
+      "finSeg": 38.4
+    },
+    {
+      "id": "convent",
+      "inicioSeg": 38.52,
+      "finSeg": 44.4
+    },
+    {
+      "id": "condiciones",
+      "inicioSeg": 44.68,
+      "finSeg": 52.36
+    },
+    {
+      "id": "redes",
+      "inicioSeg": 52.52,
+      "finSeg": 56.24
+    }
+  ],
+  "subtitulos": [
+    {
+      "text": "¿Podés",
+      "startMs": 0,
+      "endMs": 400,
+      "timestampMs": 200,
+      "confidence": 1
+    },
+    {
+      "text": " quedar",
+      "startMs": 440,
+      "endMs": 720,
+      "timestampMs": 580,
+      "confidence": 1
+    },
+    {
+      "text": " fumado",
+      "startMs": 800,
+      "endMs": 1280,
+      "timestampMs": 1040,
+      "confidence": 1
+    },
+    {
+      "text": " sin",
+      "startMs": 1360,
+      "endMs": 1520,
+      "timestampMs": 1440,
+      "confidence": 1
+    },
+    {
+      "text": " fumar?",
+      "startMs": 1600,
+      "endMs": 2240,
+      "timestampMs": 1920,
+      "confidence": 1
+    },
+    {
+      "text": " Vos",
+      "startMs": 2480,
+      "endMs": 2640,
+      "timestampMs": 2560,
+      "confidence": 1
+    },
+    {
+      "text": " no",
+      "startMs": 2720,
+      "endMs": 2800,
+      "timestampMs": 2760,
+      "confidence": 1
+    },
+    {
+      "text": " diste",
+      "startMs": 2920,
+      "endMs": 3120,
+      "timestampMs": 3020,
+      "confidence": 1
+    },
+    {
+      "text": " ni",
+      "startMs": 3200,
+      "endMs": 3360,
+      "timestampMs": 3280,
+      "confidence": 1
+    },
+    {
+      "text": " una",
+      "startMs": 3480,
+      "endMs": 3600,
+      "timestampMs": 3540,
+      "confidence": 1
+    },
+    {
+      "text": " pitada…",
+      "startMs": 3680,
+      "endMs": 4560,
+      "timestampMs": 4120,
+      "confidence": 1
+    },
+    {
+      "text": " pero",
+      "startMs": 4640,
+      "endMs": 4800,
+      "timestampMs": 4720,
+      "confidence": 1
+    },
+    {
+      "text": " tus",
+      "startMs": 4960,
+      "endMs": 5120,
+      "timestampMs": 5040,
+      "confidence": 1
+    },
+    {
+      "text": " pulmones",
+      "startMs": 5160,
+      "endMs": 5680,
+      "timestampMs": 5420,
+      "confidence": 1
+    },
+    {
+      "text": " estuvieron",
+      "startMs": 5760,
+      "endMs": 6160,
+      "timestampMs": 5960,
+      "confidence": 1
+    },
+    {
+      "text": " en",
+      "startMs": 6240,
+      "endMs": 6320,
+      "timestampMs": 6280,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 6400,
+      "endMs": 6480,
+      "timestampMs": 6440,
+      "confidence": 1
+    },
+    {
+      "text": " misma",
+      "startMs": 6560,
+      "endMs": 6800,
+      "timestampMs": 6680,
+      "confidence": 1
+    },
+    {
+      "text": " juntada.",
+      "startMs": 6880,
+      "endMs": 7440,
+      "timestampMs": 7160,
+      "confidence": 1
+    },
+    {
+      "text": " El",
+      "startMs": 7920,
+      "endMs": 8080,
+      "timestampMs": 8000,
+      "confidence": 1
+    },
+    {
+      "text": " humo",
+      "startMs": 8160,
+      "endMs": 8373,
+      "timestampMs": 8267,
+      "confidence": 1
+    },
+    {
+      "text": " ambiental",
+      "startMs": 8507,
+      "endMs": 8800,
+      "timestampMs": 8654,
+      "confidence": 1
+    },
+    {
+      "text": " contiene",
+      "startMs": 8880,
+      "endMs": 9360,
+      "timestampMs": 9120,
+      "confidence": 1
+    },
+    {
+      "text": " te",
+      "startMs": 9520,
+      "endMs": 9680,
+      "timestampMs": 9600,
+      "confidence": 1
+    },
+    {
+      "text": " hache",
+      "startMs": 9787,
+      "endMs": 10000,
+      "timestampMs": 9894,
+      "confidence": 1
+    },
+    {
+      "text": " ce,",
+      "startMs": 10080,
+      "endMs": 10560,
+      "timestampMs": 10320,
+      "confidence": 1
+    },
+    {
+      "text": " el",
+      "startMs": 10640,
+      "endMs": 10720,
+      "timestampMs": 10680,
+      "confidence": 1
+    },
+    {
+      "text": " principal",
+      "startMs": 10960,
+      "endMs": 11200,
+      "timestampMs": 11080,
+      "confidence": 1
+    },
+    {
+      "text": " responsable",
+      "startMs": 11400,
+      "endMs": 11840,
+      "timestampMs": 11620,
+      "confidence": 1
+    },
+    {
+      "text": " del",
+      "startMs": 11920,
+      "endMs": 12000,
+      "timestampMs": 11960,
+      "confidence": 1
+    },
+    {
+      "text": " efecto",
+      "startMs": 12080,
+      "endMs": 12400,
+      "timestampMs": 12240,
+      "confidence": 1
+    },
+    {
+      "text": " psicoactivo",
+      "startMs": 12480,
+      "endMs": 13120,
+      "timestampMs": 12800,
+      "confidence": 1
+    },
+    {
+      "text": " del",
+      "startMs": 13200,
+      "endMs": 13280,
+      "timestampMs": 13240,
+      "confidence": 1
+    },
+    {
+      "text": " cannabis.",
+      "startMs": 13360,
+      "endMs": 13920,
+      "timestampMs": 13640,
+      "confidence": 1
+    },
+    {
+      "text": " En",
+      "startMs": 14320,
+      "endMs": 14480,
+      "timestampMs": 14400,
+      "confidence": 1
+    },
+    {
+      "text": " Johns",
+      "startMs": 14600,
+      "endMs": 14800,
+      "timestampMs": 14700,
+      "confidence": 1
+    },
+    {
+      "text": " Hopkins",
+      "startMs": 14920,
+      "endMs": 15360,
+      "timestampMs": 15140,
+      "confidence": 1
+    },
+    {
+      "text": " compararon",
+      "startMs": 15440,
+      "endMs": 16000,
+      "timestampMs": 15720,
+      "confidence": 1
+    },
+    {
+      "text": " sesiones",
+      "startMs": 16080,
+      "endMs": 16480,
+      "timestampMs": 16280,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 16560,
+      "endMs": 16640,
+      "timestampMs": 16600,
+      "confidence": 1
+    },
+    {
+      "text": " una",
+      "startMs": 16720,
+      "endMs": 16880,
+      "timestampMs": 16800,
+      "confidence": 1
+    },
+    {
+      "text": " hora",
+      "startMs": 16960,
+      "endMs": 17200,
+      "timestampMs": 17080,
+      "confidence": 1
+    },
+    {
+      "text": " con",
+      "startMs": 17360,
+      "endMs": 17520,
+      "timestampMs": 17440,
+      "confidence": 1
+    },
+    {
+      "text": " seis",
+      "startMs": 17600,
+      "endMs": 17760,
+      "timestampMs": 17680,
+      "confidence": 1
+    },
+    {
+      "text": " fumadores",
+      "startMs": 17840,
+      "endMs": 18480,
+      "timestampMs": 18160,
+      "confidence": 1
+    },
+    {
+      "text": " y",
+      "startMs": 18640,
+      "endMs": 18720,
+      "timestampMs": 18680,
+      "confidence": 1
+    },
+    {
+      "text": " seis",
+      "startMs": 18800,
+      "endMs": 19040,
+      "timestampMs": 18920,
+      "confidence": 1
+    },
+    {
+      "text": " no",
+      "startMs": 19200,
+      "endMs": 19280,
+      "timestampMs": 19240,
+      "confidence": 1
+    },
+    {
+      "text": " fumadores,",
+      "startMs": 19360,
+      "endMs": 20240,
+      "timestampMs": 19800,
+      "confidence": 1
+    },
+    {
+      "text": " con",
+      "startMs": 20320,
+      "endMs": 20400,
+      "timestampMs": 20360,
+      "confidence": 1
+    },
+    {
+      "text": " ventilación",
+      "startMs": 20520,
+      "endMs": 21120,
+      "timestampMs": 20820,
+      "confidence": 1
+    },
+    {
+      "text": " y",
+      "startMs": 21280,
+      "endMs": 21360,
+      "timestampMs": 21320,
+      "confidence": 1
+    },
+    {
+      "text": " sin",
+      "startMs": 21440,
+      "endMs": 21600,
+      "timestampMs": 21520,
+      "confidence": 1
+    },
+    {
+      "text": " ella.",
+      "startMs": 21680,
+      "endMs": 22200,
+      "timestampMs": 21940,
+      "confidence": 1
+    },
+    {
+      "text": " Sin",
+      "startMs": 22480,
+      "endMs": 22640,
+      "timestampMs": 22560,
+      "confidence": 1
+    },
+    {
+      "text": " renovar",
+      "startMs": 22720,
+      "endMs": 23040,
+      "timestampMs": 22880,
+      "confidence": 1
+    },
+    {
+      "text": " el",
+      "startMs": 23120,
+      "endMs": 23200,
+      "timestampMs": 23160,
+      "confidence": 1
+    },
+    {
+      "text": " aire,",
+      "startMs": 23280,
+      "endMs": 23680,
+      "timestampMs": 23480,
+      "confidence": 1
+    },
+    {
+      "text": " los",
+      "startMs": 23760,
+      "endMs": 23840,
+      "timestampMs": 23800,
+      "confidence": 1
+    },
+    {
+      "text": " no",
+      "startMs": 23920,
+      "endMs": 24000,
+      "timestampMs": 23960,
+      "confidence": 1
+    },
+    {
+      "text": " fumadores",
+      "startMs": 24080,
+      "endMs": 24640,
+      "timestampMs": 24360,
+      "confidence": 1
+    },
+    {
+      "text": " absorbieron",
+      "startMs": 24720,
+      "endMs": 25280,
+      "timestampMs": 25000,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 25320,
+      "endMs": 25360,
+      "timestampMs": 25340,
+      "confidence": 1
+    },
+    {
+      "text": " sustancia,",
+      "startMs": 25440,
+      "endMs": 26320,
+      "timestampMs": 25880,
+      "confidence": 1
+    },
+    {
+      "text": " se",
+      "startMs": 26400,
+      "endMs": 26480,
+      "timestampMs": 26440,
+      "confidence": 1
+    },
+    {
+      "text": " sintieron",
+      "startMs": 26520,
+      "endMs": 26960,
+      "timestampMs": 26740,
+      "confidence": 1
+    },
+    {
+      "text": " más",
+      "startMs": 27040,
+      "endMs": 27120,
+      "timestampMs": 27080,
+      "confidence": 1
+    },
+    {
+      "text": " cansados",
+      "startMs": 27200,
+      "endMs": 27840,
+      "timestampMs": 27520,
+      "confidence": 1
+    },
+    {
+      "text": " y",
+      "startMs": 27920,
+      "endMs": 28000,
+      "timestampMs": 27960,
+      "confidence": 1
+    },
+    {
+      "text": " menos",
+      "startMs": 28080,
+      "endMs": 28320,
+      "timestampMs": 28200,
+      "confidence": 1
+    },
+    {
+      "text": " alerta.",
+      "startMs": 28400,
+      "endMs": 29080,
+      "timestampMs": 28740,
+      "confidence": 1
+    },
+    {
+      "text": " En",
+      "startMs": 29280,
+      "endMs": 29360,
+      "timestampMs": 29320,
+      "confidence": 1
+    },
+    {
+      "text": " una",
+      "startMs": 29440,
+      "endMs": 29600,
+      "timestampMs": 29520,
+      "confidence": 1
+    },
+    {
+      "text": " prueba",
+      "startMs": 29640,
+      "endMs": 29840,
+      "timestampMs": 29740,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 29920,
+      "endMs": 30000,
+      "timestampMs": 29960,
+      "confidence": 1
+    },
+    {
+      "text": " símbolos,",
+      "startMs": 30080,
+      "endMs": 30800,
+      "timestampMs": 30440,
+      "confidence": 1
+    },
+    {
+      "text": " aumentó",
+      "startMs": 30840,
+      "endMs": 31280,
+      "timestampMs": 31060,
+      "confidence": 1
+    },
+    {
+      "text": " su",
+      "startMs": 31360,
+      "endMs": 31440,
+      "timestampMs": 31400,
+      "confidence": 1
+    },
+    {
+      "text": " proporción",
+      "startMs": 31520,
+      "endMs": 31920,
+      "timestampMs": 31720,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 32000,
+      "endMs": 32040,
+      "timestampMs": 32020,
+      "confidence": 1
+    },
+    {
+      "text": " errores.",
+      "startMs": 32080,
+      "endMs": 32760,
+      "timestampMs": 32420,
+      "confidence": 1
+    },
+    {
+      "text": " Una",
+      "startMs": 32960,
+      "endMs": 33120,
+      "timestampMs": 33040,
+      "confidence": 1
+    },
+    {
+      "text": " muestra",
+      "startMs": 33160,
+      "endMs": 33440,
+      "timestampMs": 33300,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 33480,
+      "endMs": 33520,
+      "timestampMs": 33500,
+      "confidence": 1
+    },
+    {
+      "text": " orina",
+      "startMs": 33600,
+      "endMs": 33920,
+      "timestampMs": 33760,
+      "confidence": 1
+    },
+    {
+      "text": " llegó",
+      "startMs": 34000,
+      "endMs": 34240,
+      "timestampMs": 34120,
+      "confidence": 1
+    },
+    {
+      "text": " a",
+      "startMs": 34267,
+      "endMs": 34293,
+      "timestampMs": 34280,
+      "confidence": 1
+    },
+    {
+      "text": " dar",
+      "startMs": 34320,
+      "endMs": 34480,
+      "timestampMs": 34400,
+      "confidence": 1
+    },
+    {
+      "text": " positivo",
+      "startMs": 34640,
+      "endMs": 35040,
+      "timestampMs": 34840,
+      "confidence": 1
+    },
+    {
+      "text": " con",
+      "startMs": 35120,
+      "endMs": 35200,
+      "timestampMs": 35160,
+      "confidence": 1
+    },
+    {
+      "text": " un",
+      "startMs": 35280,
+      "endMs": 35360,
+      "timestampMs": 35320,
+      "confidence": 1
+    },
+    {
+      "text": " umbral",
+      "startMs": 35440,
+      "endMs": 35760,
+      "timestampMs": 35600,
+      "confidence": 1
+    },
+    {
+      "text": " habitual",
+      "startMs": 35880,
+      "endMs": 36160,
+      "timestampMs": 36020,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 36240,
+      "endMs": 36320,
+      "timestampMs": 36280,
+      "confidence": 1
+    },
+    {
+      "text": " pruebas",
+      "startMs": 36400,
+      "endMs": 36640,
+      "timestampMs": 36520,
+      "confidence": 1
+    },
+    {
+      "text": " laborales",
+      "startMs": 36720,
+      "endMs": 37120,
+      "timestampMs": 36920,
+      "confidence": 1
+    },
+    {
+      "text": " estadounidenses.",
+      "startMs": 37200,
+      "endMs": 38400,
+      "timestampMs": 37800,
+      "confidence": 1
+    },
+    {
+      "text": " Con",
+      "startMs": 38640,
+      "endMs": 38720,
+      "timestampMs": 38680,
+      "confidence": 1
+    },
+    {
+      "text": " ventilación,",
+      "startMs": 38800,
+      "endMs": 39680,
+      "timestampMs": 39240,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 39720,
+      "endMs": 39760,
+      "timestampMs": 39740,
+      "confidence": 1
+    },
+    {
+      "text": " exposición",
+      "startMs": 39840,
+      "endMs": 40400,
+      "timestampMs": 40120,
+      "confidence": 1
+    },
+    {
+      "text": " bajó",
+      "startMs": 40453,
+      "endMs": 40720,
+      "timestampMs": 40587,
+      "confidence": 1
+    },
+    {
+      "text": " mucho",
+      "startMs": 40800,
+      "endMs": 41120,
+      "timestampMs": 40960,
+      "confidence": 1
+    },
+    {
+      "text": " y",
+      "startMs": 41360,
+      "endMs": 41440,
+      "timestampMs": 41400,
+      "confidence": 1
+    },
+    {
+      "text": " no",
+      "startMs": 41520,
+      "endMs": 41600,
+      "timestampMs": 41560,
+      "confidence": 1
+    },
+    {
+      "text": " aparecieron",
+      "startMs": 41680,
+      "endMs": 42240,
+      "timestampMs": 41960,
+      "confidence": 1
+    },
+    {
+      "text": " esos",
+      "startMs": 42320,
+      "endMs": 42480,
+      "timestampMs": 42400,
+      "confidence": 1
+    },
+    {
+      "text": " efectos",
+      "startMs": 42560,
+      "endMs": 43040,
+      "timestampMs": 42800,
+      "confidence": 1
+    },
+    {
+      "text": " ni",
+      "startMs": 43120,
+      "endMs": 43200,
+      "timestampMs": 43160,
+      "confidence": 1
+    },
+    {
+      "text": " positivos",
+      "startMs": 43280,
+      "endMs": 43840,
+      "timestampMs": 43560,
+      "confidence": 1
+    },
+    {
+      "text": " en",
+      "startMs": 43880,
+      "endMs": 43920,
+      "timestampMs": 43900,
+      "confidence": 1
+    },
+    {
+      "text": " orina.",
+      "startMs": 44000,
+      "endMs": 44400,
+      "timestampMs": 44200,
+      "confidence": 1
+    },
+    {
+      "text": " Era",
+      "startMs": 44800,
+      "endMs": 44960,
+      "timestampMs": 44880,
+      "confidence": 1
+    },
+    {
+      "text": " una",
+      "startMs": 45000,
+      "endMs": 45040,
+      "timestampMs": 45020,
+      "confidence": 1
+    },
+    {
+      "text": " exposición",
+      "startMs": 45120,
+      "endMs": 45680,
+      "timestampMs": 45400,
+      "confidence": 1
+    },
+    {
+      "text": " extrema:",
+      "startMs": 45840,
+      "endMs": 46640,
+      "timestampMs": 46240,
+      "confidence": 1
+    },
+    {
+      "text": " mucho",
+      "startMs": 46720,
+      "endMs": 47040,
+      "timestampMs": 46880,
+      "confidence": 1
+    },
+    {
+      "text": " humo",
+      "startMs": 47160,
+      "endMs": 47333,
+      "timestampMs": 47247,
+      "confidence": 1
+    },
+    {
+      "text": " acumulado",
+      "startMs": 47387,
+      "endMs": 47840,
+      "timestampMs": 47614,
+      "confidence": 1
+    },
+    {
+      "text": " en",
+      "startMs": 47920,
+      "endMs": 48000,
+      "timestampMs": 47960,
+      "confidence": 1
+    },
+    {
+      "text": " un",
+      "startMs": 48040,
+      "endMs": 48080,
+      "timestampMs": 48060,
+      "confidence": 1
+    },
+    {
+      "text": " espacio",
+      "startMs": 48160,
+      "endMs": 48480,
+      "timestampMs": 48320,
+      "confidence": 1
+    },
+    {
+      "text": " cerrado.",
+      "startMs": 48560,
+      "endMs": 49240,
+      "timestampMs": 48900,
+      "confidence": 1
+    },
+    {
+      "text": " La",
+      "startMs": 49440,
+      "endMs": 49520,
+      "timestampMs": 49480,
+      "confidence": 1
+    },
+    {
+      "text": " concentración",
+      "startMs": 49600,
+      "endMs": 50480,
+      "timestampMs": 50040,
+      "confidence": 1
+    },
+    {
+      "text": " y",
+      "startMs": 50520,
+      "endMs": 50560,
+      "timestampMs": 50540,
+      "confidence": 1
+    },
+    {
+      "text": " el",
+      "startMs": 50640,
+      "endMs": 50720,
+      "timestampMs": 50680,
+      "confidence": 1
+    },
+    {
+      "text": " tiempo",
+      "startMs": 50800,
+      "endMs": 51200,
+      "timestampMs": 51000,
+      "confidence": 1
+    },
+    {
+      "text": " importan.",
+      "startMs": 51440,
+      "endMs": 52360,
+      "timestampMs": 51900,
+      "confidence": 1
+    },
+    {
+      "text": " Seguinos",
+      "startMs": 52640,
+      "endMs": 53120,
+      "timestampMs": 52880,
+      "confidence": 1
+    },
+    {
+      "text": " para",
+      "startMs": 53200,
+      "endMs": 53280,
+      "timestampMs": 53240,
+      "confidence": 1
+    },
+    {
+      "text": " descubrir",
+      "startMs": 53360,
+      "endMs": 53840,
+      "timestampMs": 53600,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 53880,
+      "endMs": 53920,
+      "timestampMs": 53900,
+      "confidence": 1
+    },
+    {
+      "text": " ciencia",
+      "startMs": 54080,
+      "endMs": 54560,
+      "timestampMs": 54320,
+      "confidence": 1
+    },
+    {
+      "text": " detrás",
+      "startMs": 54720,
+      "endMs": 55040,
+      "timestampMs": 54880,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 55120,
+      "endMs": 55160,
+      "timestampMs": 55140,
+      "confidence": 1
+    },
+    {
+      "text": " lo",
+      "startMs": 55200,
+      "endMs": 55280,
+      "timestampMs": 55240,
+      "confidence": 1
+    },
+    {
+      "text": " cotidiano.",
+      "startMs": 55400,
+      "endMs": 56240,
+      "timestampMs": 55820,
+      "confidence": 1
+    }
+  ],
+  "calidad": {
+    "palabrasGuion": 138,
+    "palabrasVoz": 138,
+    "emparejadas": 138,
+    "parecidas": 138,
+    "cobertura": 100
+  }
+}

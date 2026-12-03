@@ -1,0 +1,646 @@
+{
+  "origen": "elevenlabs-api-alineacion",
+  "hash": "9ba642d7b3262823",
+  "palabras": [
+    {
+      "texto": "Volvés",
+      "inicio": 0,
+      "fin": 0.32
+    },
+    {
+      "texto": "de",
+      "inicio": 0.4,
+      "fin": 0.48
+    },
+    {
+      "texto": "fumarte",
+      "inicio": 0.52,
+      "fin": 0.96
+    },
+    {
+      "texto": "uno",
+      "inicio": 1.04,
+      "fin": 1.36
+    },
+    {
+      "texto": "y",
+      "inicio": 1.52,
+      "fin": 1.56
+    },
+    {
+      "texto": "abrís",
+      "inicio": 1.6,
+      "fin": 1.92
+    },
+    {
+      "texto": "la",
+      "inicio": 1.96,
+      "fin": 2
+    },
+    {
+      "texto": "heladera.",
+      "inicio": 2.08,
+      "fin": 2.64
+    },
+    {
+      "texto": "Dulce,",
+      "inicio": 3.04,
+      "fin": 3.76
+    },
+    {
+      "texto": "salado…",
+      "inicio": 3.84,
+      "fin": 4.96
+    },
+    {
+      "texto": "nada",
+      "inicio": 5.04,
+      "fin": 5.36
+    },
+    {
+      "texto": "parece",
+      "inicio": 5.44,
+      "fin": 5.76
+    },
+    {
+      "texto": "llenarte.",
+      "inicio": 5.88,
+      "fin": 6.48
+    },
+    {
+      "texto": "¿Por",
+      "inicio": 6.96,
+      "fin": 7.04
+    },
+    {
+      "texto": "qué",
+      "inicio": 7.12,
+      "fin": 7.2
+    },
+    {
+      "texto": "te",
+      "inicio": 7.28,
+      "fin": 7.36
+    },
+    {
+      "texto": "da",
+      "inicio": 7.44,
+      "fin": 7.52
+    },
+    {
+      "texto": "tanta",
+      "inicio": 7.68,
+      "fin": 8.08
+    },
+    {
+      "texto": "hambre",
+      "inicio": 8.16,
+      "fin": 8.48
+    },
+    {
+      "texto": "si",
+      "inicio": 8.56,
+      "fin": 8.64
+    },
+    {
+      "texto": "ya",
+      "inicio": 8.72,
+      "fin": 8.88
+    },
+    {
+      "texto": "habías",
+      "inicio": 8.92,
+      "fin": 9.2
+    },
+    {
+      "texto": "comido?",
+      "inicio": 9.28,
+      "fin": 10
+    },
+    {
+      "texto": "El",
+      "inicio": 10.32,
+      "fin": 10.48
+    },
+    {
+      "texto": "te",
+      "inicio": 10.56,
+      "fin": 10.64
+    },
+    {
+      "texto": "hache",
+      "inicio": 10.747,
+      "fin": 10.96
+    },
+    {
+      "texto": "ce",
+      "inicio": 11.08,
+      "fin": 11.2
+    },
+    {
+      "texto": "activa",
+      "inicio": 11.44,
+      "fin": 11.8
+    },
+    {
+      "texto": "receptores",
+      "inicio": 11.84,
+      "fin": 12.4
+    },
+    {
+      "texto": "del",
+      "inicio": 12.48,
+      "fin": 12.56
+    },
+    {
+      "texto": "cerebro",
+      "inicio": 12.64,
+      "fin": 13.04
+    },
+    {
+      "texto": "llamados",
+      "inicio": 13.12,
+      "fin": 13.6
+    },
+    {
+      "texto": "ce",
+      "inicio": 13.84,
+      "fin": 14.08
+    },
+    {
+      "texto": "be",
+      "inicio": 14.2,
+      "fin": 14.32
+    },
+    {
+      "texto": "uno.",
+      "inicio": 14.48,
+      "fin": 15.28
+    },
+    {
+      "texto": "Normalmente",
+      "inicio": 15.44,
+      "fin": 15.92
+    },
+    {
+      "texto": "responden",
+      "inicio": 16.12,
+      "fin": 16.4
+    },
+    {
+      "texto": "a",
+      "inicio": 16.44,
+      "fin": 16.48
+    },
+    {
+      "texto": "sustancias",
+      "inicio": 16.52,
+      "fin": 17.04
+    },
+    {
+      "texto": "que",
+      "inicio": 17.12,
+      "fin": 17.2
+    },
+    {
+      "texto": "tu",
+      "inicio": 17.28,
+      "fin": 17.36
+    },
+    {
+      "texto": "propio",
+      "inicio": 17.44,
+      "fin": 17.76
+    },
+    {
+      "texto": "cuerpo",
+      "inicio": 17.84,
+      "fin": 18.16
+    },
+    {
+      "texto": "produce",
+      "inicio": 18.44,
+      "fin": 18.72
+    },
+    {
+      "texto": "y",
+      "inicio": 18.88,
+      "fin": 19.04
+    },
+    {
+      "texto": "participan",
+      "inicio": 19.16,
+      "fin": 19.6
+    },
+    {
+      "texto": "en",
+      "inicio": 19.68,
+      "fin": 19.76
+    },
+    {
+      "texto": "la",
+      "inicio": 19.8,
+      "fin": 19.84
+    },
+    {
+      "texto": "regulación",
+      "inicio": 19.92,
+      "fin": 20.4
+    },
+    {
+      "texto": "del",
+      "inicio": 20.48,
+      "fin": 20.56
+    },
+    {
+      "texto": "apetito.",
+      "inicio": 20.64,
+      "fin": 21.68
+    },
+    {
+      "texto": "Estos",
+      "inicio": 21.8,
+      "fin": 22
+    },
+    {
+      "texto": "receptores",
+      "inicio": 22.08,
+      "fin": 22.64
+    },
+    {
+      "texto": "modifican",
+      "inicio": 22.72,
+      "fin": 23.28
+    },
+    {
+      "texto": "la",
+      "inicio": 23.32,
+      "fin": 23.36
+    },
+    {
+      "texto": "comunicación",
+      "inicio": 23.44,
+      "fin": 24.08
+    },
+    {
+      "texto": "entre",
+      "inicio": 24.2,
+      "fin": 24.32
+    },
+    {
+      "texto": "neuronas",
+      "inicio": 24.4,
+      "fin": 24.88
+    },
+    {
+      "texto": "de",
+      "inicio": 24.96,
+      "fin": 25.04
+    },
+    {
+      "texto": "circuitos",
+      "inicio": 25.08,
+      "fin": 25.52
+    },
+    {
+      "texto": "relacionados",
+      "inicio": 25.6,
+      "fin": 26.24
+    },
+    {
+      "texto": "con",
+      "inicio": 26.32,
+      "fin": 26.4
+    },
+    {
+      "texto": "el",
+      "inicio": 26.48,
+      "fin": 26.56
+    },
+    {
+      "texto": "hambre",
+      "inicio": 26.6,
+      "fin": 27.12
+    },
+    {
+      "texto": "y",
+      "inicio": 27.16,
+      "fin": 27.2
+    },
+    {
+      "texto": "la",
+      "inicio": 27.24,
+      "fin": 27.28
+    },
+    {
+      "texto": "recompensa",
+      "inicio": 27.36,
+      "fin": 28
+    },
+    {
+      "texto": "de",
+      "inicio": 28.08,
+      "fin": 28.16
+    },
+    {
+      "texto": "comer.",
+      "inicio": 28.24,
+      "fin": 29.04
+    },
+    {
+      "texto": "Al",
+      "inicio": 29.12,
+      "fin": 29.2
+    },
+    {
+      "texto": "actuar",
+      "inicio": 29.28,
+      "fin": 29.52
+    },
+    {
+      "texto": "sobre",
+      "inicio": 29.56,
+      "fin": 29.84
+    },
+    {
+      "texto": "ellos,",
+      "inicio": 29.92,
+      "fin": 30.4
+    },
+    {
+      "texto": "el",
+      "inicio": 30.44,
+      "fin": 30.48
+    },
+    {
+      "texto": "te",
+      "inicio": 30.56,
+      "fin": 30.72
+    },
+    {
+      "texto": "hache",
+      "inicio": 30.8,
+      "fin": 30.96
+    },
+    {
+      "texto": "ce",
+      "inicio": 31.04,
+      "fin": 31.28
+    },
+    {
+      "texto": "puede",
+      "inicio": 31.44,
+      "fin": 31.6
+    },
+    {
+      "texto": "aumentar",
+      "inicio": 31.68,
+      "fin": 32.16
+    },
+    {
+      "texto": "las",
+      "inicio": 32.24,
+      "fin": 32.32
+    },
+    {
+      "texto": "ganas",
+      "inicio": 32.4,
+      "fin": 32.64
+    },
+    {
+      "texto": "de",
+      "inicio": 32.68,
+      "fin": 32.72
+    },
+    {
+      "texto": "buscar",
+      "inicio": 32.88,
+      "fin": 33.04
+    },
+    {
+      "texto": "comida",
+      "inicio": 33.12,
+      "fin": 33.76
+    },
+    {
+      "texto": "y",
+      "inicio": 33.84,
+      "fin": 33.893
+    },
+    {
+      "texto": "el",
+      "inicio": 33.947,
+      "fin": 34
+    },
+    {
+      "texto": "atractivo",
+      "inicio": 34.08,
+      "fin": 34.64
+    },
+    {
+      "texto": "de",
+      "inicio": 34.72,
+      "fin": 34.8
+    },
+    {
+      "texto": "ciertos",
+      "inicio": 34.84,
+      "fin": 35.12
+    },
+    {
+      "texto": "alimentos.",
+      "inicio": 35.2,
+      "fin": 36.48
+    },
+    {
+      "texto": "Para",
+      "inicio": 36.56,
+      "fin": 36.64
+    },
+    {
+      "texto": "regular",
+      "inicio": 36.88,
+      "fin": 37.12
+    },
+    {
+      "texto": "cuánto",
+      "inicio": 37.2,
+      "fin": 37.52
+    },
+    {
+      "texto": "comés,",
+      "inicio": 37.64,
+      "fin": 38.24
+    },
+    {
+      "texto": "el",
+      "inicio": 38.32,
+      "fin": 38.4
+    },
+    {
+      "texto": "cerebro",
+      "inicio": 38.44,
+      "fin": 38.8
+    },
+    {
+      "texto": "combina",
+      "inicio": 38.88,
+      "fin": 39.28
+    },
+    {
+      "texto": "señales",
+      "inicio": 39.36,
+      "fin": 39.68
+    },
+    {
+      "texto": "de",
+      "inicio": 39.76,
+      "fin": 39.84
+    },
+    {
+      "texto": "saciedad",
+      "inicio": 39.88,
+      "fin": 40.4
+    },
+    {
+      "texto": "del",
+      "inicio": 40.48,
+      "fin": 40.64
+    },
+    {
+      "texto": "aparato",
+      "inicio": 40.68,
+      "fin": 41.04
+    },
+    {
+      "texto": "digestivo",
+      "inicio": 41.24,
+      "fin": 41.68
+    },
+    {
+      "texto": "con",
+      "inicio": 41.84,
+      "fin": 42.08
+    },
+    {
+      "texto": "esa",
+      "inicio": 42.2,
+      "fin": 42.32
+    },
+    {
+      "texto": "motivación.",
+      "inicio": 42.4,
+      "fin": 43.6
+    },
+    {
+      "texto": "Por",
+      "inicio": 43.68,
+      "fin": 43.76
+    },
+    {
+      "texto": "eso",
+      "inicio": 43.88,
+      "fin": 44
+    },
+    {
+      "texto": "podés",
+      "inicio": 44.08,
+      "fin": 44.32
+    },
+    {
+      "texto": "sentirte",
+      "inicio": 44.44,
+      "fin": 44.8
+    },
+    {
+      "texto": "lleno",
+      "inicio": 44.96,
+      "fin": 45.28
+    },
+    {
+      "texto": "y",
+      "inicio": 45.44,
+      "fin": 45.52
+    },
+    {
+      "texto": "seguir",
+      "inicio": 45.6,
+      "fin": 45.92
+    },
+    {
+      "texto": "queriendo",
+      "inicio": 46,
+      "fin": 46.32
+    },
+    {
+      "texto": "otro",
+      "inicio": 46.4,
+      "fin": 46.56
+    },
+    {
+      "texto": "bocado:",
+      "inicio": 46.6,
+      "fin": 47.52
+    },
+    {
+      "texto": "la",
+      "inicio": 47.56,
+      "fin": 47.6
+    },
+    {
+      "texto": "sensación",
+      "inicio": 47.68,
+      "fin": 48.16
+    },
+    {
+      "texto": "de",
+      "inicio": 48.2,
+      "fin": 48.24
+    },
+    {
+      "texto": "llenura",
+      "inicio": 48.32,
+      "fin": 48.72
+    },
+    {
+      "texto": "y",
+      "inicio": 48.88,
+      "fin": 48.96
+    },
+    {
+      "texto": "las",
+      "inicio": 49.04,
+      "fin": 49.12
+    },
+    {
+      "texto": "ganas",
+      "inicio": 49.2,
+      "fin": 49.44
+    },
+    {
+      "texto": "de",
+      "inicio": 49.52,
+      "fin": 49.56
+    },
+    {
+      "texto": "comer",
+      "inicio": 49.6,
+      "fin": 49.92
+    },
+    {
+      "texto": "no",
+      "inicio": 50.24,
+      "fin": 50.4
+    },
+    {
+      "texto": "siempre",
+      "inicio": 50.48,
+      "fin": 50.88
+    },
+    {
+      "texto": "coinciden.",
+      "inicio": 50.92,
+      "fin": 51.76
+    }
+  ]
+}

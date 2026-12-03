@@ -1,0 +1,114 @@
+{
+  "id": "2026-11-20-serie-333-cap1",
+  "formato": "short",
+  "ficcion": true,
+  "serie": "3:33",
+  "capitulo": 1,
+  "voz": {
+    "voiceId": "851ejYcv2BoNPjrkw93G",
+    "nombre": "Tony - Expressive, Fast and Spontaneous",
+    "modelo": "eleven_v4",
+    "modeloApi": "eleven_v4"
+  },
+  "mostrarSubtitulos": true,
+  "mostrarGuias": false,
+  "marcaDeAgua": true,
+  "acabado": true,
+  "subtitulosBanda": true,
+  "transiciones": "barrido",
+  "reemplazosSubtitulos": [
+    {
+      "de": "tres y treinta y tres",
+      "a": "3:33"
+    }
+  ],
+  "escenas": [
+    {
+      "id": "brownie",
+      "tipo": "animada",
+      "componente": "serie333/brownie",
+      "narracion": "Son las once de la noche. Matute te da un brownie. «Me lo regaló un pibe en la plaza. Comé la mitad». Te lo comés entero."
+    },
+    {
+      "id": "despertar",
+      "tipo": "animada",
+      "componente": "serie333/despertar",
+      "narracion": "Te despertás en el sillón. La tele está prendida, sin imagen. Matute no está.",
+      "transicion": "corte"
+    },
+    {
+      "id": "relojes",
+      "tipo": "animada",
+      "componente": "serie333/relojes",
+      "narracion": "El reloj de la pared marca las tres y treinta y tres. El celular: tres y treinta y tres. El microondas: tres y treinta y tres.",
+      "transicion": "corte"
+    },
+    {
+      "id": "espera",
+      "tipo": "animada",
+      "componente": "serie333/espera",
+      "narracion": "Esperás un minuto. Dos. Cinco. Los relojes no se mueven. Te decís que es el brownie. Que ya se va a pasar.",
+      "transicion": "corte"
+    },
+    {
+      "id": "timbre",
+      "tipo": "animada",
+      "componente": "serie333/timbre",
+      "narracion": "Entonces suena el timbre. Una sola vez.",
+      "transicion": "corte"
+    },
+    {
+      "id": "mirilla",
+      "tipo": "animada",
+      "componente": "serie333/mirilla",
+      "narracion": "Te acercás sin hacer ruido y mirás por la mirilla. El pasillo está vacío. La luz parpadea.",
+      "transicion": "corte"
+    },
+    {
+      "id": "plato",
+      "tipo": "animada",
+      "componente": "serie333/plato",
+      "narracion": "Pero en el piso, frente a tu puerta, hay un plato. Con otro brownie. Y una nota: «Para cuando se te pase».",
+      "transicion": "corte"
+    },
+    {
+      "id": "risa",
+      "tipo": "animada",
+      "componente": "serie333/risa",
+      "narracion": "Detrás tuyo, en el living, alguien se ríe bajito. Es la risa de Matute. Pero Matute no está.",
+      "transicion": "corte"
+    },
+    {
+      "id": "decision",
+      "tipo": "animada",
+      "componente": "serie333/decision",
+      "narracion": "¿Qué hacés? La A: abrís la puerta y agarrás el plato. O la B: te das vuelta y vas al living.",
+      "transicion": "destello"
+    },
+    {
+      "id": "cierre",
+      "tipo": "animada",
+      "componente": "serie333/cierre",
+      "narracion": "Comentá A o B. Lo que más se vote es lo que pasa en la parte dos.",
+      "transicion": "corte"
+    }
+  ],
+  "pausas": [
+    {
+      "enSeg": 7.26,
+      "duracionSeg": 1.8
+    },
+    {
+      "enSeg": 31.7,
+      "duracionSeg": 1.2
+    },
+    {
+      "enSeg": 51.06,
+      "duracionSeg": 1.0
+    },
+    {
+      "enSeg": 62.1,
+      "duracionSeg": 5.0
+    }
+  ]
+}

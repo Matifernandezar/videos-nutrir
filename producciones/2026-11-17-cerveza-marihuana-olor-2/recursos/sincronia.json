@@ -1,0 +1,1480 @@
+{
+  "hash": "cb5315bbf739107d",
+  "metodo": "alineacion-api",
+  "duracionSeg": 76.5,
+  "escenas": [
+    {
+      "id": "gancho",
+      "inicioSeg": 0,
+      "finSeg": 10.08
+    },
+    {
+      "id": "primos",
+      "inicioSeg": 10.2,
+      "finSeg": 19.2
+    },
+    {
+      "id": "vidrio",
+      "inicioSeg": 19.48,
+      "finSeg": 28.56
+    },
+    {
+      "id": "reaccion",
+      "inicioSeg": 28.52,
+      "finSeg": 37.32
+    },
+    {
+      "id": "terpenos",
+      "inicioSeg": 37.4,
+      "finSeg": 46.6
+    },
+    {
+      "id": "laboratorio",
+      "inicioSeg": 46.68,
+      "finSeg": 54.24
+    },
+    {
+      "id": "misma",
+      "inicioSeg": 54.2,
+      "finSeg": 61.44
+    },
+    {
+      "id": "regreso",
+      "inicioSeg": 61.72,
+      "finSeg": 69.68
+    },
+    {
+      "id": "cta",
+      "inicioSeg": 69.96,
+      "finSeg": 74.44
+    },
+    {
+      "id": "redes",
+      "inicioSeg": 74.52,
+      "finSeg": 76.4
+    }
+  ],
+  "subtitulos": [
+    {
+      "text": "¿Olor",
+      "startMs": 0,
+      "endMs": 320,
+      "timestampMs": 160,
+      "confidence": 1
+    },
+    {
+      "text": " a",
+      "startMs": 360,
+      "endMs": 400,
+      "timestampMs": 380,
+      "confidence": 1
+    },
+    {
+      "text": " marihuana",
+      "startMs": 440,
+      "endMs": 960,
+      "timestampMs": 700,
+      "confidence": 1
+    },
+    {
+      "text": " al",
+      "startMs": 1000,
+      "endMs": 1040,
+      "timestampMs": 1020,
+      "confidence": 1
+    },
+    {
+      "text": " destapar",
+      "startMs": 1160,
+      "endMs": 1520,
+      "timestampMs": 1340,
+      "confidence": 1
+    },
+    {
+      "text": " una",
+      "startMs": 1600,
+      "endMs": 1680,
+      "timestampMs": 1640,
+      "confidence": 1
+    },
+    {
+      "text": " cerveza?",
+      "startMs": 1760,
+      "endMs": 2400,
+      "timestampMs": 2080,
+      "confidence": 1
+    },
+    {
+      "text": " No",
+      "startMs": 2880,
+      "endMs": 3040,
+      "timestampMs": 2960,
+      "confidence": 1
+    },
+    {
+      "text": " estás",
+      "startMs": 3120,
+      "endMs": 3360,
+      "timestampMs": 3240,
+      "confidence": 1
+    },
+    {
+      "text": " loco:",
+      "startMs": 3440,
+      "endMs": 4080,
+      "timestampMs": 3760,
+      "confidence": 1
+    },
+    {
+      "text": " es",
+      "startMs": 4160,
+      "endMs": 4320,
+      "timestampMs": 4240,
+      "confidence": 1
+    },
+    {
+      "text": " literalmente",
+      "startMs": 4600,
+      "endMs": 5200,
+      "timestampMs": 4900,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 5280,
+      "endMs": 5360,
+      "timestampMs": 5320,
+      "confidence": 1
+    },
+    {
+      "text": " misma",
+      "startMs": 5520,
+      "endMs": 5760,
+      "timestampMs": 5640,
+      "confidence": 1
+    },
+    {
+      "text": " molécula.",
+      "startMs": 5840,
+      "endMs": 6600,
+      "timestampMs": 6220,
+      "confidence": 1
+    },
+    {
+      "text": " Y",
+      "startMs": 6800,
+      "endMs": 6880,
+      "timestampMs": 6840,
+      "confidence": 1
+    },
+    {
+      "text": " casi",
+      "startMs": 6960,
+      "endMs": 7120,
+      "timestampMs": 7040,
+      "confidence": 1
+    },
+    {
+      "text": " siempre",
+      "startMs": 7200,
+      "endMs": 7520,
+      "timestampMs": 7360,
+      "confidence": 1
+    },
+    {
+      "text": " pasa",
+      "startMs": 7560,
+      "endMs": 7760,
+      "timestampMs": 7660,
+      "confidence": 1
+    },
+    {
+      "text": " en",
+      "startMs": 7800,
+      "endMs": 7840,
+      "timestampMs": 7820,
+      "confidence": 1
+    },
+    {
+      "text": " botellas",
+      "startMs": 7920,
+      "endMs": 8320,
+      "timestampMs": 8120,
+      "confidence": 1
+    },
+    {
+      "text": " verdes",
+      "startMs": 8400,
+      "endMs": 8800,
+      "timestampMs": 8600,
+      "confidence": 1
+    },
+    {
+      "text": " o",
+      "startMs": 8880,
+      "endMs": 8960,
+      "timestampMs": 8920,
+      "confidence": 1
+    },
+    {
+      "text": " transparentes.",
+      "startMs": 9040,
+      "endMs": 10080,
+      "timestampMs": 9560,
+      "confidence": 1
+    },
+    {
+      "text": " El",
+      "startMs": 10320,
+      "endMs": 10480,
+      "timestampMs": 10400,
+      "confidence": 1
+    },
+    {
+      "text": " secreto",
+      "startMs": 10560,
+      "endMs": 10960,
+      "timestampMs": 10760,
+      "confidence": 1
+    },
+    {
+      "text": " empieza",
+      "startMs": 11080,
+      "endMs": 11360,
+      "timestampMs": 11220,
+      "confidence": 1
+    },
+    {
+      "text": " en",
+      "startMs": 11440,
+      "endMs": 11480,
+      "timestampMs": 11460,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 11520,
+      "endMs": 11600,
+      "timestampMs": 11560,
+      "confidence": 1
+    },
+    {
+      "text": " botánica.",
+      "startMs": 11720,
+      "endMs": 12440,
+      "timestampMs": 12080,
+      "confidence": 1
+    },
+    {
+      "text": " El",
+      "startMs": 12640,
+      "endMs": 12800,
+      "timestampMs": 12720,
+      "confidence": 1
+    },
+    {
+      "text": " lúpulo",
+      "startMs": 12840,
+      "endMs": 13200,
+      "timestampMs": 13020,
+      "confidence": 1
+    },
+    {
+      "text": " que",
+      "startMs": 13280,
+      "endMs": 13360,
+      "timestampMs": 13320,
+      "confidence": 1
+    },
+    {
+      "text": " le",
+      "startMs": 13400,
+      "endMs": 13440,
+      "timestampMs": 13420,
+      "confidence": 1
+    },
+    {
+      "text": " da",
+      "startMs": 13520,
+      "endMs": 13600,
+      "timestampMs": 13560,
+      "confidence": 1
+    },
+    {
+      "text": " sabor",
+      "startMs": 13680,
+      "endMs": 13920,
+      "timestampMs": 13800,
+      "confidence": 1
+    },
+    {
+      "text": " a",
+      "startMs": 14000,
+      "endMs": 14040,
+      "timestampMs": 14020,
+      "confidence": 1
+    },
+    {
+      "text": " tu",
+      "startMs": 14080,
+      "endMs": 14160,
+      "timestampMs": 14120,
+      "confidence": 1
+    },
+    {
+      "text": " cerveza",
+      "startMs": 14240,
+      "endMs": 14800,
+      "timestampMs": 14520,
+      "confidence": 1
+    },
+    {
+      "text": " y",
+      "startMs": 14880,
+      "endMs": 14960,
+      "timestampMs": 14920,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 15000,
+      "endMs": 15040,
+      "timestampMs": 15020,
+      "confidence": 1
+    },
+    {
+      "text": " planta",
+      "startMs": 15120,
+      "endMs": 15440,
+      "timestampMs": 15280,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 15480,
+      "endMs": 15520,
+      "timestampMs": 15500,
+      "confidence": 1
+    },
+    {
+      "text": " cannabis",
+      "startMs": 15600,
+      "endMs": 16080,
+      "timestampMs": 15840,
+      "confidence": 1
+    },
+    {
+      "text": " son",
+      "startMs": 16240,
+      "endMs": 16400,
+      "timestampMs": 16320,
+      "confidence": 1
+    },
+    {
+      "text": " primos",
+      "startMs": 16480,
+      "endMs": 16800,
+      "timestampMs": 16640,
+      "confidence": 1
+    },
+    {
+      "text": " hermanos,",
+      "startMs": 16880,
+      "endMs": 17600,
+      "timestampMs": 17240,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 17640,
+      "endMs": 17680,
+      "timestampMs": 17660,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 17760,
+      "endMs": 17840,
+      "timestampMs": 17800,
+      "confidence": 1
+    },
+    {
+      "text": " misma",
+      "startMs": 17920,
+      "endMs": 18160,
+      "timestampMs": 18040,
+      "confidence": 1
+    },
+    {
+      "text": " familia",
+      "startMs": 18240,
+      "endMs": 18640,
+      "timestampMs": 18440,
+      "confidence": 1
+    },
+    {
+      "text": " vegetal.",
+      "startMs": 18800,
+      "endMs": 19200,
+      "timestampMs": 19000,
+      "confidence": 1
+    },
+    {
+      "text": " Por",
+      "startMs": 19600,
+      "endMs": 19760,
+      "timestampMs": 19680,
+      "confidence": 1
+    },
+    {
+      "text": " eso",
+      "startMs": 19880,
+      "endMs": 20000,
+      "timestampMs": 19940,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 20080,
+      "endMs": 20160,
+      "timestampMs": 20120,
+      "confidence": 1
+    },
+    {
+      "text": " mayoría",
+      "startMs": 20240,
+      "endMs": 20640,
+      "timestampMs": 20440,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 20680,
+      "endMs": 20720,
+      "timestampMs": 20700,
+      "confidence": 1
+    },
+    {
+      "text": " las",
+      "startMs": 20800,
+      "endMs": 20880,
+      "timestampMs": 20840,
+      "confidence": 1
+    },
+    {
+      "text": " cervecerías",
+      "startMs": 20960,
+      "endMs": 21600,
+      "timestampMs": 21280,
+      "confidence": 1
+    },
+    {
+      "text": " usan",
+      "startMs": 21680,
+      "endMs": 22000,
+      "timestampMs": 21840,
+      "confidence": 1
+    },
+    {
+      "text": " vidrio",
+      "startMs": 22080,
+      "endMs": 22400,
+      "timestampMs": 22240,
+      "confidence": 1
+    },
+    {
+      "text": " marrón",
+      "startMs": 22480,
+      "endMs": 22800,
+      "timestampMs": 22640,
+      "confidence": 1
+    },
+    {
+      "text": " oscuro.",
+      "startMs": 22920,
+      "endMs": 23480,
+      "timestampMs": 23200,
+      "confidence": 1
+    },
+    {
+      "text": " Cuando",
+      "startMs": 23680,
+      "endMs": 23920,
+      "timestampMs": 23800,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 23960,
+      "endMs": 24000,
+      "timestampMs": 23980,
+      "confidence": 1
+    },
+    {
+      "text": " luz",
+      "startMs": 24080,
+      "endMs": 24240,
+      "timestampMs": 24160,
+      "confidence": 1
+    },
+    {
+      "text": " del",
+      "startMs": 24320,
+      "endMs": 24400,
+      "timestampMs": 24360,
+      "confidence": 1
+    },
+    {
+      "text": " sol",
+      "startMs": 24560,
+      "endMs": 24800,
+      "timestampMs": 24680,
+      "confidence": 1
+    },
+    {
+      "text": " o",
+      "startMs": 24880,
+      "endMs": 24960,
+      "timestampMs": 24920,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 25000,
+      "endMs": 25040,
+      "timestampMs": 25020,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 25120,
+      "endMs": 25200,
+      "timestampMs": 25160,
+      "confidence": 1
+    },
+    {
+      "text": " heladera",
+      "startMs": 25280,
+      "endMs": 25760,
+      "timestampMs": 25520,
+      "confidence": 1
+    },
+    {
+      "text": " atraviesa",
+      "startMs": 25840,
+      "endMs": 26320,
+      "timestampMs": 26080,
+      "confidence": 1
+    },
+    {
+      "text": " una",
+      "startMs": 26400,
+      "endMs": 26480,
+      "timestampMs": 26440,
+      "confidence": 1
+    },
+    {
+      "text": " botella",
+      "startMs": 26560,
+      "endMs": 26880,
+      "timestampMs": 26720,
+      "confidence": 1
+    },
+    {
+      "text": " transparente",
+      "startMs": 26960,
+      "endMs": 27680,
+      "timestampMs": 27320,
+      "confidence": 1
+    },
+    {
+      "text": " o",
+      "startMs": 27760,
+      "endMs": 27840,
+      "timestampMs": 27800,
+      "confidence": 1
+    },
+    {
+      "text": " verde,",
+      "startMs": 27960,
+      "endMs": 28560,
+      "timestampMs": 28260,
+      "confidence": 1
+    },
+    {
+      "text": " los",
+      "startMs": 28640,
+      "endMs": 28720,
+      "timestampMs": 28680,
+      "confidence": 1
+    },
+    {
+      "text": " rayos",
+      "startMs": 28800,
+      "endMs": 29120,
+      "timestampMs": 28960,
+      "confidence": 1
+    },
+    {
+      "text": " rompen",
+      "startMs": 29200,
+      "endMs": 29600,
+      "timestampMs": 29400,
+      "confidence": 1
+    },
+    {
+      "text": " un",
+      "startMs": 29640,
+      "endMs": 29680,
+      "timestampMs": 29660,
+      "confidence": 1
+    },
+    {
+      "text": " compuesto",
+      "startMs": 29760,
+      "endMs": 30160,
+      "timestampMs": 29960,
+      "confidence": 1
+    },
+    {
+      "text": " del",
+      "startMs": 30240,
+      "endMs": 30320,
+      "timestampMs": 30280,
+      "confidence": 1
+    },
+    {
+      "text": " lúpulo",
+      "startMs": 30400,
+      "endMs": 30800,
+      "timestampMs": 30600,
+      "confidence": 1
+    },
+    {
+      "text": " y",
+      "startMs": 30880,
+      "endMs": 30960,
+      "timestampMs": 30920,
+      "confidence": 1
+    },
+    {
+      "text": " lo",
+      "startMs": 31000,
+      "endMs": 31040,
+      "timestampMs": 31020,
+      "confidence": 1
+    },
+    {
+      "text": " combinan",
+      "startMs": 31120,
+      "endMs": 31520,
+      "timestampMs": 31320,
+      "confidence": 1
+    },
+    {
+      "text": " con",
+      "startMs": 31600,
+      "endMs": 31680,
+      "timestampMs": 31640,
+      "confidence": 1
+    },
+    {
+      "text": " azufre.",
+      "startMs": 31760,
+      "endMs": 32440,
+      "timestampMs": 32100,
+      "confidence": 1
+    },
+    {
+      "text": " ¿El",
+      "startMs": 32640,
+      "endMs": 32720,
+      "timestampMs": 32680,
+      "confidence": 1
+    },
+    {
+      "text": " resultado?",
+      "startMs": 32800,
+      "endMs": 33640,
+      "timestampMs": 33220,
+      "confidence": 1
+    },
+    {
+      "text": " Fabrican",
+      "startMs": 33840,
+      "endMs": 34320,
+      "timestampMs": 34080,
+      "confidence": 1
+    },
+    {
+      "text": " en",
+      "startMs": 34400,
+      "endMs": 34480,
+      "timestampMs": 34440,
+      "confidence": 1
+    },
+    {
+      "text": " vivo",
+      "startMs": 34560,
+      "endMs": 34880,
+      "timestampMs": 34720,
+      "confidence": 1
+    },
+    {
+      "text": " una",
+      "startMs": 34960,
+      "endMs": 35120,
+      "timestampMs": 35040,
+      "confidence": 1
+    },
+    {
+      "text": " molécula",
+      "startMs": 35200,
+      "endMs": 35640,
+      "timestampMs": 35420,
+      "confidence": 1
+    },
+    {
+      "text": " llamada",
+      "startMs": 35680,
+      "endMs": 36080,
+      "timestampMs": 35880,
+      "confidence": 1
+    },
+    {
+      "text": " preniltiol.",
+      "startMs": 36240,
+      "endMs": 37320,
+      "timestampMs": 36780,
+      "confidence": 1
+    },
+    {
+      "text": " Y",
+      "startMs": 37520,
+      "endMs": 37600,
+      "timestampMs": 37560,
+      "confidence": 1
+    },
+    {
+      "text": " acá",
+      "startMs": 37720,
+      "endMs": 37920,
+      "timestampMs": 37820,
+      "confidence": 1
+    },
+    {
+      "text": " viene",
+      "startMs": 38000,
+      "endMs": 38240,
+      "timestampMs": 38120,
+      "confidence": 1
+    },
+    {
+      "text": " lo",
+      "startMs": 38320,
+      "endMs": 38400,
+      "timestampMs": 38360,
+      "confidence": 1
+    },
+    {
+      "text": " más",
+      "startMs": 38480,
+      "endMs": 38640,
+      "timestampMs": 38560,
+      "confidence": 1
+    },
+    {
+      "text": " loco:",
+      "startMs": 38720,
+      "endMs": 39440,
+      "timestampMs": 39080,
+      "confidence": 1
+    },
+    {
+      "text": " durante",
+      "startMs": 39520,
+      "endMs": 39840,
+      "timestampMs": 39680,
+      "confidence": 1
+    },
+    {
+      "text": " décadas",
+      "startMs": 39920,
+      "endMs": 40480,
+      "timestampMs": 40200,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 40520,
+      "endMs": 40560,
+      "timestampMs": 40540,
+      "confidence": 1
+    },
+    {
+      "text": " ciencia",
+      "startMs": 40640,
+      "endMs": 40960,
+      "timestampMs": 40800,
+      "confidence": 1
+    },
+    {
+      "text": " juraba",
+      "startMs": 41120,
+      "endMs": 41520,
+      "timestampMs": 41320,
+      "confidence": 1
+    },
+    {
+      "text": " que",
+      "startMs": 41600,
+      "endMs": 41680,
+      "timestampMs": 41640,
+      "confidence": 1
+    },
+    {
+      "text": " el",
+      "startMs": 41720,
+      "endMs": 41760,
+      "timestampMs": 41740,
+      "confidence": 1
+    },
+    {
+      "text": " olor",
+      "startMs": 41880,
+      "endMs": 42000,
+      "timestampMs": 41940,
+      "confidence": 1
+    },
+    {
+      "text": " fuerte",
+      "startMs": 42160,
+      "endMs": 42480,
+      "timestampMs": 42320,
+      "confidence": 1
+    },
+    {
+      "text": " del",
+      "startMs": 42560,
+      "endMs": 42640,
+      "timestampMs": 42600,
+      "confidence": 1
+    },
+    {
+      "text": " cannabis",
+      "startMs": 42720,
+      "endMs": 43120,
+      "timestampMs": 42920,
+      "confidence": 1
+    },
+    {
+      "text": " salía",
+      "startMs": 43280,
+      "endMs": 43680,
+      "timestampMs": 43480,
+      "confidence": 1
+    },
+    {
+      "text": " solo",
+      "startMs": 43760,
+      "endMs": 44000,
+      "timestampMs": 43880,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 44080,
+      "endMs": 44160,
+      "timestampMs": 44120,
+      "confidence": 1
+    },
+    {
+      "text": " sus",
+      "startMs": 44240,
+      "endMs": 44320,
+      "timestampMs": 44280,
+      "confidence": 1
+    },
+    {
+      "text": " aceites",
+      "startMs": 44400,
+      "endMs": 44800,
+      "timestampMs": 44600,
+      "confidence": 1
+    },
+    {
+      "text": " cítricos,",
+      "startMs": 44880,
+      "endMs": 45520,
+      "timestampMs": 45200,
+      "confidence": 1
+    },
+    {
+      "text": " los",
+      "startMs": 45600,
+      "endMs": 45680,
+      "timestampMs": 45640,
+      "confidence": 1
+    },
+    {
+      "text": " terpenos.",
+      "startMs": 45760,
+      "endMs": 46600,
+      "timestampMs": 46180,
+      "confidence": 1
+    },
+    {
+      "text": " Recién",
+      "startMs": 46800,
+      "endMs": 47040,
+      "timestampMs": 46920,
+      "confidence": 1
+    },
+    {
+      "text": " en",
+      "startMs": 47120,
+      "endMs": 47200,
+      "timestampMs": 47160,
+      "confidence": 1
+    },
+    {
+      "text": " dos",
+      "startMs": 47240,
+      "endMs": 47280,
+      "timestampMs": 47260,
+      "confidence": 1
+    },
+    {
+      "text": " mil",
+      "startMs": 47440,
+      "endMs": 47520,
+      "timestampMs": 47480,
+      "confidence": 1
+    },
+    {
+      "text": " veintiuno,",
+      "startMs": 47560,
+      "endMs": 48320,
+      "timestampMs": 47940,
+      "confidence": 1
+    },
+    {
+      "text": " al",
+      "startMs": 48400,
+      "endMs": 48480,
+      "timestampMs": 48440,
+      "confidence": 1
+    },
+    {
+      "text": " separar",
+      "startMs": 48560,
+      "endMs": 48880,
+      "timestampMs": 48720,
+      "confidence": 1
+    },
+    {
+      "text": " su",
+      "startMs": 48960,
+      "endMs": 49040,
+      "timestampMs": 49000,
+      "confidence": 1
+    },
+    {
+      "text": " aroma",
+      "startMs": 49080,
+      "endMs": 49360,
+      "timestampMs": 49220,
+      "confidence": 1
+    },
+    {
+      "text": " pieza",
+      "startMs": 49520,
+      "endMs": 49840,
+      "timestampMs": 49680,
+      "confidence": 1
+    },
+    {
+      "text": " por",
+      "startMs": 49920,
+      "endMs": 50000,
+      "timestampMs": 49960,
+      "confidence": 1
+    },
+    {
+      "text": " pieza",
+      "startMs": 50160,
+      "endMs": 50400,
+      "timestampMs": 50280,
+      "confidence": 1
+    },
+    {
+      "text": " en",
+      "startMs": 50480,
+      "endMs": 50560,
+      "timestampMs": 50520,
+      "confidence": 1
+    },
+    {
+      "text": " un",
+      "startMs": 50600,
+      "endMs": 50640,
+      "timestampMs": 50620,
+      "confidence": 1
+    },
+    {
+      "text": " laboratorio,",
+      "startMs": 50680,
+      "endMs": 51680,
+      "timestampMs": 51180,
+      "confidence": 1
+    },
+    {
+      "text": " descubrieron",
+      "startMs": 51800,
+      "endMs": 52320,
+      "timestampMs": 52060,
+      "confidence": 1
+    },
+    {
+      "text": " al",
+      "startMs": 52400,
+      "endMs": 52480,
+      "timestampMs": 52440,
+      "confidence": 1
+    },
+    {
+      "text": " verdadero",
+      "startMs": 52560,
+      "endMs": 53120,
+      "timestampMs": 52840,
+      "confidence": 1
+    },
+    {
+      "text": " responsable:",
+      "startMs": 53360,
+      "endMs": 54240,
+      "timestampMs": 53800,
+      "confidence": 1
+    },
+    {
+      "text": " exactamente",
+      "startMs": 54320,
+      "endMs": 55200,
+      "timestampMs": 54760,
+      "confidence": 1
+    },
+    {
+      "text": " ese",
+      "startMs": 55360,
+      "endMs": 55680,
+      "timestampMs": 55520,
+      "confidence": 1
+    },
+    {
+      "text": " mismo",
+      "startMs": 55760,
+      "endMs": 56000,
+      "timestampMs": 55880,
+      "confidence": 1
+    },
+    {
+      "text": " preniltiol,",
+      "startMs": 56080,
+      "endMs": 57040,
+      "timestampMs": 56560,
+      "confidence": 1
+    },
+    {
+      "text": " que",
+      "startMs": 57080,
+      "endMs": 57120,
+      "timestampMs": 57100,
+      "confidence": 1
+    },
+    {
+      "text": " se",
+      "startMs": 57200,
+      "endMs": 57280,
+      "timestampMs": 57240,
+      "confidence": 1
+    },
+    {
+      "text": " dispara",
+      "startMs": 57360,
+      "endMs": 57760,
+      "timestampMs": 57560,
+      "confidence": 1
+    },
+    {
+      "text": " al",
+      "startMs": 57840,
+      "endMs": 57920,
+      "timestampMs": 57880,
+      "confidence": 1
+    },
+    {
+      "text": " final",
+      "startMs": 58040,
+      "endMs": 58160,
+      "timestampMs": 58100,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 58240,
+      "endMs": 58320,
+      "timestampMs": 58280,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 58360,
+      "endMs": 58400,
+      "timestampMs": 58380,
+      "confidence": 1
+    },
+    {
+      "text": " floración",
+      "startMs": 58480,
+      "endMs": 59040,
+      "timestampMs": 58760,
+      "confidence": 1
+    },
+    {
+      "text": " y",
+      "startMs": 59120,
+      "endMs": 59200,
+      "timestampMs": 59160,
+      "confidence": 1
+    },
+    {
+      "text": " se",
+      "startMs": 59280,
+      "endMs": 59360,
+      "timestampMs": 59320,
+      "confidence": 1
+    },
+    {
+      "text": " huele",
+      "startMs": 59440,
+      "endMs": 59600,
+      "timestampMs": 59520,
+      "confidence": 1
+    },
+    {
+      "text": " en",
+      "startMs": 59680,
+      "endMs": 59760,
+      "timestampMs": 59720,
+      "confidence": 1
+    },
+    {
+      "text": " cantidades",
+      "startMs": 59880,
+      "endMs": 60320,
+      "timestampMs": 60100,
+      "confidence": 1
+    },
+    {
+      "text": " microscópicas.",
+      "startMs": 60400,
+      "endMs": 61440,
+      "timestampMs": 60920,
+      "confidence": 1
+    },
+    {
+      "text": " Así",
+      "startMs": 61840,
+      "endMs": 62040,
+      "timestampMs": 61940,
+      "confidence": 1
+    },
+    {
+      "text": " que",
+      "startMs": 62080,
+      "endMs": 62160,
+      "timestampMs": 62120,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 62200,
+      "endMs": 62240,
+      "timestampMs": 62220,
+      "confidence": 1
+    },
+    {
+      "text": " próxima",
+      "startMs": 62400,
+      "endMs": 62800,
+      "timestampMs": 62600,
+      "confidence": 1
+    },
+    {
+      "text": " vez",
+      "startMs": 62880,
+      "endMs": 62960,
+      "timestampMs": 62920,
+      "confidence": 1
+    },
+    {
+      "text": " que",
+      "startMs": 63040,
+      "endMs": 63120,
+      "timestampMs": 63080,
+      "confidence": 1
+    },
+    {
+      "text": " abras",
+      "startMs": 63280,
+      "endMs": 63440,
+      "timestampMs": 63360,
+      "confidence": 1
+    },
+    {
+      "text": " una",
+      "startMs": 63520,
+      "endMs": 63600,
+      "timestampMs": 63560,
+      "confidence": 1
+    },
+    {
+      "text": " cerveza",
+      "startMs": 63680,
+      "endMs": 64000,
+      "timestampMs": 63840,
+      "confidence": 1
+    },
+    {
+      "text": " clara",
+      "startMs": 64080,
+      "endMs": 64480,
+      "timestampMs": 64280,
+      "confidence": 1
+    },
+    {
+      "text": " y",
+      "startMs": 64560,
+      "endMs": 64640,
+      "timestampMs": 64600,
+      "confidence": 1
+    },
+    {
+      "text": " sientas",
+      "startMs": 64720,
+      "endMs": 65120,
+      "timestampMs": 64920,
+      "confidence": 1
+    },
+    {
+      "text": " ese",
+      "startMs": 65240,
+      "endMs": 65360,
+      "timestampMs": 65300,
+      "confidence": 1
+    },
+    {
+      "text": " golpe",
+      "startMs": 65440,
+      "endMs": 65840,
+      "timestampMs": 65640,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 65880,
+      "endMs": 65920,
+      "timestampMs": 65900,
+      "confidence": 1
+    },
+    {
+      "text": " olor,",
+      "startMs": 66000,
+      "endMs": 66560,
+      "timestampMs": 66280,
+      "confidence": 1
+    },
+    {
+      "text": " no",
+      "startMs": 66640,
+      "endMs": 66800,
+      "timestampMs": 66720,
+      "confidence": 1
+    },
+    {
+      "text": " es",
+      "startMs": 66880,
+      "endMs": 66960,
+      "timestampMs": 66920,
+      "confidence": 1
+    },
+    {
+      "text": " sugestión:",
+      "startMs": 67000,
+      "endMs": 67920,
+      "timestampMs": 67460,
+      "confidence": 1
+    },
+    {
+      "text": " es",
+      "startMs": 68000,
+      "endMs": 68080,
+      "timestampMs": 68040,
+      "confidence": 1
+    },
+    {
+      "text": " química",
+      "startMs": 68240,
+      "endMs": 68640,
+      "timestampMs": 68440,
+      "confidence": 1
+    },
+    {
+      "text": " solar",
+      "startMs": 68720,
+      "endMs": 69040,
+      "timestampMs": 68880,
+      "confidence": 1
+    },
+    {
+      "text": " en",
+      "startMs": 69080,
+      "endMs": 69120,
+      "timestampMs": 69100,
+      "confidence": 1
+    },
+    {
+      "text": " acción.",
+      "startMs": 69200,
+      "endMs": 69680,
+      "timestampMs": 69440,
+      "confidence": 1
+    },
+    {
+      "text": " Mandáselo",
+      "startMs": 70080,
+      "endMs": 70560,
+      "timestampMs": 70320,
+      "confidence": 1
+    },
+    {
+      "text": " a",
+      "startMs": 70600,
+      "endMs": 70640,
+      "timestampMs": 70620,
+      "confidence": 1
+    },
+    {
+      "text": " ese",
+      "startMs": 70680,
+      "endMs": 70720,
+      "timestampMs": 70700,
+      "confidence": 1
+    },
+    {
+      "text": " amigo",
+      "startMs": 70800,
+      "endMs": 71040,
+      "timestampMs": 70920,
+      "confidence": 1
+    },
+    {
+      "text": " que",
+      "startMs": 71080,
+      "endMs": 71120,
+      "timestampMs": 71100,
+      "confidence": 1
+    },
+    {
+      "text": " siempre",
+      "startMs": 71200,
+      "endMs": 71520,
+      "timestampMs": 71360,
+      "confidence": 1
+    },
+    {
+      "text": " dice",
+      "startMs": 71720,
+      "endMs": 71920,
+      "timestampMs": 71820,
+      "confidence": 1
+    },
+    {
+      "text": " «che,",
+      "startMs": 72240,
+      "endMs": 72800,
+      "timestampMs": 72520,
+      "confidence": 1
+    },
+    {
+      "text": " esta",
+      "startMs": 72960,
+      "endMs": 73120,
+      "timestampMs": 73040,
+      "confidence": 1
+    },
+    {
+      "text": " birra",
+      "startMs": 73240,
+      "endMs": 73440,
+      "timestampMs": 73340,
+      "confidence": 1
+    },
+    {
+      "text": " huele",
+      "startMs": 73520,
+      "endMs": 73760,
+      "timestampMs": 73640,
+      "confidence": 1
+    },
+    {
+      "text": " raro»",
+      "startMs": 73840,
+      "endMs": 74440,
+      "timestampMs": 74140,
+      "confidence": 1
+    },
+    {
+      "text": " y",
+      "startMs": 74640,
+      "endMs": 74720,
+      "timestampMs": 74680,
+      "confidence": 1
+    },
+    {
+      "text": " seguinos",
+      "startMs": 74800,
+      "endMs": 75200,
+      "timestampMs": 75000,
+      "confidence": 1
+    },
+    {
+      "text": " en",
+      "startMs": 75240,
+      "endMs": 75280,
+      "timestampMs": 75260,
+      "confidence": 1
+    },
+    {
+      "text": " Plato",
+      "startMs": 75360,
+      "endMs": 75600,
+      "timestampMs": 75480,
+      "confidence": 1
+    },
+    {
+      "text": " Lógico.",
+      "startMs": 75680,
+      "endMs": 76400,
+      "timestampMs": 76040,
+      "confidence": 1
+    }
+  ],
+  "calidad": {
+    "palabrasGuion": 202,
+    "palabrasVoz": 202,
+    "emparejadas": 202,
+    "parecidas": 202,
+    "cobertura": 100
+  }
+}

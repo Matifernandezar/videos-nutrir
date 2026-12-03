@@ -1,0 +1,71 @@
+{
+  "id": "2026-11-08-cafe-colon",
+  "formato": "short",
+  "mostrarSubtitulos": true,
+  "mostrarGuias": false,
+  "escenas": [
+    {
+      "id": "apertura",
+      "tipo": "animada",
+      "componente": "cafe/apertura",
+      "narracion": "¿Por qué el café te manda a cagar tan rápido?"
+    },
+    {
+      "id": "grito",
+      "tipo": "animada",
+      "componente": "cafe/grito",
+      "narracion": "Todavía no terminaste la taza y tu intestino ya está gritando: ¡Todos afuera!"
+    },
+    {
+      "id": "colon",
+      "tipo": "animada",
+      "componente": "cafe/colon",
+      "narracion": "En algunas personas, el café estimula las contracciones del colon en pocos minutos."
+    },
+    {
+      "id": "reflejo",
+      "tipo": "animada",
+      "componente": "cafe/reflejo",
+      "narracion": "Tu aparato digestivo coordina sus movimientos mediante señales nerviosas y hormonales. Cuando el estómago recibe comida o bebida, puede activar movimientos en el colon. Es el reflejo gastrocólico."
+    },
+    {
+      "id": "recto",
+      "tipo": "animada",
+      "componente": "cafe/recto",
+      "narracion": "Las contracciones empujan hacia el recto las heces que ya estaban en tu intestino. Cuando el recto se estira, aparecen las ganas de ir al baño."
+    },
+    {
+      "id": "descafeinado",
+      "tipo": "animada",
+      "componente": "cafe/descafeinado",
+      "narracion": "Y hay un detalle: el descafeinado también puede estimular el colon. La cafeína no explica todo el efecto."
+    },
+    {
+      "id": "anteriores",
+      "tipo": "animada",
+      "componente": "cafe/anteriores",
+      "narracion": "Por eso podés sentir ganas tan rápido: se mueve contenido de comidas anteriores, sin esperar a que ese café recorra todo el intestino."
+    },
+    {
+      "id": "redes",
+      "tipo": "animada",
+      "componente": "cafe/redes",
+      "narracion": "Seguinos para descubrir la ciencia detrás de lo cotidiano.",
+      "subtitulos": "ocultos"
+    }
+  ],
+  "pausas": [
+    {
+      "enSeg": 6.5,
+      "duracionSeg": 0.5
+    },
+    {
+      "enSeg": 7.75,
+      "duracionSeg": 0.6
+    },
+    {
+      "enSeg": 51.25,
+      "duracionSeg": 2.2
+    }
+  ]
+}

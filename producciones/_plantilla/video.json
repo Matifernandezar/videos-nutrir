@@ -1,0 +1,83 @@
+{
+  "id": "AAAA-MM-DD-tema",
+  "formato": "short",
+  "mostrarSubtitulos": true,
+  "mostrarGuias": false,
+  "acabado": true,
+  "escenas": [
+    {
+      "id": "gancho",
+      "tipo": "gancho",
+      "narracion": "Pregunta o dato sorprendente en una o dos frases cortas.",
+      "titulo": "¿PREGUNTA CON UNA PALABRA *CLAVE*?",
+      "acento": "lima",
+      "ilustracion": "interrogacion",
+      "personaje": {
+        "pose": "sorprendida",
+        "expresion": "sorprendida",
+        "lado": "centro"
+      }
+    },
+    {
+      "id": "mecanismo",
+      "tipo": "explicacion",
+      "narracion": "Explicación del mecanismo, paso por paso, nombrando cada elemento cuando aparece.",
+      "titulo": "QUÉ *PASA*",
+      "pasos": [
+        {
+          "ilustracion": "taza-cafe",
+          "etiqueta": "Paso 1",
+          "entraEn": "explicación"
+        },
+        {
+          "ilustracion": "estomago",
+          "etiqueta": "Paso 2",
+          "entraEn": "paso"
+        }
+      ],
+      "personaje": {
+        "pose": "explica",
+        "expresion": "feliz",
+        "lado": "centro"
+      }
+    },
+    {
+      "id": "comparacion",
+      "tipo": "comparacion",
+      "narracion": "Comparación entre dos opciones o entre el mito y el dato.",
+      "titulo": "MITO VS *DATO*",
+      "izquierda": {
+        "etiqueta": "Mito",
+        "ilustracion": "cruz",
+        "tono": "alerta",
+        "entraEn": "mito"
+      },
+      "derecha": {
+        "etiqueta": "Dato",
+        "ilustracion": "check",
+        "tono": "positivo",
+        "entraEn": "dato"
+      }
+    },
+    {
+      "id": "matiz",
+      "tipo": "matiz",
+      "narracion": "Límites de la evidencia, excepciones y cuándo consultar.",
+      "texto": "Lo que *no* sabemos todavía.",
+      "evidencia": "limitado",
+      "fuente": "Organización, año",
+      "personaje": {
+        "pose": "encoge",
+        "expresion": "pensativa",
+        "lado": "centro"
+      }
+    },
+    {
+      "id": "cierre",
+      "tipo": "cierre",
+      "narracion": "Conclusión práctica en una frase.",
+      "texto": "Conclusión con *palabra* clave",
+      "cta": "Seguí para más datos"
+    }
+  ]
+}

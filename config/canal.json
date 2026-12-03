@@ -1,0 +1,112 @@
+{
+  "nombre": "Plato Lógico",
+  "nombreProvisional": true,
+  "usuario": "",
+  "tema": "Nutrición y bienestar basados en evidencia",
+  "idioma": "es-419",
+  "tratamiento": "vos",
+  "estiloDeHabla": "Español natural para Argentina y Latinoamérica: cálido, claro y sin modismos muy locales. Voseo suave; vocabulario entendible en toda la región.",
+  "formatos": {
+    "short": {
+      "ancho": 1080,
+      "alto": 1920,
+      "fps": 30,
+      "duracionObjetivoSeg": 55,
+      "duracionMaximaSeg": 89,
+      "duracionIdealSeg": [50, 59],
+      "reglaDuracion": "Ideal 50–59 s. Si el contenido lo justifica se puede extender hasta 30 s más (≈ 1:29). Sin relleno y sin acelerar la voz.",
+      "palabrasObjetivo": [
+        125,
+        150
+      ]
+    },
+    "largo": {
+      "ancho": 1920,
+      "alto": 1080,
+      "fps": 30,
+      "duracionObjetivoSeg": 420,
+      "duracionMaximaSeg": 900,
+      "palabrasObjetivo": [
+        900,
+        1300
+      ]
+    }
+  },
+  "formatoPorDefecto": "short",
+  "voz": {
+    "elegida": true,
+    "voiceId": "1WXz8v08ntDcSTeVXMN2",
+    "nombre": "Malena Tango - Storyteller",
+    "descripcion": "Voz de la biblioteca de ElevenLabs agregada a la cuenta del canal (plan Starter): mujer adulta, acento argentino (porteño), clara y melodiosa, narradora. Elegida por el usuario como voz fija del canal.",
+    "modelo": "eleven_v4",
+    "modeloApi": "eleven_v4",
+    "modeloApiAlternativo": "eleven_multilingual_v2",
+    "ajustesApi": {
+      "stability": 0.5,
+      "similarity_boost": 0.75,
+      "style": 0.2,
+      "use_speaker_boost": true
+    },
+    "candidatas": [
+      {
+        "voiceId": "p7AwDmKvTdoHTBuueGvP",
+        "nombre": "Malena — Conversacional & Dinámica",
+        "acento": "rioplatense",
+        "nota": "Joven, cálida y conversacional"
+      },
+      {
+        "voiceId": "jIgvw3W75cbd6IP0JYwL",
+        "nombre": "Mauricio",
+        "acento": "argentino",
+        "nota": "Cálido y seguro; explicativo"
+      },
+      {
+        "voiceId": "n0bF9TsFNliKzI7wyJ2H",
+        "nombre": "Carlos",
+        "acento": "argentino",
+        "nota": "Narrador pausado, educativo"
+      },
+      {
+        "voiceId": "wW8LJCzyKXPO6ftZkssL",
+        "nombre": "Matías",
+        "acento": "argentino",
+        "nota": "Joven, natural, de redes"
+      },
+      {
+        "voiceId": "yFykvY9iSJewrANOC0cU",
+        "nombre": "Cande",
+        "acento": "argentino (porteño)",
+        "nota": "Joven, cercana, conversacional"
+      },
+      {
+        "voiceId": "WMpAKHr8NOKA29XOHZkk",
+        "nombre": "Mateo",
+        "acento": "latino neutro",
+        "nota": "Creador de contenido, conversacional"
+      },
+      {
+        "voiceId": "attjAvEwtUIAm108to6B",
+        "nombre": "Andrea",
+        "acento": "latino neutro",
+        "nota": "Clara, cálida y dinámica"
+      },
+      {
+        "voiceId": "8QJEGYVbqrz6rKKXbP6S",
+        "nombre": "Plato Lógico — Voz rioplatense",
+        "acento": "rioplatense",
+        "nota": "Voz diseñada anterior; está en otra cuenta de ElevenLabs (no en la de la clave actual)"
+      }
+    ]
+  },
+  "personaje": {
+    "nombre": "Lupe",
+    "descripcion": "Presentadora curiosa que investiga mitos de comida: pelo rulo oscuro, anteojos redondos, buzo turquesa con hoja lima."
+  },
+  "render": {
+    "codec": "h264",
+    "crf": 18,
+    "x264Preset": "veryfast",
+    "jpegCalidad": 95
+  },
+  "aviso": "Contenido educativo. No reemplaza la consulta con un profesional de la salud."
+}

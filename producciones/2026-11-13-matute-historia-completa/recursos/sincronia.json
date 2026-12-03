@@ -1,0 +1,6963 @@
+{
+  "hash": "9e451afe58175847",
+  "metodo": "transcripcion",
+  "duracionSeg": 363.11,
+  "escenas": [
+    {
+      "id": "1-adelanto",
+      "inicioSeg": 0,
+      "finSeg": 12.88
+    },
+    {
+      "id": "1-noche",
+      "inicioSeg": 13,
+      "finSeg": 19.44
+    },
+    {
+      "id": "1-adenosina",
+      "inicioSeg": 19.427,
+      "finSeg": 29.96
+    },
+    {
+      "id": "1-cafe",
+      "inicioSeg": 30.12,
+      "finSeg": 40.08
+    },
+    {
+      "id": "1-manana",
+      "inicioSeg": 40.6,
+      "finSeg": 48.48
+    },
+    {
+      "id": "1-coordinacion",
+      "inicioSeg": 48.84,
+      "finSeg": 57.12
+    },
+    {
+      "id": "1-intriga",
+      "inicioSeg": 57.07,
+      "finSeg": 60
+    },
+    {
+      "id": "2-puente2",
+      "inicioSeg": 60.54,
+      "finSeg": 65.78
+    },
+    {
+      "id": "2-video",
+      "inicioSeg": 65.9,
+      "finSeg": 72.66
+    },
+    {
+      "id": "2-microsueno",
+      "inicioSeg": 72.78,
+      "finSeg": 88.74
+    },
+    {
+      "id": "2-fragmento",
+      "inicioSeg": 88.7,
+      "finSeg": 96.06
+    },
+    {
+      "id": "2-llaves",
+      "inicioSeg": 96.14,
+      "finSeg": 103.42
+    },
+    {
+      "id": "2-memoria",
+      "inicioSeg": 103.5,
+      "finSeg": 109.62
+    },
+    {
+      "id": "2-sillon",
+      "inicioSeg": 109.82,
+      "finSeg": 113.1
+    },
+    {
+      "id": "2-intriga2",
+      "inicioSeg": 113.18,
+      "finSeg": 117.94
+    },
+    {
+      "id": "3-rincon",
+      "inicioSeg": 118.48,
+      "finSeg": 126.12
+    },
+    {
+      "id": "3-ilusion",
+      "inicioSeg": 126.16,
+      "finSeg": 144.76
+    },
+    {
+      "id": "3-abrigo",
+      "inicioSeg": 145.12,
+      "finSeg": 150.24
+    },
+    {
+      "id": "3-dia4",
+      "inicioSeg": 150.4,
+      "finSeg": 162
+    },
+    {
+      "id": "3-amigdala",
+      "inicioSeg": 162.16,
+      "finSeg": 178.4
+    },
+    {
+      "id": "3-pantalla",
+      "inicioSeg": 178.56,
+      "finSeg": 183.08
+    },
+    {
+      "id": "3-cocina3",
+      "inicioSeg": 183.03,
+      "finSeg": 189.72
+    },
+    {
+      "id": "4-cocina",
+      "inicioSeg": 190.26,
+      "finSeg": 201.66
+    },
+    {
+      "id": "4-alucinacion",
+      "inicioSeg": 201.86,
+      "finSeg": 222.86
+    },
+    {
+      "id": "4-enchufe",
+      "inicioSeg": 223.06,
+      "finSeg": 227.98
+    },
+    {
+      "id": "4-espejo",
+      "inicioSeg": 228.42,
+      "finSeg": 240.38
+    },
+    {
+      "id": "4-despersonalizacion",
+      "inicioSeg": 240.82,
+      "finSeg": 255.5
+    },
+    {
+      "id": "4-toalla",
+      "inicioSeg": 256.02,
+      "finSeg": 261.7
+    },
+    {
+      "id": "5-puerta",
+      "inicioSeg": 262.09,
+      "finSeg": 265.53
+    },
+    {
+      "id": "6-dia11",
+      "inicioSeg": 266.07,
+      "finSeg": 276.83
+    },
+    {
+      "id": "6-doble",
+      "inicioSeg": 276.95,
+      "finSeg": 285.47
+    },
+    {
+      "id": "6-colapso",
+      "inicioSeg": 285.67,
+      "finSeg": 307.15
+    },
+    {
+      "id": "6-frenado",
+      "inicioSeg": 307.11,
+      "finSeg": 314.71
+    },
+    {
+      "id": "6-despertar",
+      "inicioSeg": 314.87,
+      "finSeg": 330.59
+    },
+    {
+      "id": "6-recuperacion",
+      "inicioSeg": 330.79,
+      "finSeg": 347.47
+    },
+    {
+      "id": "6-escritorio",
+      "inicioSeg": 347.83,
+      "finSeg": 356.95
+    },
+    {
+      "id": "6-redes",
+      "inicioSeg": 357.19,
+      "finSeg": 362.99
+    }
+  ],
+  "subtitulos": [
+    {
+      "text": "Él",
+      "startMs": 0,
+      "endMs": 160,
+      "timestampMs": 80,
+      "confidence": 1
+    },
+    {
+      "text": " es",
+      "startMs": 200,
+      "endMs": 240,
+      "timestampMs": 220,
+      "confidence": 1
+    },
+    {
+      "text": " Matute.",
+      "startMs": 320,
+      "endMs": 1200,
+      "timestampMs": 760,
+      "confidence": 1
+    },
+    {
+      "text": " Lleva",
+      "startMs": 1240,
+      "endMs": 1680,
+      "timestampMs": 1460,
+      "confidence": 1
+    },
+    {
+      "text": " once",
+      "startMs": 1760,
+      "endMs": 2080,
+      "timestampMs": 1920,
+      "confidence": 1
+    },
+    {
+      "text": " días",
+      "startMs": 2160,
+      "endMs": 2400,
+      "timestampMs": 2280,
+      "confidence": 1
+    },
+    {
+      "text": " sin",
+      "startMs": 2480,
+      "endMs": 2560,
+      "timestampMs": 2520,
+      "confidence": 1
+    },
+    {
+      "text": " dormir.",
+      "startMs": 2640,
+      "endMs": 3440,
+      "timestampMs": 3040,
+      "confidence": 1
+    },
+    {
+      "text": " Cree",
+      "startMs": 3480,
+      "endMs": 3680,
+      "timestampMs": 3580,
+      "confidence": 1
+    },
+    {
+      "text": " que",
+      "startMs": 3760,
+      "endMs": 3840,
+      "timestampMs": 3800,
+      "confidence": 1
+    },
+    {
+      "text": " está",
+      "startMs": 3920,
+      "endMs": 4027,
+      "timestampMs": 3974,
+      "confidence": 1
+    },
+    {
+      "text": " en",
+      "startMs": 4053,
+      "endMs": 4080,
+      "timestampMs": 4066,
+      "confidence": 1
+    },
+    {
+      "text": " su",
+      "startMs": 4160,
+      "endMs": 4240,
+      "timestampMs": 4200,
+      "confidence": 1
+    },
+    {
+      "text": " departamento…",
+      "startMs": 4400,
+      "endMs": 5520,
+      "timestampMs": 4960,
+      "confidence": 1
+    },
+    {
+      "text": " pero",
+      "startMs": 5600,
+      "endMs": 5733,
+      "timestampMs": 5666,
+      "confidence": 1
+    },
+    {
+      "text": " está",
+      "startMs": 5787,
+      "endMs": 5920,
+      "timestampMs": 5854,
+      "confidence": 1
+    },
+    {
+      "text": " en",
+      "startMs": 6040,
+      "endMs": 6160,
+      "timestampMs": 6100,
+      "confidence": 1
+    },
+    {
+      "text": " pelotas",
+      "startMs": 6280,
+      "endMs": 6720,
+      "timestampMs": 6500,
+      "confidence": 1
+    },
+    {
+      "text": " en",
+      "startMs": 6800,
+      "endMs": 6960,
+      "timestampMs": 6880,
+      "confidence": 1
+    },
+    {
+      "text": " plena",
+      "startMs": 7040,
+      "endMs": 7280,
+      "timestampMs": 7160,
+      "confidence": 1
+    },
+    {
+      "text": " calle",
+      "startMs": 7360,
+      "endMs": 7600,
+      "timestampMs": 7480,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 7640,
+      "endMs": 7680,
+      "timestampMs": 7660,
+      "confidence": 1
+    },
+    {
+      "text": " Nueva",
+      "startMs": 7760,
+      "endMs": 7920,
+      "timestampMs": 7840,
+      "confidence": 1
+    },
+    {
+      "text": " York,",
+      "startMs": 8080,
+      "endMs": 8400,
+      "timestampMs": 8240,
+      "confidence": 1
+    },
+    {
+      "text": " invitando",
+      "startMs": 8520,
+      "endMs": 8880,
+      "timestampMs": 8700,
+      "confidence": 1
+    },
+    {
+      "text": " a",
+      "startMs": 8920,
+      "endMs": 8960,
+      "timestampMs": 8940,
+      "confidence": 1
+    },
+    {
+      "text": " pelear",
+      "startMs": 9000,
+      "endMs": 9280,
+      "timestampMs": 9140,
+      "confidence": 1
+    },
+    {
+      "text": " a",
+      "startMs": 9320,
+      "endMs": 9360,
+      "timestampMs": 9340,
+      "confidence": 1
+    },
+    {
+      "text": " un",
+      "startMs": 9440,
+      "endMs": 9520,
+      "timestampMs": 9480,
+      "confidence": 1
+    },
+    {
+      "text": " tacho",
+      "startMs": 9600,
+      "endMs": 9760,
+      "timestampMs": 9680,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 9840,
+      "endMs": 9880,
+      "timestampMs": 9860,
+      "confidence": 1
+    },
+    {
+      "text": " basura.",
+      "startMs": 9920,
+      "endMs": 10840,
+      "timestampMs": 10380,
+      "confidence": 1
+    },
+    {
+      "text": " Regresemos",
+      "startMs": 11280,
+      "endMs": 11840,
+      "timestampMs": 11560,
+      "confidence": 1
+    },
+    {
+      "text": " al",
+      "startMs": 11920,
+      "endMs": 12000,
+      "timestampMs": 11960,
+      "confidence": 1
+    },
+    {
+      "text": " primer",
+      "startMs": 12160,
+      "endMs": 12320,
+      "timestampMs": 12240,
+      "confidence": 1
+    },
+    {
+      "text": " día.",
+      "startMs": 12480,
+      "endMs": 12880,
+      "timestampMs": 12680,
+      "confidence": 1
+    },
+    {
+      "text": " Matute",
+      "startMs": 13120,
+      "endMs": 13600,
+      "timestampMs": 13360,
+      "confidence": 1
+    },
+    {
+      "text": " está",
+      "startMs": 13680,
+      "endMs": 13840,
+      "timestampMs": 13760,
+      "confidence": 1
+    },
+    {
+      "text": " frente",
+      "startMs": 13920,
+      "endMs": 14160,
+      "timestampMs": 14040,
+      "confidence": 1
+    },
+    {
+      "text": " a",
+      "startMs": 14200,
+      "endMs": 14240,
+      "timestampMs": 14220,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 14280,
+      "endMs": 14320,
+      "timestampMs": 14300,
+      "confidence": 1
+    },
+    {
+      "text": " computadora.",
+      "startMs": 14400,
+      "endMs": 15440,
+      "timestampMs": 14920,
+      "confidence": 1
+    },
+    {
+      "text": " Le",
+      "startMs": 15520,
+      "endMs": 15600,
+      "timestampMs": 15560,
+      "confidence": 1
+    },
+    {
+      "text": " llega",
+      "startMs": 15640,
+      "endMs": 15840,
+      "timestampMs": 15740,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 15920,
+      "endMs": 16000,
+      "timestampMs": 15960,
+      "confidence": 1
+    },
+    {
+      "text": " hora",
+      "startMs": 16080,
+      "endMs": 16160,
+      "timestampMs": 16120,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 16240,
+      "endMs": 16320,
+      "timestampMs": 16280,
+      "confidence": 1
+    },
+    {
+      "text": " dormir,",
+      "startMs": 16360,
+      "endMs": 16960,
+      "timestampMs": 16660,
+      "confidence": 1
+    },
+    {
+      "text": " pero",
+      "startMs": 17040,
+      "endMs": 17200,
+      "timestampMs": 17120,
+      "confidence": 1
+    },
+    {
+      "text": " decide",
+      "startMs": 17360,
+      "endMs": 17680,
+      "timestampMs": 17520,
+      "confidence": 1
+    },
+    {
+      "text": " quedarse",
+      "startMs": 17760,
+      "endMs": 18080,
+      "timestampMs": 17920,
+      "confidence": 1
+    },
+    {
+      "text": " un",
+      "startMs": 18160,
+      "endMs": 18200,
+      "timestampMs": 18180,
+      "confidence": 1
+    },
+    {
+      "text": " ratito",
+      "startMs": 18240,
+      "endMs": 18640,
+      "timestampMs": 18440,
+      "confidence": 1
+    },
+    {
+      "text": " más.",
+      "startMs": 18720,
+      "endMs": 19440,
+      "timestampMs": 19080,
+      "confidence": 1
+    },
+    {
+      "text": " Mientras",
+      "startMs": 19547,
+      "endMs": 19760,
+      "timestampMs": 19654,
+      "confidence": 1
+    },
+    {
+      "text": " tanto,",
+      "startMs": 19840,
+      "endMs": 20400,
+      "timestampMs": 20120,
+      "confidence": 1
+    },
+    {
+      "text": " en",
+      "startMs": 20480,
+      "endMs": 20560,
+      "timestampMs": 20520,
+      "confidence": 1
+    },
+    {
+      "text": " su",
+      "startMs": 20640,
+      "endMs": 20720,
+      "timestampMs": 20680,
+      "confidence": 1
+    },
+    {
+      "text": " cerebro",
+      "startMs": 20760,
+      "endMs": 21200,
+      "timestampMs": 20980,
+      "confidence": 1
+    },
+    {
+      "text": " aumenta",
+      "startMs": 21360,
+      "endMs": 21840,
+      "timestampMs": 21600,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 21920,
+      "endMs": 22000,
+      "timestampMs": 21960,
+      "confidence": 1
+    },
+    {
+      "text": " adenosina.",
+      "startMs": 22160,
+      "endMs": 23200,
+      "timestampMs": 22680,
+      "confidence": 1
+    },
+    {
+      "text": " Esa",
+      "startMs": 23240,
+      "endMs": 23440,
+      "timestampMs": 23340,
+      "confidence": 1
+    },
+    {
+      "text": " sustancia",
+      "startMs": 23480,
+      "endMs": 24080,
+      "timestampMs": 23780,
+      "confidence": 1
+    },
+    {
+      "text": " contribuye",
+      "startMs": 24160,
+      "endMs": 24720,
+      "timestampMs": 24440,
+      "confidence": 1
+    },
+    {
+      "text": " a",
+      "startMs": 24760,
+      "endMs": 24800,
+      "timestampMs": 24780,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 24840,
+      "endMs": 24880,
+      "timestampMs": 24860,
+      "confidence": 1
+    },
+    {
+      "text": " presión",
+      "startMs": 24960,
+      "endMs": 25280,
+      "timestampMs": 25120,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 25360,
+      "endMs": 25400,
+      "timestampMs": 25380,
+      "confidence": 1
+    },
+    {
+      "text": " sueño:",
+      "startMs": 25440,
+      "endMs": 26160,
+      "timestampMs": 25800,
+      "confidence": 1
+    },
+    {
+      "text": " cuanto",
+      "startMs": 26200,
+      "endMs": 26480,
+      "timestampMs": 26340,
+      "confidence": 1
+    },
+    {
+      "text": " más",
+      "startMs": 26560,
+      "endMs": 26720,
+      "timestampMs": 26640,
+      "confidence": 1
+    },
+    {
+      "text": " tiempo",
+      "startMs": 26800,
+      "endMs": 27120,
+      "timestampMs": 26960,
+      "confidence": 1
+    },
+    {
+      "text": " sigue",
+      "startMs": 27200,
+      "endMs": 27400,
+      "timestampMs": 27300,
+      "confidence": 1
+    },
+    {
+      "text": " despierto,",
+      "startMs": 27440,
+      "endMs": 28240,
+      "timestampMs": 27840,
+      "confidence": 1
+    },
+    {
+      "text": " más",
+      "startMs": 28320,
+      "endMs": 28480,
+      "timestampMs": 28400,
+      "confidence": 1
+    },
+    {
+      "text": " necesita",
+      "startMs": 28560,
+      "endMs": 29040,
+      "timestampMs": 28800,
+      "confidence": 1
+    },
+    {
+      "text": " descansar.",
+      "startMs": 29160,
+      "endMs": 29960,
+      "timestampMs": 29560,
+      "confidence": 1
+    },
+    {
+      "text": " Matute",
+      "startMs": 30240,
+      "endMs": 30640,
+      "timestampMs": 30440,
+      "confidence": 1
+    },
+    {
+      "text": " se",
+      "startMs": 30720,
+      "endMs": 30800,
+      "timestampMs": 30760,
+      "confidence": 1
+    },
+    {
+      "text": " prepara",
+      "startMs": 30880,
+      "endMs": 31120,
+      "timestampMs": 31000,
+      "confidence": 1
+    },
+    {
+      "text": " un",
+      "startMs": 31160,
+      "endMs": 31200,
+      "timestampMs": 31180,
+      "confidence": 1
+    },
+    {
+      "text": " café",
+      "startMs": 31280,
+      "endMs": 31600,
+      "timestampMs": 31440,
+      "confidence": 1
+    },
+    {
+      "text": " y",
+      "startMs": 31840,
+      "endMs": 31920,
+      "timestampMs": 31880,
+      "confidence": 1
+    },
+    {
+      "text": " cree",
+      "startMs": 32080,
+      "endMs": 32320,
+      "timestampMs": 32200,
+      "confidence": 1
+    },
+    {
+      "text": " que",
+      "startMs": 32400,
+      "endMs": 32480,
+      "timestampMs": 32440,
+      "confidence": 1
+    },
+    {
+      "text": " remontó.",
+      "startMs": 32600,
+      "endMs": 33240,
+      "timestampMs": 32920,
+      "confidence": 1
+    },
+    {
+      "text": " La",
+      "startMs": 33440,
+      "endMs": 33520,
+      "timestampMs": 33480,
+      "confidence": 1
+    },
+    {
+      "text": " cafeína",
+      "startMs": 33600,
+      "endMs": 34160,
+      "timestampMs": 33880,
+      "confidence": 1
+    },
+    {
+      "text": " bloquea",
+      "startMs": 34240,
+      "endMs": 34640,
+      "timestampMs": 34440,
+      "confidence": 1
+    },
+    {
+      "text": " receptores",
+      "startMs": 34720,
+      "endMs": 35280,
+      "timestampMs": 35000,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 35320,
+      "endMs": 35360,
+      "timestampMs": 35340,
+      "confidence": 1
+    },
+    {
+      "text": " adenosina;",
+      "startMs": 35480,
+      "endMs": 36320,
+      "timestampMs": 35900,
+      "confidence": 1
+    },
+    {
+      "text": " reduce",
+      "startMs": 36560,
+      "endMs": 36800,
+      "timestampMs": 36680,
+      "confidence": 1
+    },
+    {
+      "text": " temporalmente",
+      "startMs": 36880,
+      "endMs": 37680,
+      "timestampMs": 37280,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 37760,
+      "endMs": 37840,
+      "timestampMs": 37800,
+      "confidence": 1
+    },
+    {
+      "text": " señal,",
+      "startMs": 37920,
+      "endMs": 38480,
+      "timestampMs": 38200,
+      "confidence": 1
+    },
+    {
+      "text": " pero",
+      "startMs": 38560,
+      "endMs": 38720,
+      "timestampMs": 38640,
+      "confidence": 1
+    },
+    {
+      "text": " no",
+      "startMs": 38880,
+      "endMs": 38960,
+      "timestampMs": 38920,
+      "confidence": 1
+    },
+    {
+      "text": " reemplaza",
+      "startMs": 39040,
+      "endMs": 39520,
+      "timestampMs": 39280,
+      "confidence": 1
+    },
+    {
+      "text": " el",
+      "startMs": 39560,
+      "endMs": 39600,
+      "timestampMs": 39580,
+      "confidence": 1
+    },
+    {
+      "text": " sueño.",
+      "startMs": 39680,
+      "endMs": 40080,
+      "timestampMs": 39880,
+      "confidence": 1
+    },
+    {
+      "text": " Amanece.",
+      "startMs": 40720,
+      "endMs": 41360,
+      "timestampMs": 41040,
+      "confidence": 1
+    },
+    {
+      "text": " Ya",
+      "startMs": 41680,
+      "endMs": 41840,
+      "timestampMs": 41760,
+      "confidence": 1
+    },
+    {
+      "text": " lleva",
+      "startMs": 41880,
+      "endMs": 42160,
+      "timestampMs": 42020,
+      "confidence": 1
+    },
+    {
+      "text": " veinticuatro",
+      "startMs": 42240,
+      "endMs": 43040,
+      "timestampMs": 42640,
+      "confidence": 1
+    },
+    {
+      "text": " horas",
+      "startMs": 43120,
+      "endMs": 43360,
+      "timestampMs": 43240,
+      "confidence": 1
+    },
+    {
+      "text": " despierto.",
+      "startMs": 43440,
+      "endMs": 44400,
+      "timestampMs": 43920,
+      "confidence": 1
+    },
+    {
+      "text": " Relee",
+      "startMs": 44480,
+      "endMs": 44800,
+      "timestampMs": 44640,
+      "confidence": 1
+    },
+    {
+      "text": " el",
+      "startMs": 44840,
+      "endMs": 44880,
+      "timestampMs": 44860,
+      "confidence": 1
+    },
+    {
+      "text": " mismo",
+      "startMs": 44960,
+      "endMs": 45200,
+      "timestampMs": 45080,
+      "confidence": 1
+    },
+    {
+      "text": " mensaje",
+      "startMs": 45520,
+      "endMs": 45840,
+      "timestampMs": 45680,
+      "confidence": 1
+    },
+    {
+      "text": " y",
+      "startMs": 46000,
+      "endMs": 46080,
+      "timestampMs": 46040,
+      "confidence": 1
+    },
+    {
+      "text": " tarda",
+      "startMs": 46240,
+      "endMs": 46480,
+      "timestampMs": 46360,
+      "confidence": 1
+    },
+    {
+      "text": " en",
+      "startMs": 46520,
+      "endMs": 46560,
+      "timestampMs": 46540,
+      "confidence": 1
+    },
+    {
+      "text": " reaccionar",
+      "startMs": 46640,
+      "endMs": 47120,
+      "timestampMs": 46880,
+      "confidence": 1
+    },
+    {
+      "text": " cuando",
+      "startMs": 47200,
+      "endMs": 47360,
+      "timestampMs": 47280,
+      "confidence": 1
+    },
+    {
+      "text": " se",
+      "startMs": 47440,
+      "endMs": 47520,
+      "timestampMs": 47480,
+      "confidence": 1
+    },
+    {
+      "text": " le",
+      "startMs": 47600,
+      "endMs": 47680,
+      "timestampMs": 47640,
+      "confidence": 1
+    },
+    {
+      "text": " cae",
+      "startMs": 47800,
+      "endMs": 47920,
+      "timestampMs": 47860,
+      "confidence": 1
+    },
+    {
+      "text": " un",
+      "startMs": 47960,
+      "endMs": 48000,
+      "timestampMs": 47980,
+      "confidence": 1
+    },
+    {
+      "text": " vaso.",
+      "startMs": 48080,
+      "endMs": 48480,
+      "timestampMs": 48280,
+      "confidence": 1
+    },
+    {
+      "text": " En",
+      "startMs": 48960,
+      "endMs": 49040,
+      "timestampMs": 49000,
+      "confidence": 1
+    },
+    {
+      "text": " una",
+      "startMs": 49120,
+      "endMs": 49280,
+      "timestampMs": 49200,
+      "confidence": 1
+    },
+    {
+      "text": " prueba",
+      "startMs": 49320,
+      "endMs": 49520,
+      "timestampMs": 49420,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 49600,
+      "endMs": 49640,
+      "timestampMs": 49620,
+      "confidence": 1
+    },
+    {
+      "text": " coordinación,",
+      "startMs": 49680,
+      "endMs": 50560,
+      "timestampMs": 50120,
+      "confidence": 1
+    },
+    {
+      "text": " el",
+      "startMs": 50600,
+      "endMs": 50640,
+      "timestampMs": 50620,
+      "confidence": 1
+    },
+    {
+      "text": " deterioro",
+      "startMs": 50720,
+      "endMs": 51280,
+      "timestampMs": 51000,
+      "confidence": 1
+    },
+    {
+      "text": " tras",
+      "startMs": 51400,
+      "endMs": 51520,
+      "timestampMs": 51460,
+      "confidence": 1
+    },
+    {
+      "text": " veinticuatro",
+      "startMs": 51560,
+      "endMs": 52160,
+      "timestampMs": 51860,
+      "confidence": 1
+    },
+    {
+      "text": " horas",
+      "startMs": 52240,
+      "endMs": 52400,
+      "timestampMs": 52320,
+      "confidence": 1
+    },
+    {
+      "text": " despierto",
+      "startMs": 52480,
+      "endMs": 53040,
+      "timestampMs": 52760,
+      "confidence": 1
+    },
+    {
+      "text": " fue",
+      "startMs": 53200,
+      "endMs": 53280,
+      "timestampMs": 53240,
+      "confidence": 1
+    },
+    {
+      "text": " comparable",
+      "startMs": 53360,
+      "endMs": 53920,
+      "timestampMs": 53640,
+      "confidence": 1
+    },
+    {
+      "text": " al",
+      "startMs": 53960,
+      "endMs": 54000,
+      "timestampMs": 53980,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 54080,
+      "endMs": 54160,
+      "timestampMs": 54120,
+      "confidence": 1
+    },
+    {
+      "text": " una",
+      "startMs": 54240,
+      "endMs": 54320,
+      "timestampMs": 54280,
+      "confidence": 1
+    },
+    {
+      "text": " alcoholemia",
+      "startMs": 54400,
+      "endMs": 54960,
+      "timestampMs": 54680,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 55000,
+      "endMs": 55040,
+      "timestampMs": 55020,
+      "confidence": 1
+    },
+    {
+      "text": " cero",
+      "startMs": 55200,
+      "endMs": 55360,
+      "timestampMs": 55280,
+      "confidence": 1
+    },
+    {
+      "text": " coma",
+      "startMs": 55520,
+      "endMs": 55760,
+      "timestampMs": 55640,
+      "confidence": 1
+    },
+    {
+      "text": " uno",
+      "startMs": 55840,
+      "endMs": 55920,
+      "timestampMs": 55880,
+      "confidence": 1
+    },
+    {
+      "text": " por",
+      "startMs": 56000,
+      "endMs": 56160,
+      "timestampMs": 56080,
+      "confidence": 1
+    },
+    {
+      "text": " ciento.",
+      "startMs": 56240,
+      "endMs": 57120,
+      "timestampMs": 56680,
+      "confidence": 1
+    },
+    {
+      "text": " Y",
+      "startMs": 57160,
+      "endMs": 57200,
+      "timestampMs": 57180,
+      "confidence": 1
+    },
+    {
+      "text": " Matute",
+      "startMs": 57320,
+      "endMs": 57760,
+      "timestampMs": 57540,
+      "confidence": 1
+    },
+    {
+      "text": " sigue",
+      "startMs": 57920,
+      "endMs": 58160,
+      "timestampMs": 58040,
+      "confidence": 1
+    },
+    {
+      "text": " convencido",
+      "startMs": 58240,
+      "endMs": 58800,
+      "timestampMs": 58520,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 58880,
+      "endMs": 58960,
+      "timestampMs": 58920,
+      "confidence": 1
+    },
+    {
+      "text": " que",
+      "startMs": 59000,
+      "endMs": 59040,
+      "timestampMs": 59020,
+      "confidence": 1
+    },
+    {
+      "text": " está",
+      "startMs": 59120,
+      "endMs": 59280,
+      "timestampMs": 59200,
+      "confidence": 1
+    },
+    {
+      "text": " bien.",
+      "startMs": 59360,
+      "endMs": 60000,
+      "timestampMs": 59680,
+      "confidence": 1
+    },
+    {
+      "text": " en",
+      "startMs": 60660,
+      "endMs": 60740,
+      "timestampMs": 60700,
+      "confidence": 1
+    },
+    {
+      "text": " su",
+      "startMs": 60780,
+      "endMs": 60820,
+      "timestampMs": 60800,
+      "confidence": 1
+    },
+    {
+      "text": " segunda",
+      "startMs": 60900,
+      "endMs": 61300,
+      "timestampMs": 61100,
+      "confidence": 1
+    },
+    {
+      "text": " noche,",
+      "startMs": 61380,
+      "endMs": 62020,
+      "timestampMs": 61700,
+      "confidence": 1
+    },
+    {
+      "text": " perdió",
+      "startMs": 62100,
+      "endMs": 62340,
+      "timestampMs": 62220,
+      "confidence": 1
+    },
+    {
+      "text": " unos",
+      "startMs": 62460,
+      "endMs": 62580,
+      "timestampMs": 62520,
+      "confidence": 1
+    },
+    {
+      "text": " segundos",
+      "startMs": 62700,
+      "endMs": 63140,
+      "timestampMs": 62920,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 63180,
+      "endMs": 63220,
+      "timestampMs": 63200,
+      "confidence": 1
+    },
+    {
+      "text": " su",
+      "startMs": 63300,
+      "endMs": 63380,
+      "timestampMs": 63340,
+      "confidence": 1
+    },
+    {
+      "text": " vida…",
+      "startMs": 63460,
+      "endMs": 64420,
+      "timestampMs": 63940,
+      "confidence": 1
+    },
+    {
+      "text": " y",
+      "startMs": 64460,
+      "endMs": 64500,
+      "timestampMs": 64480,
+      "confidence": 1
+    },
+    {
+      "text": " no",
+      "startMs": 64580,
+      "endMs": 64660,
+      "timestampMs": 64620,
+      "confidence": 1
+    },
+    {
+      "text": " se",
+      "startMs": 64740,
+      "endMs": 64820,
+      "timestampMs": 64780,
+      "confidence": 1
+    },
+    {
+      "text": " dio",
+      "startMs": 64900,
+      "endMs": 65060,
+      "timestampMs": 64980,
+      "confidence": 1
+    },
+    {
+      "text": " cuenta.",
+      "startMs": 65140,
+      "endMs": 65780,
+      "timestampMs": 65460,
+      "confidence": 1
+    },
+    {
+      "text": " Está",
+      "startMs": 66020,
+      "endMs": 66260,
+      "timestampMs": 66140,
+      "confidence": 1
+    },
+    {
+      "text": " mirando",
+      "startMs": 66340,
+      "endMs": 66580,
+      "timestampMs": 66460,
+      "confidence": 1
+    },
+    {
+      "text": " un",
+      "startMs": 66620,
+      "endMs": 66660,
+      "timestampMs": 66640,
+      "confidence": 1
+    },
+    {
+      "text": " video.",
+      "startMs": 66740,
+      "endMs": 67220,
+      "timestampMs": 66980,
+      "confidence": 1
+    },
+    {
+      "text": " Parpadea…",
+      "startMs": 67620,
+      "endMs": 68420,
+      "timestampMs": 68020,
+      "confidence": 1
+    },
+    {
+      "text": " y",
+      "startMs": 68980,
+      "endMs": 69020,
+      "timestampMs": 69000,
+      "confidence": 1
+    },
+    {
+      "text": " el",
+      "startMs": 69060,
+      "endMs": 69140,
+      "timestampMs": 69100,
+      "confidence": 1
+    },
+    {
+      "text": " video",
+      "startMs": 69300,
+      "endMs": 69460,
+      "timestampMs": 69380,
+      "confidence": 1
+    },
+    {
+      "text": " ya",
+      "startMs": 69540,
+      "endMs": 69620,
+      "timestampMs": 69580,
+      "confidence": 1
+    },
+    {
+      "text": " está",
+      "startMs": 69700,
+      "endMs": 69820,
+      "timestampMs": 69760,
+      "confidence": 1
+    },
+    {
+      "text": " en",
+      "startMs": 69860,
+      "endMs": 69940,
+      "timestampMs": 69900,
+      "confidence": 1
+    },
+    {
+      "text": " otra",
+      "startMs": 69980,
+      "endMs": 70180,
+      "timestampMs": 70080,
+      "confidence": 1
+    },
+    {
+      "text": " parte.",
+      "startMs": 70340,
+      "endMs": 70820,
+      "timestampMs": 70580,
+      "confidence": 1
+    },
+    {
+      "text": " Cree",
+      "startMs": 71060,
+      "endMs": 71220,
+      "timestampMs": 71140,
+      "confidence": 1
+    },
+    {
+      "text": " que",
+      "startMs": 71300,
+      "endMs": 71380,
+      "timestampMs": 71340,
+      "confidence": 1
+    },
+    {
+      "text": " falló",
+      "startMs": 71500,
+      "endMs": 71660,
+      "timestampMs": 71580,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 71700,
+      "endMs": 71740,
+      "timestampMs": 71720,
+      "confidence": 1
+    },
+    {
+      "text": " aplicación.",
+      "startMs": 71780,
+      "endMs": 72660,
+      "timestampMs": 72220,
+      "confidence": 1
+    },
+    {
+      "text": " No",
+      "startMs": 72900,
+      "endMs": 72980,
+      "timestampMs": 72940,
+      "confidence": 1
+    },
+    {
+      "text": " falló",
+      "startMs": 73060,
+      "endMs": 73380,
+      "timestampMs": 73220,
+      "confidence": 1
+    },
+    {
+      "text": " nada.",
+      "startMs": 73460,
+      "endMs": 74020,
+      "timestampMs": 73740,
+      "confidence": 1
+    },
+    {
+      "text": " Tuvo",
+      "startMs": 74180,
+      "endMs": 74420,
+      "timestampMs": 74300,
+      "confidence": 1
+    },
+    {
+      "text": " un",
+      "startMs": 74580,
+      "endMs": 74740,
+      "timestampMs": 74660,
+      "confidence": 1
+    },
+    {
+      "text": " microsueño:",
+      "startMs": 74820,
+      "endMs": 76020,
+      "timestampMs": 75420,
+      "confidence": 1
+    },
+    {
+      "text": " un",
+      "startMs": 76100,
+      "endMs": 76180,
+      "timestampMs": 76140,
+      "confidence": 1
+    },
+    {
+      "text": " episodio",
+      "startMs": 76260,
+      "endMs": 76660,
+      "timestampMs": 76460,
+      "confidence": 1
+    },
+    {
+      "text": " involuntario",
+      "startMs": 76740,
+      "endMs": 77380,
+      "timestampMs": 77060,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 77420,
+      "endMs": 77460,
+      "timestampMs": 77440,
+      "confidence": 1
+    },
+    {
+      "text": " sueño",
+      "startMs": 77540,
+      "endMs": 77940,
+      "timestampMs": 77740,
+      "confidence": 1
+    },
+    {
+      "text": " que",
+      "startMs": 78020,
+      "endMs": 78100,
+      "timestampMs": 78060,
+      "confidence": 1
+    },
+    {
+      "text": " dura",
+      "startMs": 78140,
+      "endMs": 78340,
+      "timestampMs": 78240,
+      "confidence": 1
+    },
+    {
+      "text": " unos",
+      "startMs": 78460,
+      "endMs": 78580,
+      "timestampMs": 78520,
+      "confidence": 1
+    },
+    {
+      "text": " segundos.",
+      "startMs": 78660,
+      "endMs": 79340,
+      "timestampMs": 79000,
+      "confidence": 1
+    },
+    {
+      "text": " Puede",
+      "startMs": 79460,
+      "endMs": 79620,
+      "timestampMs": 79540,
+      "confidence": 1
+    },
+    {
+      "text": " pasar",
+      "startMs": 79700,
+      "endMs": 79940,
+      "timestampMs": 79820,
+      "confidence": 1
+    },
+    {
+      "text": " incluso",
+      "startMs": 80060,
+      "endMs": 80500,
+      "timestampMs": 80280,
+      "confidence": 1
+    },
+    {
+      "text": " con",
+      "startMs": 80540,
+      "endMs": 80580,
+      "timestampMs": 80560,
+      "confidence": 1
+    },
+    {
+      "text": " los",
+      "startMs": 80660,
+      "endMs": 80740,
+      "timestampMs": 80700,
+      "confidence": 1
+    },
+    {
+      "text": " ojos",
+      "startMs": 80820,
+      "endMs": 81060,
+      "timestampMs": 80940,
+      "confidence": 1
+    },
+    {
+      "text": " abiertos.",
+      "startMs": 81140,
+      "endMs": 81860,
+      "timestampMs": 81500,
+      "confidence": 1
+    },
+    {
+      "text": " Durante",
+      "startMs": 82020,
+      "endMs": 82340,
+      "timestampMs": 82180,
+      "confidence": 1
+    },
+    {
+      "text": " ese",
+      "startMs": 82460,
+      "endMs": 82580,
+      "timestampMs": 82520,
+      "confidence": 1
+    },
+    {
+      "text": " lapso,",
+      "startMs": 82700,
+      "endMs": 83140,
+      "timestampMs": 82920,
+      "confidence": 1
+    },
+    {
+      "text": " el",
+      "startMs": 83220,
+      "endMs": 83300,
+      "timestampMs": 83260,
+      "confidence": 1
+    },
+    {
+      "text": " cerebro",
+      "startMs": 83380,
+      "endMs": 83780,
+      "timestampMs": 83580,
+      "confidence": 1
+    },
+    {
+      "text": " deja",
+      "startMs": 83860,
+      "endMs": 84100,
+      "timestampMs": 83980,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 84180,
+      "endMs": 84260,
+      "timestampMs": 84220,
+      "confidence": 1
+    },
+    {
+      "text": " procesar",
+      "startMs": 84340,
+      "endMs": 84740,
+      "timestampMs": 84540,
+      "confidence": 1
+    },
+    {
+      "text": " lo",
+      "startMs": 84780,
+      "endMs": 84820,
+      "timestampMs": 84800,
+      "confidence": 1
+    },
+    {
+      "text": " que",
+      "startMs": 84900,
+      "endMs": 84980,
+      "timestampMs": 84940,
+      "confidence": 1
+    },
+    {
+      "text": " pasa",
+      "startMs": 85060,
+      "endMs": 85220,
+      "timestampMs": 85140,
+      "confidence": 1
+    },
+    {
+      "text": " alrededor,",
+      "startMs": 85300,
+      "endMs": 86100,
+      "timestampMs": 85700,
+      "confidence": 1
+    },
+    {
+      "text": " y",
+      "startMs": 86140,
+      "endMs": 86180,
+      "timestampMs": 86160,
+      "confidence": 1
+    },
+    {
+      "text": " al",
+      "startMs": 86220,
+      "endMs": 86260,
+      "timestampMs": 86240,
+      "confidence": 1
+    },
+    {
+      "text": " volver,",
+      "startMs": 86340,
+      "endMs": 86980,
+      "timestampMs": 86660,
+      "confidence": 1
+    },
+    {
+      "text": " uno",
+      "startMs": 87100,
+      "endMs": 87220,
+      "timestampMs": 87160,
+      "confidence": 1
+    },
+    {
+      "text": " no",
+      "startMs": 87380,
+      "endMs": 87460,
+      "timestampMs": 87420,
+      "confidence": 1
+    },
+    {
+      "text": " nota",
+      "startMs": 87540,
+      "endMs": 87780,
+      "timestampMs": 87660,
+      "confidence": 1
+    },
+    {
+      "text": " que",
+      "startMs": 87820,
+      "endMs": 87860,
+      "timestampMs": 87840,
+      "confidence": 1
+    },
+    {
+      "text": " se",
+      "startMs": 87940,
+      "endMs": 88020,
+      "timestampMs": 87980,
+      "confidence": 1
+    },
+    {
+      "text": " durmió.",
+      "startMs": 88100,
+      "endMs": 88740,
+      "timestampMs": 88420,
+      "confidence": 1
+    },
+    {
+      "text": " Esta",
+      "startMs": 88820,
+      "endMs": 89060,
+      "timestampMs": 88940,
+      "confidence": 1
+    },
+    {
+      "text": " vez",
+      "startMs": 89260,
+      "endMs": 89460,
+      "timestampMs": 89360,
+      "confidence": 1
+    },
+    {
+      "text": " se",
+      "startMs": 89540,
+      "endMs": 89620,
+      "timestampMs": 89580,
+      "confidence": 1
+    },
+    {
+      "text": " perdió",
+      "startMs": 89700,
+      "endMs": 89940,
+      "timestampMs": 89820,
+      "confidence": 1
+    },
+    {
+      "text": " un",
+      "startMs": 89980,
+      "endMs": 90020,
+      "timestampMs": 90000,
+      "confidence": 1
+    },
+    {
+      "text": " video.",
+      "startMs": 90260,
+      "endMs": 90700,
+      "timestampMs": 90480,
+      "confidence": 1
+    },
+    {
+      "text": " Al",
+      "startMs": 90900,
+      "endMs": 90980,
+      "timestampMs": 90940,
+      "confidence": 1
+    },
+    {
+      "text": " volante,",
+      "startMs": 91060,
+      "endMs": 91780,
+      "timestampMs": 91420,
+      "confidence": 1
+    },
+    {
+      "text": " esos",
+      "startMs": 91860,
+      "endMs": 92020,
+      "timestampMs": 91940,
+      "confidence": 1
+    },
+    {
+      "text": " segundos",
+      "startMs": 92140,
+      "endMs": 92500,
+      "timestampMs": 92320,
+      "confidence": 1
+    },
+    {
+      "text": " son",
+      "startMs": 92620,
+      "endMs": 92740,
+      "timestampMs": 92680,
+      "confidence": 1
+    },
+    {
+      "text": " peligrosos:",
+      "startMs": 92780,
+      "endMs": 93780,
+      "timestampMs": 93280,
+      "confidence": 1
+    },
+    {
+      "text": " los",
+      "startMs": 93820,
+      "endMs": 93860,
+      "timestampMs": 93840,
+      "confidence": 1
+    },
+    {
+      "text": " microsueños",
+      "startMs": 93940,
+      "endMs": 94580,
+      "timestampMs": 94260,
+      "confidence": 1
+    },
+    {
+      "text": " se",
+      "startMs": 94620,
+      "endMs": 94660,
+      "timestampMs": 94640,
+      "confidence": 1
+    },
+    {
+      "text": " asocian",
+      "startMs": 94740,
+      "endMs": 95060,
+      "timestampMs": 94900,
+      "confidence": 1
+    },
+    {
+      "text": " con",
+      "startMs": 95140,
+      "endMs": 95300,
+      "timestampMs": 95220,
+      "confidence": 1
+    },
+    {
+      "text": " choques.",
+      "startMs": 95380,
+      "endMs": 96060,
+      "timestampMs": 95720,
+      "confidence": 1
+    },
+    {
+      "text": " Al",
+      "startMs": 96260,
+      "endMs": 96420,
+      "timestampMs": 96340,
+      "confidence": 1
+    },
+    {
+      "text": " tercer",
+      "startMs": 96500,
+      "endMs": 96740,
+      "timestampMs": 96620,
+      "confidence": 1
+    },
+    {
+      "text": " día,",
+      "startMs": 96820,
+      "endMs": 97220,
+      "timestampMs": 97020,
+      "confidence": 1
+    },
+    {
+      "text": " se",
+      "startMs": 97300,
+      "endMs": 97380,
+      "timestampMs": 97340,
+      "confidence": 1
+    },
+    {
+      "text": " levanta",
+      "startMs": 97460,
+      "endMs": 97780,
+      "timestampMs": 97620,
+      "confidence": 1
+    },
+    {
+      "text": " a",
+      "startMs": 97807,
+      "endMs": 97833,
+      "timestampMs": 97820,
+      "confidence": 1
+    },
+    {
+      "text": " buscar",
+      "startMs": 97860,
+      "endMs": 98100,
+      "timestampMs": 97980,
+      "confidence": 1
+    },
+    {
+      "text": " las",
+      "startMs": 98180,
+      "endMs": 98260,
+      "timestampMs": 98220,
+      "confidence": 1
+    },
+    {
+      "text": " llaves.",
+      "startMs": 98340,
+      "endMs": 98820,
+      "timestampMs": 98580,
+      "confidence": 1
+    },
+    {
+      "text": " Llega",
+      "startMs": 99140,
+      "endMs": 99380,
+      "timestampMs": 99260,
+      "confidence": 1
+    },
+    {
+      "text": " a",
+      "startMs": 99407,
+      "endMs": 99433,
+      "timestampMs": 99420,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 99460,
+      "endMs": 99500,
+      "timestampMs": 99480,
+      "confidence": 1
+    },
+    {
+      "text": " cocina…",
+      "startMs": 99540,
+      "endMs": 100580,
+      "timestampMs": 100060,
+      "confidence": 1
+    },
+    {
+      "text": " y",
+      "startMs": 100620,
+      "endMs": 100660,
+      "timestampMs": 100640,
+      "confidence": 1
+    },
+    {
+      "text": " no",
+      "startMs": 100740,
+      "endMs": 100820,
+      "timestampMs": 100780,
+      "confidence": 1
+    },
+    {
+      "text": " tiene",
+      "startMs": 100900,
+      "endMs": 101140,
+      "timestampMs": 101020,
+      "confidence": 1
+    },
+    {
+      "text": " idea",
+      "startMs": 101340,
+      "endMs": 101540,
+      "timestampMs": 101440,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 101580,
+      "endMs": 101620,
+      "timestampMs": 101600,
+      "confidence": 1
+    },
+    {
+      "text": " qué",
+      "startMs": 101700,
+      "endMs": 101860,
+      "timestampMs": 101780,
+      "confidence": 1
+    },
+    {
+      "text": " fue",
+      "startMs": 101900,
+      "endMs": 101967,
+      "timestampMs": 101934,
+      "confidence": 1
+    },
+    {
+      "text": " a",
+      "startMs": 101993,
+      "endMs": 102020,
+      "timestampMs": 102006,
+      "confidence": 1
+    },
+    {
+      "text": " hacer.",
+      "startMs": 102100,
+      "endMs": 102500,
+      "timestampMs": 102300,
+      "confidence": 1
+    },
+    {
+      "text": " ¿Te",
+      "startMs": 102660,
+      "endMs": 102820,
+      "timestampMs": 102740,
+      "confidence": 1
+    },
+    {
+      "text": " pasó?",
+      "startMs": 102940,
+      "endMs": 103420,
+      "timestampMs": 103180,
+      "confidence": 1
+    },
+    {
+      "text": " Con",
+      "startMs": 103620,
+      "endMs": 103700,
+      "timestampMs": 103660,
+      "confidence": 1
+    },
+    {
+      "text": " falta",
+      "startMs": 103780,
+      "endMs": 104020,
+      "timestampMs": 103900,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 104100,
+      "endMs": 104180,
+      "timestampMs": 104140,
+      "confidence": 1
+    },
+    {
+      "text": " sueño,",
+      "startMs": 104260,
+      "endMs": 104820,
+      "timestampMs": 104540,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 104860,
+      "endMs": 104900,
+      "timestampMs": 104880,
+      "confidence": 1
+    },
+    {
+      "text": " memoria",
+      "startMs": 104980,
+      "endMs": 105300,
+      "timestampMs": 105140,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 105380,
+      "endMs": 105420,
+      "timestampMs": 105400,
+      "confidence": 1
+    },
+    {
+      "text": " trabajo,",
+      "startMs": 105460,
+      "endMs": 106260,
+      "timestampMs": 105860,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 106300,
+      "endMs": 106340,
+      "timestampMs": 106320,
+      "confidence": 1
+    },
+    {
+      "text": " que",
+      "startMs": 106420,
+      "endMs": 106500,
+      "timestampMs": 106460,
+      "confidence": 1
+    },
+    {
+      "text": " sostiene",
+      "startMs": 106540,
+      "endMs": 106900,
+      "timestampMs": 106720,
+      "confidence": 1
+    },
+    {
+      "text": " una",
+      "startMs": 106980,
+      "endMs": 107060,
+      "timestampMs": 107020,
+      "confidence": 1
+    },
+    {
+      "text": " instrucción",
+      "startMs": 107180,
+      "endMs": 107620,
+      "timestampMs": 107400,
+      "confidence": 1
+    },
+    {
+      "text": " mientras",
+      "startMs": 107660,
+      "endMs": 107940,
+      "timestampMs": 107800,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 108020,
+      "endMs": 108100,
+      "timestampMs": 108060,
+      "confidence": 1
+    },
+    {
+      "text": " usás,",
+      "startMs": 108180,
+      "endMs": 108660,
+      "timestampMs": 108420,
+      "confidence": 1
+    },
+    {
+      "text": " funciona",
+      "startMs": 108780,
+      "endMs": 109140,
+      "timestampMs": 108960,
+      "confidence": 1
+    },
+    {
+      "text": " peor.",
+      "startMs": 109220,
+      "endMs": 109620,
+      "timestampMs": 109420,
+      "confidence": 1
+    },
+    {
+      "text": " Matute",
+      "startMs": 109940,
+      "endMs": 110420,
+      "timestampMs": 110180,
+      "confidence": 1
+    },
+    {
+      "text": " vuelve",
+      "startMs": 110460,
+      "endMs": 110740,
+      "timestampMs": 110600,
+      "confidence": 1
+    },
+    {
+      "text": " al",
+      "startMs": 110780,
+      "endMs": 110820,
+      "timestampMs": 110800,
+      "confidence": 1
+    },
+    {
+      "text": " sillón.",
+      "startMs": 110900,
+      "endMs": 111380,
+      "timestampMs": 111140,
+      "confidence": 1
+    },
+    {
+      "text": " Las",
+      "startMs": 111700,
+      "endMs": 111860,
+      "timestampMs": 111780,
+      "confidence": 1
+    },
+    {
+      "text": " llaves",
+      "startMs": 111900,
+      "endMs": 112180,
+      "timestampMs": 112040,
+      "confidence": 1
+    },
+    {
+      "text": " seguían",
+      "startMs": 112260,
+      "endMs": 112580,
+      "timestampMs": 112420,
+      "confidence": 1
+    },
+    {
+      "text": " ahí.",
+      "startMs": 112660,
+      "endMs": 113100,
+      "timestampMs": 112880,
+      "confidence": 1
+    },
+    {
+      "text": " Esa",
+      "startMs": 113300,
+      "endMs": 113540,
+      "timestampMs": 113420,
+      "confidence": 1
+    },
+    {
+      "text": " noche",
+      "startMs": 113620,
+      "endMs": 113940,
+      "timestampMs": 113780,
+      "confidence": 1
+    },
+    {
+      "text": " apaga",
+      "startMs": 114100,
+      "endMs": 114420,
+      "timestampMs": 114260,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 114500,
+      "endMs": 114580,
+      "timestampMs": 114540,
+      "confidence": 1
+    },
+    {
+      "text": " luz.",
+      "startMs": 114660,
+      "endMs": 115180,
+      "timestampMs": 114920,
+      "confidence": 1
+    },
+    {
+      "text": " En",
+      "startMs": 115380,
+      "endMs": 115460,
+      "timestampMs": 115420,
+      "confidence": 1
+    },
+    {
+      "text": " el",
+      "startMs": 115540,
+      "endMs": 115620,
+      "timestampMs": 115580,
+      "confidence": 1
+    },
+    {
+      "text": " rincón,",
+      "startMs": 115660,
+      "endMs": 116500,
+      "timestampMs": 116080,
+      "confidence": 1
+    },
+    {
+      "text": " alguien",
+      "startMs": 116580,
+      "endMs": 116820,
+      "timestampMs": 116700,
+      "confidence": 1
+    },
+    {
+      "text": " lo",
+      "startMs": 116860,
+      "endMs": 116900,
+      "timestampMs": 116880,
+      "confidence": 1
+    },
+    {
+      "text": " está",
+      "startMs": 116980,
+      "endMs": 117140,
+      "timestampMs": 117060,
+      "confidence": 1
+    },
+    {
+      "text": " mirando.",
+      "startMs": 117220,
+      "endMs": 117940,
+      "timestampMs": 117580,
+      "confidence": 1
+    },
+    {
+      "text": " el",
+      "startMs": 118600,
+      "endMs": 118680,
+      "timestampMs": 118640,
+      "confidence": 1
+    },
+    {
+      "text": " abrigo",
+      "startMs": 118800,
+      "endMs": 119080,
+      "timestampMs": 118940,
+      "confidence": 1
+    },
+    {
+      "text": " y",
+      "startMs": 119120,
+      "endMs": 119160,
+      "timestampMs": 119140,
+      "confidence": 1
+    },
+    {
+      "text": " el",
+      "startMs": 119200,
+      "endMs": 119240,
+      "timestampMs": 119220,
+      "confidence": 1
+    },
+    {
+      "text": " sombrero",
+      "startMs": 119320,
+      "endMs": 119800,
+      "timestampMs": 119560,
+      "confidence": 1
+    },
+    {
+      "text": " parecen",
+      "startMs": 119880,
+      "endMs": 120280,
+      "timestampMs": 120080,
+      "confidence": 1
+    },
+    {
+      "text": " formar",
+      "startMs": 120360,
+      "endMs": 120680,
+      "timestampMs": 120520,
+      "confidence": 1
+    },
+    {
+      "text": " una",
+      "startMs": 120760,
+      "endMs": 120840,
+      "timestampMs": 120800,
+      "confidence": 1
+    },
+    {
+      "text": " silueta",
+      "startMs": 120920,
+      "endMs": 121320,
+      "timestampMs": 121120,
+      "confidence": 1
+    },
+    {
+      "text": " con",
+      "startMs": 121400,
+      "endMs": 121560,
+      "timestampMs": 121480,
+      "confidence": 1
+    },
+    {
+      "text": " ojos",
+      "startMs": 121640,
+      "endMs": 121960,
+      "timestampMs": 121800,
+      "confidence": 1
+    },
+    {
+      "text": " que",
+      "startMs": 122040,
+      "endMs": 122120,
+      "timestampMs": 122080,
+      "confidence": 1
+    },
+    {
+      "text": " se",
+      "startMs": 122200,
+      "endMs": 122280,
+      "timestampMs": 122240,
+      "confidence": 1
+    },
+    {
+      "text": " mueve.",
+      "startMs": 122360,
+      "endMs": 122760,
+      "timestampMs": 122560,
+      "confidence": 1
+    },
+    {
+      "text": " Prende",
+      "startMs": 123240,
+      "endMs": 123560,
+      "timestampMs": 123400,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 123600,
+      "endMs": 123640,
+      "timestampMs": 123620,
+      "confidence": 1
+    },
+    {
+      "text": " lámpara",
+      "startMs": 123720,
+      "endMs": 124040,
+      "timestampMs": 123880,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 124080,
+      "endMs": 124120,
+      "timestampMs": 124100,
+      "confidence": 1
+    },
+    {
+      "text": " golpe:",
+      "startMs": 124200,
+      "endMs": 124920,
+      "timestampMs": 124560,
+      "confidence": 1
+    },
+    {
+      "text": " es",
+      "startMs": 125000,
+      "endMs": 125080,
+      "timestampMs": 125040,
+      "confidence": 1
+    },
+    {
+      "text": " solo",
+      "startMs": 125120,
+      "endMs": 125320,
+      "timestampMs": 125220,
+      "confidence": 1
+    },
+    {
+      "text": " el",
+      "startMs": 125360,
+      "endMs": 125400,
+      "timestampMs": 125380,
+      "confidence": 1
+    },
+    {
+      "text": " perchero.",
+      "startMs": 125520,
+      "endMs": 126120,
+      "timestampMs": 125820,
+      "confidence": 1
+    },
+    {
+      "text": " No",
+      "startMs": 126280,
+      "endMs": 126360,
+      "timestampMs": 126320,
+      "confidence": 1
+    },
+    {
+      "text": " había",
+      "startMs": 126400,
+      "endMs": 126600,
+      "timestampMs": 126500,
+      "confidence": 1
+    },
+    {
+      "text": " nadie.",
+      "startMs": 126680,
+      "endMs": 127080,
+      "timestampMs": 126880,
+      "confidence": 1
+    },
+    {
+      "text": " Tuvo",
+      "startMs": 127400,
+      "endMs": 127560,
+      "timestampMs": 127480,
+      "confidence": 1
+    },
+    {
+      "text": " una",
+      "startMs": 127640,
+      "endMs": 127720,
+      "timestampMs": 127680,
+      "confidence": 1
+    },
+    {
+      "text": " ilusión",
+      "startMs": 127760,
+      "endMs": 128120,
+      "timestampMs": 127940,
+      "confidence": 1
+    },
+    {
+      "text": " visual.",
+      "startMs": 128360,
+      "endMs": 128880,
+      "timestampMs": 128620,
+      "confidence": 1
+    },
+    {
+      "text": " Después",
+      "startMs": 129160,
+      "endMs": 129400,
+      "timestampMs": 129280,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 129480,
+      "endMs": 129560,
+      "timestampMs": 129520,
+      "confidence": 1
+    },
+    {
+      "text": " varios",
+      "startMs": 129640,
+      "endMs": 129880,
+      "timestampMs": 129760,
+      "confidence": 1
+    },
+    {
+      "text": " días",
+      "startMs": 129920,
+      "endMs": 130120,
+      "timestampMs": 130020,
+      "confidence": 1
+    },
+    {
+      "text": " sin",
+      "startMs": 130200,
+      "endMs": 130280,
+      "timestampMs": 130240,
+      "confidence": 1
+    },
+    {
+      "text": " dormir,",
+      "startMs": 130360,
+      "endMs": 131000,
+      "timestampMs": 130680,
+      "confidence": 1
+    },
+    {
+      "text": " al",
+      "startMs": 131080,
+      "endMs": 131160,
+      "timestampMs": 131120,
+      "confidence": 1
+    },
+    {
+      "text": " cerebro",
+      "startMs": 131200,
+      "endMs": 131560,
+      "timestampMs": 131380,
+      "confidence": 1
+    },
+    {
+      "text": " le",
+      "startMs": 131600,
+      "endMs": 131640,
+      "timestampMs": 131620,
+      "confidence": 1
+    },
+    {
+      "text": " cuesta",
+      "startMs": 131800,
+      "endMs": 132040,
+      "timestampMs": 131920,
+      "confidence": 1
+    },
+    {
+      "text": " interpretar",
+      "startMs": 132280,
+      "endMs": 132600,
+      "timestampMs": 132440,
+      "confidence": 1
+    },
+    {
+      "text": " señales",
+      "startMs": 132680,
+      "endMs": 133080,
+      "timestampMs": 132880,
+      "confidence": 1
+    },
+    {
+      "text": " confusas",
+      "startMs": 133160,
+      "endMs": 133800,
+      "timestampMs": 133480,
+      "confidence": 1
+    },
+    {
+      "text": " o",
+      "startMs": 133880,
+      "endMs": 133960,
+      "timestampMs": 133920,
+      "confidence": 1
+    },
+    {
+      "text": " con",
+      "startMs": 134040,
+      "endMs": 134120,
+      "timestampMs": 134080,
+      "confidence": 1
+    },
+    {
+      "text": " poca",
+      "startMs": 134160,
+      "endMs": 134360,
+      "timestampMs": 134260,
+      "confidence": 1
+    },
+    {
+      "text": " luz.",
+      "startMs": 134440,
+      "endMs": 135000,
+      "timestampMs": 134720,
+      "confidence": 1
+    },
+    {
+      "text": " En",
+      "startMs": 135240,
+      "endMs": 135320,
+      "timestampMs": 135280,
+      "confidence": 1
+    },
+    {
+      "text": " vez",
+      "startMs": 135400,
+      "endMs": 135480,
+      "timestampMs": 135440,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 135520,
+      "endMs": 135560,
+      "timestampMs": 135540,
+      "confidence": 1
+    },
+    {
+      "text": " dejar",
+      "startMs": 135640,
+      "endMs": 135880,
+      "timestampMs": 135760,
+      "confidence": 1
+    },
+    {
+      "text": " el",
+      "startMs": 135920,
+      "endMs": 135960,
+      "timestampMs": 135940,
+      "confidence": 1
+    },
+    {
+      "text": " vacío,",
+      "startMs": 136040,
+      "endMs": 136680,
+      "timestampMs": 136360,
+      "confidence": 1
+    },
+    {
+      "text": " rellena",
+      "startMs": 136760,
+      "endMs": 137160,
+      "timestampMs": 136960,
+      "confidence": 1
+    },
+    {
+      "text": " las",
+      "startMs": 137240,
+      "endMs": 137320,
+      "timestampMs": 137280,
+      "confidence": 1
+    },
+    {
+      "text": " sombras",
+      "startMs": 137400,
+      "endMs": 137720,
+      "timestampMs": 137560,
+      "confidence": 1
+    },
+    {
+      "text": " buscando",
+      "startMs": 137800,
+      "endMs": 138120,
+      "timestampMs": 137960,
+      "confidence": 1
+    },
+    {
+      "text": " formas",
+      "startMs": 138280,
+      "endMs": 138600,
+      "timestampMs": 138440,
+      "confidence": 1
+    },
+    {
+      "text": " conocidas",
+      "startMs": 138680,
+      "endMs": 139400,
+      "timestampMs": 139040,
+      "confidence": 1
+    },
+    {
+      "text": " o",
+      "startMs": 139560,
+      "endMs": 139640,
+      "timestampMs": 139600,
+      "confidence": 1
+    },
+    {
+      "text": " amenazas.",
+      "startMs": 139800,
+      "endMs": 140440,
+      "timestampMs": 140120,
+      "confidence": 1
+    },
+    {
+      "text": " Todavía",
+      "startMs": 140920,
+      "endMs": 141320,
+      "timestampMs": 141120,
+      "confidence": 1
+    },
+    {
+      "text": " no",
+      "startMs": 141360,
+      "endMs": 141400,
+      "timestampMs": 141380,
+      "confidence": 1
+    },
+    {
+      "text": " inventa",
+      "startMs": 141480,
+      "endMs": 141800,
+      "timestampMs": 141640,
+      "confidence": 1
+    },
+    {
+      "text": " algo",
+      "startMs": 141920,
+      "endMs": 142040,
+      "timestampMs": 141980,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 142080,
+      "endMs": 142120,
+      "timestampMs": 142100,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 142200,
+      "endMs": 142280,
+      "timestampMs": 142240,
+      "confidence": 1
+    },
+    {
+      "text": " nada:",
+      "startMs": 142360,
+      "endMs": 143000,
+      "timestampMs": 142680,
+      "confidence": 1
+    },
+    {
+      "text": " distorsiona",
+      "startMs": 143120,
+      "endMs": 143720,
+      "timestampMs": 143420,
+      "confidence": 1
+    },
+    {
+      "text": " lo",
+      "startMs": 143800,
+      "endMs": 143880,
+      "timestampMs": 143840,
+      "confidence": 1
+    },
+    {
+      "text": " que",
+      "startMs": 143920,
+      "endMs": 143960,
+      "timestampMs": 143940,
+      "confidence": 1
+    },
+    {
+      "text": " ya",
+      "startMs": 144040,
+      "endMs": 144200,
+      "timestampMs": 144120,
+      "confidence": 1
+    },
+    {
+      "text": " está",
+      "startMs": 144280,
+      "endMs": 144440,
+      "timestampMs": 144360,
+      "confidence": 1
+    },
+    {
+      "text": " ahí.",
+      "startMs": 144520,
+      "endMs": 144760,
+      "timestampMs": 144640,
+      "confidence": 1
+    },
+    {
+      "text": " Matute",
+      "startMs": 145240,
+      "endMs": 145640,
+      "timestampMs": 145440,
+      "confidence": 1
+    },
+    {
+      "text": " saca",
+      "startMs": 145720,
+      "endMs": 145960,
+      "timestampMs": 145840,
+      "confidence": 1
+    },
+    {
+      "text": " el",
+      "startMs": 146040,
+      "endMs": 146120,
+      "timestampMs": 146080,
+      "confidence": 1
+    },
+    {
+      "text": " abrigo",
+      "startMs": 146200,
+      "endMs": 146440,
+      "timestampMs": 146320,
+      "confidence": 1
+    },
+    {
+      "text": " del",
+      "startMs": 146480,
+      "endMs": 146520,
+      "timestampMs": 146500,
+      "confidence": 1
+    },
+    {
+      "text": " perchero",
+      "startMs": 146600,
+      "endMs": 147080,
+      "timestampMs": 146840,
+      "confidence": 1
+    },
+    {
+      "text": " para",
+      "startMs": 147160,
+      "endMs": 147240,
+      "timestampMs": 147200,
+      "confidence": 1
+    },
+    {
+      "text": " dejar",
+      "startMs": 147320,
+      "endMs": 147560,
+      "timestampMs": 147440,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 147640,
+      "endMs": 147720,
+      "timestampMs": 147680,
+      "confidence": 1
+    },
+    {
+      "text": " verlo,",
+      "startMs": 147840,
+      "endMs": 148360,
+      "timestampMs": 148100,
+      "confidence": 1
+    },
+    {
+      "text": " pero",
+      "startMs": 148440,
+      "endMs": 148560,
+      "timestampMs": 148500,
+      "confidence": 1
+    },
+    {
+      "text": " ya",
+      "startMs": 148600,
+      "endMs": 148760,
+      "timestampMs": 148680,
+      "confidence": 1
+    },
+    {
+      "text": " no",
+      "startMs": 148840,
+      "endMs": 148920,
+      "timestampMs": 148880,
+      "confidence": 1
+    },
+    {
+      "text": " puede",
+      "startMs": 149000,
+      "endMs": 149240,
+      "timestampMs": 149120,
+      "confidence": 1
+    },
+    {
+      "text": " relajarse.",
+      "startMs": 149320,
+      "endMs": 150240,
+      "timestampMs": 149780,
+      "confidence": 1
+    },
+    {
+      "text": " Al",
+      "startMs": 150520,
+      "endMs": 150600,
+      "timestampMs": 150560,
+      "confidence": 1
+    },
+    {
+      "text": " cuarto",
+      "startMs": 150680,
+      "endMs": 151000,
+      "timestampMs": 150840,
+      "confidence": 1
+    },
+    {
+      "text": " día,",
+      "startMs": 151080,
+      "endMs": 151480,
+      "timestampMs": 151280,
+      "confidence": 1
+    },
+    {
+      "text": " le",
+      "startMs": 151560,
+      "endMs": 151640,
+      "timestampMs": 151600,
+      "confidence": 1
+    },
+    {
+      "text": " llega",
+      "startMs": 151720,
+      "endMs": 151880,
+      "timestampMs": 151800,
+      "confidence": 1
+    },
+    {
+      "text": " un",
+      "startMs": 151920,
+      "endMs": 151960,
+      "timestampMs": 151940,
+      "confidence": 1
+    },
+    {
+      "text": " mensaje",
+      "startMs": 152200,
+      "endMs": 152440,
+      "timestampMs": 152320,
+      "confidence": 1
+    },
+    {
+      "text": " común",
+      "startMs": 152520,
+      "endMs": 152840,
+      "timestampMs": 152680,
+      "confidence": 1
+    },
+    {
+      "text": " del",
+      "startMs": 152920,
+      "endMs": 153000,
+      "timestampMs": 152960,
+      "confidence": 1
+    },
+    {
+      "text": " trabajo.",
+      "startMs": 153080,
+      "endMs": 153800,
+      "timestampMs": 153440,
+      "confidence": 1
+    },
+    {
+      "text": " Siente",
+      "startMs": 154040,
+      "endMs": 154280,
+      "timestampMs": 154160,
+      "confidence": 1
+    },
+    {
+      "text": " que",
+      "startMs": 154360,
+      "endMs": 154400,
+      "timestampMs": 154380,
+      "confidence": 1
+    },
+    {
+      "text": " lo",
+      "startMs": 154440,
+      "endMs": 154520,
+      "timestampMs": 154480,
+      "confidence": 1
+    },
+    {
+      "text": " están",
+      "startMs": 154600,
+      "endMs": 154760,
+      "timestampMs": 154680,
+      "confidence": 1
+    },
+    {
+      "text": " atacando,",
+      "startMs": 154840,
+      "endMs": 155720,
+      "timestampMs": 155280,
+      "confidence": 1
+    },
+    {
+      "text": " se",
+      "startMs": 155800,
+      "endMs": 155880,
+      "timestampMs": 155840,
+      "confidence": 1
+    },
+    {
+      "text": " enfurece",
+      "startMs": 155960,
+      "endMs": 156520,
+      "timestampMs": 156240,
+      "confidence": 1
+    },
+    {
+      "text": " y",
+      "startMs": 156560,
+      "endMs": 156600,
+      "timestampMs": 156580,
+      "confidence": 1
+    },
+    {
+      "text": " revolea",
+      "startMs": 156680,
+      "endMs": 157160,
+      "timestampMs": 156920,
+      "confidence": 1
+    },
+    {
+      "text": " el",
+      "startMs": 157200,
+      "endMs": 157240,
+      "timestampMs": 157220,
+      "confidence": 1
+    },
+    {
+      "text": " teléfono",
+      "startMs": 157320,
+      "endMs": 157720,
+      "timestampMs": 157520,
+      "confidence": 1
+    },
+    {
+      "text": " contra",
+      "startMs": 157840,
+      "endMs": 157960,
+      "timestampMs": 157900,
+      "confidence": 1
+    },
+    {
+      "text": " el",
+      "startMs": 158000,
+      "endMs": 158040,
+      "timestampMs": 158020,
+      "confidence": 1
+    },
+    {
+      "text": " sillón.",
+      "startMs": 158120,
+      "endMs": 158800,
+      "timestampMs": 158460,
+      "confidence": 1
+    },
+    {
+      "text": " ¿Alguna",
+      "startMs": 159080,
+      "endMs": 159400,
+      "timestampMs": 159240,
+      "confidence": 1
+    },
+    {
+      "text": " vez",
+      "startMs": 159480,
+      "endMs": 159640,
+      "timestampMs": 159560,
+      "confidence": 1
+    },
+    {
+      "text": " contestaste",
+      "startMs": 159840,
+      "endMs": 160280,
+      "timestampMs": 160060,
+      "confidence": 1
+    },
+    {
+      "text": " mal",
+      "startMs": 160360,
+      "endMs": 160600,
+      "timestampMs": 160480,
+      "confidence": 1
+    },
+    {
+      "text": " solo",
+      "startMs": 160760,
+      "endMs": 161000,
+      "timestampMs": 160880,
+      "confidence": 1
+    },
+    {
+      "text": " por",
+      "startMs": 161080,
+      "endMs": 161160,
+      "timestampMs": 161120,
+      "confidence": 1
+    },
+    {
+      "text": " sueño?",
+      "startMs": 161240,
+      "endMs": 162000,
+      "timestampMs": 161620,
+      "confidence": 1
+    },
+    {
+      "text": " Con",
+      "startMs": 162280,
+      "endMs": 162360,
+      "timestampMs": 162320,
+      "confidence": 1
+    },
+    {
+      "text": " falta",
+      "startMs": 162440,
+      "endMs": 162680,
+      "timestampMs": 162560,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 162760,
+      "endMs": 162840,
+      "timestampMs": 162800,
+      "confidence": 1
+    },
+    {
+      "text": " sueño,",
+      "startMs": 162920,
+      "endMs": 163480,
+      "timestampMs": 163200,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 163560,
+      "endMs": 163640,
+      "timestampMs": 163600,
+      "confidence": 1
+    },
+    {
+      "text": " amígdala,",
+      "startMs": 163720,
+      "endMs": 164360,
+      "timestampMs": 164040,
+      "confidence": 1
+    },
+    {
+      "text": " que",
+      "startMs": 164440,
+      "endMs": 164520,
+      "timestampMs": 164480,
+      "confidence": 1
+    },
+    {
+      "text": " detecta",
+      "startMs": 164680,
+      "endMs": 164880,
+      "timestampMs": 164780,
+      "confidence": 1
+    },
+    {
+      "text": " amenazas",
+      "startMs": 164920,
+      "endMs": 165480,
+      "timestampMs": 165200,
+      "confidence": 1
+    },
+    {
+      "text": " y",
+      "startMs": 165560,
+      "endMs": 165600,
+      "timestampMs": 165580,
+      "confidence": 1
+    },
+    {
+      "text": " dispara",
+      "startMs": 165640,
+      "endMs": 165960,
+      "timestampMs": 165800,
+      "confidence": 1
+    },
+    {
+      "text": " emociones",
+      "startMs": 166040,
+      "endMs": 166440,
+      "timestampMs": 166240,
+      "confidence": 1
+    },
+    {
+      "text": " intensas,",
+      "startMs": 166520,
+      "endMs": 167320,
+      "timestampMs": 166920,
+      "confidence": 1
+    },
+    {
+      "text": " reacciona",
+      "startMs": 167400,
+      "endMs": 167880,
+      "timestampMs": 167640,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 167960,
+      "endMs": 168040,
+      "timestampMs": 168000,
+      "confidence": 1
+    },
+    {
+      "text": " más.",
+      "startMs": 168080,
+      "endMs": 168440,
+      "timestampMs": 168260,
+      "confidence": 1
+    },
+    {
+      "text": " Al",
+      "startMs": 168920,
+      "endMs": 169000,
+      "timestampMs": 168960,
+      "confidence": 1
+    },
+    {
+      "text": " mismo",
+      "startMs": 169080,
+      "endMs": 169240,
+      "timestampMs": 169160,
+      "confidence": 1
+    },
+    {
+      "text": " tiempo,",
+      "startMs": 169320,
+      "endMs": 169880,
+      "timestampMs": 169600,
+      "confidence": 1
+    },
+    {
+      "text": " pierde",
+      "startMs": 169933,
+      "endMs": 170200,
+      "timestampMs": 170067,
+      "confidence": 1
+    },
+    {
+      "text": " conexión",
+      "startMs": 170280,
+      "endMs": 170680,
+      "timestampMs": 170480,
+      "confidence": 1
+    },
+    {
+      "text": " con",
+      "startMs": 170760,
+      "endMs": 170840,
+      "timestampMs": 170800,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 170880,
+      "endMs": 170920,
+      "timestampMs": 170900,
+      "confidence": 1
+    },
+    {
+      "text": " corteza",
+      "startMs": 171000,
+      "endMs": 171400,
+      "timestampMs": 171200,
+      "confidence": 1
+    },
+    {
+      "text": " prefrontal,",
+      "startMs": 171520,
+      "endMs": 172360,
+      "timestampMs": 171940,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 172440,
+      "endMs": 172520,
+      "timestampMs": 172480,
+      "confidence": 1
+    },
+    {
+      "text": " región",
+      "startMs": 172600,
+      "endMs": 172920,
+      "timestampMs": 172760,
+      "confidence": 1
+    },
+    {
+      "text": " que",
+      "startMs": 173000,
+      "endMs": 173080,
+      "timestampMs": 173040,
+      "confidence": 1
+    },
+    {
+      "text": " pone",
+      "startMs": 173160,
+      "endMs": 173320,
+      "timestampMs": 173240,
+      "confidence": 1
+    },
+    {
+      "text": " el",
+      "startMs": 173360,
+      "endMs": 173400,
+      "timestampMs": 173380,
+      "confidence": 1
+    },
+    {
+      "text": " freno",
+      "startMs": 173480,
+      "endMs": 173800,
+      "timestampMs": 173640,
+      "confidence": 1
+    },
+    {
+      "text": " racional.",
+      "startMs": 173880,
+      "endMs": 174840,
+      "timestampMs": 174360,
+      "confidence": 1
+    },
+    {
+      "text": " Sin",
+      "startMs": 174960,
+      "endMs": 175080,
+      "timestampMs": 175020,
+      "confidence": 1
+    },
+    {
+      "text": " ese",
+      "startMs": 175200,
+      "endMs": 175320,
+      "timestampMs": 175260,
+      "confidence": 1
+    },
+    {
+      "text": " filtro,",
+      "startMs": 175560,
+      "endMs": 175960,
+      "timestampMs": 175760,
+      "confidence": 1
+    },
+    {
+      "text": " un",
+      "startMs": 176040,
+      "endMs": 176120,
+      "timestampMs": 176080,
+      "confidence": 1
+    },
+    {
+      "text": " comentario",
+      "startMs": 176200,
+      "endMs": 176680,
+      "timestampMs": 176440,
+      "confidence": 1
+    },
+    {
+      "text": " neutro",
+      "startMs": 176760,
+      "endMs": 177160,
+      "timestampMs": 176960,
+      "confidence": 1
+    },
+    {
+      "text": " parece",
+      "startMs": 177320,
+      "endMs": 177640,
+      "timestampMs": 177480,
+      "confidence": 1
+    },
+    {
+      "text": " hostil.",
+      "startMs": 177760,
+      "endMs": 178400,
+      "timestampMs": 178080,
+      "confidence": 1
+    },
+    {
+      "text": " Matute",
+      "startMs": 178680,
+      "endMs": 179160,
+      "timestampMs": 178920,
+      "confidence": 1
+    },
+    {
+      "text": " vuelve",
+      "startMs": 179200,
+      "endMs": 179480,
+      "timestampMs": 179340,
+      "confidence": 1
+    },
+    {
+      "text": " a",
+      "startMs": 179520,
+      "endMs": 179560,
+      "timestampMs": 179540,
+      "confidence": 1
+    },
+    {
+      "text": " mirar",
+      "startMs": 179640,
+      "endMs": 179800,
+      "timestampMs": 179720,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 179880,
+      "endMs": 179960,
+      "timestampMs": 179920,
+      "confidence": 1
+    },
+    {
+      "text": " pantalla,",
+      "startMs": 180040,
+      "endMs": 180680,
+      "timestampMs": 180360,
+      "confidence": 1
+    },
+    {
+      "text": " convencido",
+      "startMs": 180800,
+      "endMs": 181400,
+      "timestampMs": 181100,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 181440,
+      "endMs": 181480,
+      "timestampMs": 181460,
+      "confidence": 1
+    },
+    {
+      "text": " que",
+      "startMs": 181560,
+      "endMs": 181640,
+      "timestampMs": 181600,
+      "confidence": 1
+    },
+    {
+      "text": " están",
+      "startMs": 181720,
+      "endMs": 181880,
+      "timestampMs": 181800,
+      "confidence": 1
+    },
+    {
+      "text": " en",
+      "startMs": 181920,
+      "endMs": 181960,
+      "timestampMs": 181940,
+      "confidence": 1
+    },
+    {
+      "text": " su",
+      "startMs": 182040,
+      "endMs": 182120,
+      "timestampMs": 182080,
+      "confidence": 1
+    },
+    {
+      "text": " contra.",
+      "startMs": 182200,
+      "endMs": 183080,
+      "timestampMs": 182640,
+      "confidence": 1
+    },
+    {
+      "text": " Esa",
+      "startMs": 183120,
+      "endMs": 183320,
+      "timestampMs": 183220,
+      "confidence": 1
+    },
+    {
+      "text": " noche",
+      "startMs": 183400,
+      "endMs": 183800,
+      "timestampMs": 183600,
+      "confidence": 1
+    },
+    {
+      "text": " deja",
+      "startMs": 183880,
+      "endMs": 184120,
+      "timestampMs": 184000,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 184200,
+      "endMs": 184280,
+      "timestampMs": 184240,
+      "confidence": 1
+    },
+    {
+      "text": " luz",
+      "startMs": 184320,
+      "endMs": 184440,
+      "timestampMs": 184380,
+      "confidence": 1
+    },
+    {
+      "text": " prendida,",
+      "startMs": 184520,
+      "endMs": 185400,
+      "timestampMs": 184960,
+      "confidence": 1
+    },
+    {
+      "text": " pero",
+      "startMs": 185480,
+      "endMs": 185600,
+      "timestampMs": 185540,
+      "confidence": 1
+    },
+    {
+      "text": " desde",
+      "startMs": 185640,
+      "endMs": 185800,
+      "timestampMs": 185720,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 185880,
+      "endMs": 185960,
+      "timestampMs": 185920,
+      "confidence": 1
+    },
+    {
+      "text": " cocina",
+      "startMs": 186040,
+      "endMs": 186520,
+      "timestampMs": 186280,
+      "confidence": 1
+    },
+    {
+      "text": " escucha",
+      "startMs": 186760,
+      "endMs": 187240,
+      "timestampMs": 187000,
+      "confidence": 1
+    },
+    {
+      "text": " que",
+      "startMs": 187320,
+      "endMs": 187400,
+      "timestampMs": 187360,
+      "confidence": 1
+    },
+    {
+      "text": " alguien",
+      "startMs": 187520,
+      "endMs": 187880,
+      "timestampMs": 187700,
+      "confidence": 1
+    },
+    {
+      "text": " lo",
+      "startMs": 187960,
+      "endMs": 188040,
+      "timestampMs": 188000,
+      "confidence": 1
+    },
+    {
+      "text": " llama",
+      "startMs": 188120,
+      "endMs": 188440,
+      "timestampMs": 188280,
+      "confidence": 1
+    },
+    {
+      "text": " por",
+      "startMs": 188480,
+      "endMs": 188520,
+      "timestampMs": 188500,
+      "confidence": 1
+    },
+    {
+      "text": " su",
+      "startMs": 188600,
+      "endMs": 188760,
+      "timestampMs": 188680,
+      "confidence": 1
+    },
+    {
+      "text": " nombre.",
+      "startMs": 188960,
+      "endMs": 189720,
+      "timestampMs": 189340,
+      "confidence": 1
+    },
+    {
+      "text": " Entra",
+      "startMs": 190380,
+      "endMs": 190700,
+      "timestampMs": 190540,
+      "confidence": 1
+    },
+    {
+      "text": " despacio",
+      "startMs": 190820,
+      "endMs": 191180,
+      "timestampMs": 191000,
+      "confidence": 1
+    },
+    {
+      "text": " a",
+      "startMs": 191220,
+      "endMs": 191260,
+      "timestampMs": 191240,
+      "confidence": 1
+    },
+    {
+      "text": " revisar.",
+      "startMs": 191340,
+      "endMs": 191900,
+      "timestampMs": 191620,
+      "confidence": 1
+    },
+    {
+      "text": " No",
+      "startMs": 192380,
+      "endMs": 192460,
+      "timestampMs": 192420,
+      "confidence": 1
+    },
+    {
+      "text": " hay",
+      "startMs": 192540,
+      "endMs": 192620,
+      "timestampMs": 192580,
+      "confidence": 1
+    },
+    {
+      "text": " nadie:",
+      "startMs": 192740,
+      "endMs": 193500,
+      "timestampMs": 193120,
+      "confidence": 1
+    },
+    {
+      "text": " solo",
+      "startMs": 193540,
+      "endMs": 193740,
+      "timestampMs": 193640,
+      "confidence": 1
+    },
+    {
+      "text": " el",
+      "startMs": 193780,
+      "endMs": 193820,
+      "timestampMs": 193800,
+      "confidence": 1
+    },
+    {
+      "text": " motor",
+      "startMs": 193900,
+      "endMs": 194220,
+      "timestampMs": 194060,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 194300,
+      "endMs": 194380,
+      "timestampMs": 194340,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 194420,
+      "endMs": 194460,
+      "timestampMs": 194440,
+      "confidence": 1
+    },
+    {
+      "text": " heladera",
+      "startMs": 194540,
+      "endMs": 194940,
+      "timestampMs": 194740,
+      "confidence": 1
+    },
+    {
+      "text": " zumbando.",
+      "startMs": 194980,
+      "endMs": 195900,
+      "timestampMs": 195440,
+      "confidence": 1
+    },
+    {
+      "text": " De",
+      "startMs": 196220,
+      "endMs": 196300,
+      "timestampMs": 196260,
+      "confidence": 1
+    },
+    {
+      "text": " golpe",
+      "startMs": 196340,
+      "endMs": 196620,
+      "timestampMs": 196480,
+      "confidence": 1
+    },
+    {
+      "text": " siente",
+      "startMs": 196700,
+      "endMs": 196940,
+      "timestampMs": 196820,
+      "confidence": 1
+    },
+    {
+      "text": " que",
+      "startMs": 197020,
+      "endMs": 197100,
+      "timestampMs": 197060,
+      "confidence": 1
+    },
+    {
+      "text": " algo",
+      "startMs": 197220,
+      "endMs": 197340,
+      "timestampMs": 197280,
+      "confidence": 1
+    },
+    {
+      "text": " le",
+      "startMs": 197420,
+      "endMs": 197500,
+      "timestampMs": 197460,
+      "confidence": 1
+    },
+    {
+      "text": " camina",
+      "startMs": 197580,
+      "endMs": 197820,
+      "timestampMs": 197700,
+      "confidence": 1
+    },
+    {
+      "text": " por",
+      "startMs": 197900,
+      "endMs": 197980,
+      "timestampMs": 197940,
+      "confidence": 1
+    },
+    {
+      "text": " el",
+      "startMs": 198020,
+      "endMs": 198060,
+      "timestampMs": 198040,
+      "confidence": 1
+    },
+    {
+      "text": " brazo,",
+      "startMs": 198140,
+      "endMs": 198780,
+      "timestampMs": 198460,
+      "confidence": 1
+    },
+    {
+      "text": " se",
+      "startMs": 198860,
+      "endMs": 198940,
+      "timestampMs": 198900,
+      "confidence": 1
+    },
+    {
+      "text": " sacude",
+      "startMs": 199020,
+      "endMs": 199420,
+      "timestampMs": 199220,
+      "confidence": 1
+    },
+    {
+      "text": " desesperado",
+      "startMs": 199500,
+      "endMs": 200140,
+      "timestampMs": 199820,
+      "confidence": 1
+    },
+    {
+      "text": " y",
+      "startMs": 200460,
+      "endMs": 200540,
+      "timestampMs": 200500,
+      "confidence": 1
+    },
+    {
+      "text": " no",
+      "startMs": 200580,
+      "endMs": 200620,
+      "timestampMs": 200600,
+      "confidence": 1
+    },
+    {
+      "text": " tiene",
+      "startMs": 200700,
+      "endMs": 200940,
+      "timestampMs": 200820,
+      "confidence": 1
+    },
+    {
+      "text": " nada.",
+      "startMs": 201020,
+      "endMs": 201660,
+      "timestampMs": 201340,
+      "confidence": 1
+    },
+    {
+      "text": " Ya",
+      "startMs": 201980,
+      "endMs": 202140,
+      "timestampMs": 202060,
+      "confidence": 1
+    },
+    {
+      "text": " no",
+      "startMs": 202220,
+      "endMs": 202300,
+      "timestampMs": 202260,
+      "confidence": 1
+    },
+    {
+      "text": " es",
+      "startMs": 202380,
+      "endMs": 202460,
+      "timestampMs": 202420,
+      "confidence": 1
+    },
+    {
+      "text": " solo",
+      "startMs": 202500,
+      "endMs": 202700,
+      "timestampMs": 202600,
+      "confidence": 1
+    },
+    {
+      "text": " una",
+      "startMs": 202780,
+      "endMs": 202940,
+      "timestampMs": 202860,
+      "confidence": 1
+    },
+    {
+      "text": " sombra",
+      "startMs": 202980,
+      "endMs": 203260,
+      "timestampMs": 203120,
+      "confidence": 1
+    },
+    {
+      "text": " confusa.",
+      "startMs": 203340,
+      "endMs": 203980,
+      "timestampMs": 203660,
+      "confidence": 1
+    },
+    {
+      "text": " Ahora",
+      "startMs": 204380,
+      "endMs": 204780,
+      "timestampMs": 204580,
+      "confidence": 1
+    },
+    {
+      "text": " su",
+      "startMs": 204940,
+      "endMs": 205020,
+      "timestampMs": 204980,
+      "confidence": 1
+    },
+    {
+      "text": " cerebro",
+      "startMs": 205100,
+      "endMs": 205500,
+      "timestampMs": 205300,
+      "confidence": 1
+    },
+    {
+      "text": " genera",
+      "startMs": 205580,
+      "endMs": 205900,
+      "timestampMs": 205740,
+      "confidence": 1
+    },
+    {
+      "text": " percepciones",
+      "startMs": 206020,
+      "endMs": 206620,
+      "timestampMs": 206320,
+      "confidence": 1
+    },
+    {
+      "text": " que",
+      "startMs": 206700,
+      "endMs": 206780,
+      "timestampMs": 206740,
+      "confidence": 1
+    },
+    {
+      "text": " no",
+      "startMs": 206860,
+      "endMs": 206940,
+      "timestampMs": 206900,
+      "confidence": 1
+    },
+    {
+      "text": " existen.",
+      "startMs": 207020,
+      "endMs": 207940,
+      "timestampMs": 207480,
+      "confidence": 1
+    },
+    {
+      "text": " Tras",
+      "startMs": 208220,
+      "endMs": 208460,
+      "timestampMs": 208340,
+      "confidence": 1
+    },
+    {
+      "text": " tantos",
+      "startMs": 208540,
+      "endMs": 208860,
+      "timestampMs": 208700,
+      "confidence": 1
+    },
+    {
+      "text": " días",
+      "startMs": 208940,
+      "endMs": 209100,
+      "timestampMs": 209020,
+      "confidence": 1
+    },
+    {
+      "text": " despierto,",
+      "startMs": 209180,
+      "endMs": 209980,
+      "timestampMs": 209580,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 210060,
+      "endMs": 210140,
+      "timestampMs": 210100,
+      "confidence": 1
+    },
+    {
+      "text": " frontera",
+      "startMs": 210220,
+      "endMs": 210620,
+      "timestampMs": 210420,
+      "confidence": 1
+    },
+    {
+      "text": " entre",
+      "startMs": 210740,
+      "endMs": 210860,
+      "timestampMs": 210800,
+      "confidence": 1
+    },
+    {
+      "text": " estar",
+      "startMs": 211020,
+      "endMs": 211180,
+      "timestampMs": 211100,
+      "confidence": 1
+    },
+    {
+      "text": " despierto",
+      "startMs": 211300,
+      "endMs": 211740,
+      "timestampMs": 211520,
+      "confidence": 1
+    },
+    {
+      "text": " y",
+      "startMs": 211767,
+      "endMs": 211793,
+      "timestampMs": 211780,
+      "confidence": 1
+    },
+    {
+      "text": " soñar",
+      "startMs": 211820,
+      "endMs": 212220,
+      "timestampMs": 212020,
+      "confidence": 1
+    },
+    {
+      "text": " se",
+      "startMs": 212540,
+      "endMs": 212620,
+      "timestampMs": 212580,
+      "confidence": 1
+    },
+    {
+      "text": " rompe.",
+      "startMs": 212700,
+      "endMs": 213180,
+      "timestampMs": 212940,
+      "confidence": 1
+    },
+    {
+      "text": " Pequeños",
+      "startMs": 213660,
+      "endMs": 214060,
+      "timestampMs": 213860,
+      "confidence": 1
+    },
+    {
+      "text": " fragmentos",
+      "startMs": 214140,
+      "endMs": 214620,
+      "timestampMs": 214380,
+      "confidence": 1
+    },
+    {
+      "text": " parecidos",
+      "startMs": 214700,
+      "endMs": 215180,
+      "timestampMs": 214940,
+      "confidence": 1
+    },
+    {
+      "text": " a",
+      "startMs": 215220,
+      "endMs": 215260,
+      "timestampMs": 215240,
+      "confidence": 1
+    },
+    {
+      "text": " los",
+      "startMs": 215340,
+      "endMs": 215420,
+      "timestampMs": 215380,
+      "confidence": 1
+    },
+    {
+      "text": " sueños",
+      "startMs": 215460,
+      "endMs": 215820,
+      "timestampMs": 215640,
+      "confidence": 1
+    },
+    {
+      "text": " se",
+      "startMs": 215940,
+      "endMs": 216060,
+      "timestampMs": 216000,
+      "confidence": 1
+    },
+    {
+      "text": " filtran",
+      "startMs": 216180,
+      "endMs": 216540,
+      "timestampMs": 216360,
+      "confidence": 1
+    },
+    {
+      "text": " en",
+      "startMs": 216620,
+      "endMs": 216700,
+      "timestampMs": 216660,
+      "confidence": 1
+    },
+    {
+      "text": " plena",
+      "startMs": 216740,
+      "endMs": 216940,
+      "timestampMs": 216840,
+      "confidence": 1
+    },
+    {
+      "text": " vigilia:",
+      "startMs": 217020,
+      "endMs": 218060,
+      "timestampMs": 217540,
+      "confidence": 1
+    },
+    {
+      "text": " el",
+      "startMs": 218100,
+      "endMs": 218140,
+      "timestampMs": 218120,
+      "confidence": 1
+    },
+    {
+      "text": " cerebro",
+      "startMs": 218220,
+      "endMs": 218620,
+      "timestampMs": 218420,
+      "confidence": 1
+    },
+    {
+      "text": " proyecta",
+      "startMs": 218740,
+      "endMs": 219100,
+      "timestampMs": 218920,
+      "confidence": 1
+    },
+    {
+      "text": " voces",
+      "startMs": 219180,
+      "endMs": 219740,
+      "timestampMs": 219460,
+      "confidence": 1
+    },
+    {
+      "text": " o",
+      "startMs": 219820,
+      "endMs": 219900,
+      "timestampMs": 219860,
+      "confidence": 1
+    },
+    {
+      "text": " sensaciones",
+      "startMs": 219940,
+      "endMs": 220540,
+      "timestampMs": 220240,
+      "confidence": 1
+    },
+    {
+      "text": " en",
+      "startMs": 220620,
+      "endMs": 220700,
+      "timestampMs": 220660,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 220740,
+      "endMs": 220780,
+      "timestampMs": 220760,
+      "confidence": 1
+    },
+    {
+      "text": " piel",
+      "startMs": 220940,
+      "endMs": 221100,
+      "timestampMs": 221020,
+      "confidence": 1
+    },
+    {
+      "text": " como",
+      "startMs": 221180,
+      "endMs": 221340,
+      "timestampMs": 221260,
+      "confidence": 1
+    },
+    {
+      "text": " si",
+      "startMs": 221420,
+      "endMs": 221500,
+      "timestampMs": 221460,
+      "confidence": 1
+    },
+    {
+      "text": " vinieran",
+      "startMs": 221580,
+      "endMs": 221980,
+      "timestampMs": 221780,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 222020,
+      "endMs": 222060,
+      "timestampMs": 222040,
+      "confidence": 1
+    },
+    {
+      "text": " afuera.",
+      "startMs": 222180,
+      "endMs": 222860,
+      "timestampMs": 222520,
+      "confidence": 1
+    },
+    {
+      "text": " Matute",
+      "startMs": 223180,
+      "endMs": 223660,
+      "timestampMs": 223420,
+      "confidence": 1
+    },
+    {
+      "text": " desenchufa",
+      "startMs": 223740,
+      "endMs": 224220,
+      "timestampMs": 223980,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 224300,
+      "endMs": 224380,
+      "timestampMs": 224340,
+      "confidence": 1
+    },
+    {
+      "text": " heladera",
+      "startMs": 224420,
+      "endMs": 224780,
+      "timestampMs": 224600,
+      "confidence": 1
+    },
+    {
+      "text": " para",
+      "startMs": 224860,
+      "endMs": 225020,
+      "timestampMs": 224940,
+      "confidence": 1
+    },
+    {
+      "text": " callar",
+      "startMs": 225140,
+      "endMs": 225340,
+      "timestampMs": 225240,
+      "confidence": 1
+    },
+    {
+      "text": " el",
+      "startMs": 225420,
+      "endMs": 225500,
+      "timestampMs": 225460,
+      "confidence": 1
+    },
+    {
+      "text": " ruido,",
+      "startMs": 225540,
+      "endMs": 226060,
+      "timestampMs": 225800,
+      "confidence": 1
+    },
+    {
+      "text": " pero",
+      "startMs": 226140,
+      "endMs": 226300,
+      "timestampMs": 226220,
+      "confidence": 1
+    },
+    {
+      "text": " sigue",
+      "startMs": 226380,
+      "endMs": 226620,
+      "timestampMs": 226500,
+      "confidence": 1
+    },
+    {
+      "text": " buscando",
+      "startMs": 226700,
+      "endMs": 227100,
+      "timestampMs": 226900,
+      "confidence": 1
+    },
+    {
+      "text": " quién",
+      "startMs": 227260,
+      "endMs": 227420,
+      "timestampMs": 227340,
+      "confidence": 1
+    },
+    {
+      "text": " le",
+      "startMs": 227500,
+      "endMs": 227580,
+      "timestampMs": 227540,
+      "confidence": 1
+    },
+    {
+      "text": " habló.",
+      "startMs": 227660,
+      "endMs": 227980,
+      "timestampMs": 227820,
+      "confidence": 1
+    },
+    {
+      "text": " Para",
+      "startMs": 228540,
+      "endMs": 228700,
+      "timestampMs": 228620,
+      "confidence": 1
+    },
+    {
+      "text": " el",
+      "startMs": 228740,
+      "endMs": 228780,
+      "timestampMs": 228760,
+      "confidence": 1
+    },
+    {
+      "text": " séptimo",
+      "startMs": 228860,
+      "endMs": 229260,
+      "timestampMs": 229060,
+      "confidence": 1
+    },
+    {
+      "text": " día,",
+      "startMs": 229340,
+      "endMs": 229820,
+      "timestampMs": 229580,
+      "confidence": 1
+    },
+    {
+      "text": " se",
+      "startMs": 229900,
+      "endMs": 229980,
+      "timestampMs": 229940,
+      "confidence": 1
+    },
+    {
+      "text": " mira",
+      "startMs": 230060,
+      "endMs": 230220,
+      "timestampMs": 230140,
+      "confidence": 1
+    },
+    {
+      "text": " al",
+      "startMs": 230260,
+      "endMs": 230300,
+      "timestampMs": 230280,
+      "confidence": 1
+    },
+    {
+      "text": " espejo",
+      "startMs": 230380,
+      "endMs": 230780,
+      "timestampMs": 230580,
+      "confidence": 1
+    },
+    {
+      "text": " y",
+      "startMs": 230820,
+      "endMs": 230860,
+      "timestampMs": 230840,
+      "confidence": 1
+    },
+    {
+      "text": " siente",
+      "startMs": 230940,
+      "endMs": 231180,
+      "timestampMs": 231060,
+      "confidence": 1
+    },
+    {
+      "text": " que",
+      "startMs": 231260,
+      "endMs": 231340,
+      "timestampMs": 231300,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 231380,
+      "endMs": 231420,
+      "timestampMs": 231400,
+      "confidence": 1
+    },
+    {
+      "text": " persona",
+      "startMs": 231500,
+      "endMs": 231900,
+      "timestampMs": 231700,
+      "confidence": 1
+    },
+    {
+      "text": " del",
+      "startMs": 231980,
+      "endMs": 232060,
+      "timestampMs": 232020,
+      "confidence": 1
+    },
+    {
+      "text": " reflejo",
+      "startMs": 232140,
+      "endMs": 232620,
+      "timestampMs": 232380,
+      "confidence": 1
+    },
+    {
+      "text": " no",
+      "startMs": 232700,
+      "endMs": 232860,
+      "timestampMs": 232780,
+      "confidence": 1
+    },
+    {
+      "text": " es",
+      "startMs": 232980,
+      "endMs": 233100,
+      "timestampMs": 233040,
+      "confidence": 1
+    },
+    {
+      "text": " él,",
+      "startMs": 233220,
+      "endMs": 233660,
+      "timestampMs": 233440,
+      "confidence": 1
+    },
+    {
+      "text": " sino",
+      "startMs": 233700,
+      "endMs": 233900,
+      "timestampMs": 233800,
+      "confidence": 1
+    },
+    {
+      "text": " un",
+      "startMs": 233980,
+      "endMs": 234060,
+      "timestampMs": 234020,
+      "confidence": 1
+    },
+    {
+      "text": " extraño.",
+      "startMs": 234260,
+      "endMs": 234780,
+      "timestampMs": 234520,
+      "confidence": 1
+    },
+    {
+      "text": " ¿Alguna",
+      "startMs": 235340,
+      "endMs": 235660,
+      "timestampMs": 235500,
+      "confidence": 1
+    },
+    {
+      "text": " vez",
+      "startMs": 235740,
+      "endMs": 235900,
+      "timestampMs": 235820,
+      "confidence": 1
+    },
+    {
+      "text": " dormiste",
+      "startMs": 235940,
+      "endMs": 236380,
+      "timestampMs": 236160,
+      "confidence": 1
+    },
+    {
+      "text": " tan",
+      "startMs": 236540,
+      "endMs": 236700,
+      "timestampMs": 236620,
+      "confidence": 1
+    },
+    {
+      "text": " poco",
+      "startMs": 236860,
+      "endMs": 237020,
+      "timestampMs": 236940,
+      "confidence": 1
+    },
+    {
+      "text": " que",
+      "startMs": 237100,
+      "endMs": 237180,
+      "timestampMs": 237140,
+      "confidence": 1
+    },
+    {
+      "text": " te",
+      "startMs": 237260,
+      "endMs": 237340,
+      "timestampMs": 237300,
+      "confidence": 1
+    },
+    {
+      "text": " sentiste",
+      "startMs": 237420,
+      "endMs": 237820,
+      "timestampMs": 237620,
+      "confidence": 1
+    },
+    {
+      "text": " raro,",
+      "startMs": 237900,
+      "endMs": 238540,
+      "timestampMs": 238220,
+      "confidence": 1
+    },
+    {
+      "text": " como",
+      "startMs": 238660,
+      "endMs": 238780,
+      "timestampMs": 238720,
+      "confidence": 1
+    },
+    {
+      "text": " afuera",
+      "startMs": 238900,
+      "endMs": 239260,
+      "timestampMs": 239080,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 239300,
+      "endMs": 239340,
+      "timestampMs": 239320,
+      "confidence": 1
+    },
+    {
+      "text": " tu",
+      "startMs": 239420,
+      "endMs": 239500,
+      "timestampMs": 239460,
+      "confidence": 1
+    },
+    {
+      "text": " propio",
+      "startMs": 239580,
+      "endMs": 239820,
+      "timestampMs": 239700,
+      "confidence": 1
+    },
+    {
+      "text": " cuerpo?",
+      "startMs": 239900,
+      "endMs": 240380,
+      "timestampMs": 240140,
+      "confidence": 1
+    },
+    {
+      "text": " Eso",
+      "startMs": 240940,
+      "endMs": 241340,
+      "timestampMs": 241140,
+      "confidence": 1
+    },
+    {
+      "text": " se",
+      "startMs": 241500,
+      "endMs": 241580,
+      "timestampMs": 241540,
+      "confidence": 1
+    },
+    {
+      "text": " llama",
+      "startMs": 241660,
+      "endMs": 241820,
+      "timestampMs": 241740,
+      "confidence": 1
+    },
+    {
+      "text": " despersonalización.",
+      "startMs": 241980,
+      "endMs": 243420,
+      "timestampMs": 242700,
+      "confidence": 1
+    },
+    {
+      "text": " Y",
+      "startMs": 243660,
+      "endMs": 243740,
+      "timestampMs": 243700,
+      "confidence": 1
+    },
+    {
+      "text": " acá",
+      "startMs": 243820,
+      "endMs": 244140,
+      "timestampMs": 243980,
+      "confidence": 1
+    },
+    {
+      "text": " pasa",
+      "startMs": 244300,
+      "endMs": 244540,
+      "timestampMs": 244420,
+      "confidence": 1
+    },
+    {
+      "text": " lo",
+      "startMs": 244620,
+      "endMs": 244700,
+      "timestampMs": 244660,
+      "confidence": 1
+    },
+    {
+      "text": " más",
+      "startMs": 244780,
+      "endMs": 244940,
+      "timestampMs": 244860,
+      "confidence": 1
+    },
+    {
+      "text": " peligroso:",
+      "startMs": 245020,
+      "endMs": 246140,
+      "timestampMs": 245580,
+      "confidence": 1
+    },
+    {
+      "text": " los",
+      "startMs": 246220,
+      "endMs": 246300,
+      "timestampMs": 246260,
+      "confidence": 1
+    },
+    {
+      "text": " primeros",
+      "startMs": 246380,
+      "endMs": 246700,
+      "timestampMs": 246540,
+      "confidence": 1
+    },
+    {
+      "text": " días",
+      "startMs": 246780,
+      "endMs": 247020,
+      "timestampMs": 246900,
+      "confidence": 1
+    },
+    {
+      "text": " dudás",
+      "startMs": 247060,
+      "endMs": 247420,
+      "timestampMs": 247240,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 247460,
+      "endMs": 247500,
+      "timestampMs": 247480,
+      "confidence": 1
+    },
+    {
+      "text": " lo",
+      "startMs": 247580,
+      "endMs": 247620,
+      "timestampMs": 247600,
+      "confidence": 1
+    },
+    {
+      "text": " que",
+      "startMs": 247660,
+      "endMs": 247740,
+      "timestampMs": 247700,
+      "confidence": 1
+    },
+    {
+      "text": " ves,",
+      "startMs": 247820,
+      "endMs": 248380,
+      "timestampMs": 248100,
+      "confidence": 1
+    },
+    {
+      "text": " pero",
+      "startMs": 248460,
+      "endMs": 248580,
+      "timestampMs": 248520,
+      "confidence": 1
+    },
+    {
+      "text": " cuando",
+      "startMs": 248620,
+      "endMs": 248860,
+      "timestampMs": 248740,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 248900,
+      "endMs": 248940,
+      "timestampMs": 248920,
+      "confidence": 1
+    },
+    {
+      "text": " falta",
+      "startMs": 249020,
+      "endMs": 249340,
+      "timestampMs": 249180,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 249380,
+      "endMs": 249420,
+      "timestampMs": 249400,
+      "confidence": 1
+    },
+    {
+      "text": " sueño",
+      "startMs": 249500,
+      "endMs": 249740,
+      "timestampMs": 249620,
+      "confidence": 1
+    },
+    {
+      "text": " avanza,",
+      "startMs": 249820,
+      "endMs": 250620,
+      "timestampMs": 250220,
+      "confidence": 1
+    },
+    {
+      "text": " el",
+      "startMs": 250700,
+      "endMs": 250780,
+      "timestampMs": 250740,
+      "confidence": 1
+    },
+    {
+      "text": " cerebro",
+      "startMs": 250860,
+      "endMs": 251260,
+      "timestampMs": 251060,
+      "confidence": 1
+    },
+    {
+      "text": " pierde",
+      "startMs": 251340,
+      "endMs": 251660,
+      "timestampMs": 251500,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 251700,
+      "endMs": 251740,
+      "timestampMs": 251720,
+      "confidence": 1
+    },
+    {
+      "text": " capacidad",
+      "startMs": 251820,
+      "endMs": 252300,
+      "timestampMs": 252060,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 252380,
+      "endMs": 252460,
+      "timestampMs": 252420,
+      "confidence": 1
+    },
+    {
+      "text": " cuestionar",
+      "startMs": 252500,
+      "endMs": 252940,
+      "timestampMs": 252720,
+      "confidence": 1
+    },
+    {
+      "text": " sus",
+      "startMs": 253020,
+      "endMs": 253180,
+      "timestampMs": 253100,
+      "confidence": 1
+    },
+    {
+      "text": " errores",
+      "startMs": 253300,
+      "endMs": 253740,
+      "timestampMs": 253520,
+      "confidence": 1
+    },
+    {
+      "text": " y",
+      "startMs": 253780,
+      "endMs": 253820,
+      "timestampMs": 253800,
+      "confidence": 1
+    },
+    {
+      "text": " toma",
+      "startMs": 253980,
+      "endMs": 254220,
+      "timestampMs": 254100,
+      "confidence": 1
+    },
+    {
+      "text": " el",
+      "startMs": 254260,
+      "endMs": 254300,
+      "timestampMs": 254280,
+      "confidence": 1
+    },
+    {
+      "text": " delirio",
+      "startMs": 254420,
+      "endMs": 254780,
+      "timestampMs": 254600,
+      "confidence": 1
+    },
+    {
+      "text": " como",
+      "startMs": 254900,
+      "endMs": 255020,
+      "timestampMs": 254960,
+      "confidence": 1
+    },
+    {
+      "text": " real.",
+      "startMs": 255100,
+      "endMs": 255500,
+      "timestampMs": 255300,
+      "confidence": 1
+    },
+    {
+      "text": " Matute",
+      "startMs": 256140,
+      "endMs": 256540,
+      "timestampMs": 256340,
+      "confidence": 1
+    },
+    {
+      "text": " tapa",
+      "startMs": 256700,
+      "endMs": 256940,
+      "timestampMs": 256820,
+      "confidence": 1
+    },
+    {
+      "text": " el",
+      "startMs": 256980,
+      "endMs": 257020,
+      "timestampMs": 257000,
+      "confidence": 1
+    },
+    {
+      "text": " espejo",
+      "startMs": 257100,
+      "endMs": 257420,
+      "timestampMs": 257260,
+      "confidence": 1
+    },
+    {
+      "text": " con",
+      "startMs": 257500,
+      "endMs": 257580,
+      "timestampMs": 257540,
+      "confidence": 1
+    },
+    {
+      "text": " una",
+      "startMs": 257660,
+      "endMs": 257740,
+      "timestampMs": 257700,
+      "confidence": 1
+    },
+    {
+      "text": " toalla,",
+      "startMs": 257820,
+      "endMs": 258380,
+      "timestampMs": 258100,
+      "confidence": 1
+    },
+    {
+      "text": " convencido",
+      "startMs": 258500,
+      "endMs": 259020,
+      "timestampMs": 258760,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 259060,
+      "endMs": 259100,
+      "timestampMs": 259080,
+      "confidence": 1
+    },
+    {
+      "text": " que",
+      "startMs": 259180,
+      "endMs": 259340,
+      "timestampMs": 259260,
+      "confidence": 1
+    },
+    {
+      "text": " ese",
+      "startMs": 259500,
+      "endMs": 259660,
+      "timestampMs": 259580,
+      "confidence": 1
+    },
+    {
+      "text": " ni",
+      "startMs": 259740,
+      "endMs": 259820,
+      "timestampMs": 259780,
+      "confidence": 1
+    },
+    {
+      "text": " siquiera",
+      "startMs": 259900,
+      "endMs": 260300,
+      "timestampMs": 260100,
+      "confidence": 1
+    },
+    {
+      "text": " es",
+      "startMs": 260380,
+      "endMs": 260460,
+      "timestampMs": 260420,
+      "confidence": 1
+    },
+    {
+      "text": " su",
+      "startMs": 260500,
+      "endMs": 260540,
+      "timestampMs": 260520,
+      "confidence": 1
+    },
+    {
+      "text": " departamento.",
+      "startMs": 260620,
+      "endMs": 261700,
+      "timestampMs": 261160,
+      "confidence": 1
+    },
+    {
+      "text": " va",
+      "startMs": 262210,
+      "endMs": 262250,
+      "timestampMs": 262230,
+      "confidence": 1
+    },
+    {
+      "text": " a",
+      "startMs": 262330,
+      "endMs": 262383,
+      "timestampMs": 262357,
+      "confidence": 1
+    },
+    {
+      "text": " abrir",
+      "startMs": 262437,
+      "endMs": 262650,
+      "timestampMs": 262544,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 262730,
+      "endMs": 262810,
+      "timestampMs": 262770,
+      "confidence": 1
+    },
+    {
+      "text": " puerta",
+      "startMs": 262890,
+      "endMs": 263210,
+      "timestampMs": 263050,
+      "confidence": 1
+    },
+    {
+      "text": " para",
+      "startMs": 263250,
+      "endMs": 263290,
+      "timestampMs": 263270,
+      "confidence": 1
+    },
+    {
+      "text": " escapar",
+      "startMs": 263370,
+      "endMs": 263770,
+      "timestampMs": 263570,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 263850,
+      "endMs": 263930,
+      "timestampMs": 263890,
+      "confidence": 1
+    },
+    {
+      "text": " su",
+      "startMs": 264010,
+      "endMs": 264090,
+      "timestampMs": 264050,
+      "confidence": 1
+    },
+    {
+      "text": " propia",
+      "startMs": 264170,
+      "endMs": 264490,
+      "timestampMs": 264330,
+      "confidence": 1
+    },
+    {
+      "text": " cabeza…",
+      "startMs": 264570,
+      "endMs": 265530,
+      "timestampMs": 265050,
+      "confidence": 1
+    },
+    {
+      "text": " Llegamos",
+      "startMs": 266190,
+      "endMs": 266590,
+      "timestampMs": 266390,
+      "confidence": 1
+    },
+    {
+      "text": " al",
+      "startMs": 266670,
+      "endMs": 266750,
+      "timestampMs": 266710,
+      "confidence": 1
+    },
+    {
+      "text": " día",
+      "startMs": 266830,
+      "endMs": 266990,
+      "timestampMs": 266910,
+      "confidence": 1
+    },
+    {
+      "text": " once.",
+      "startMs": 267230,
+      "endMs": 267710,
+      "timestampMs": 267470,
+      "confidence": 1
+    },
+    {
+      "text": " Está",
+      "startMs": 268110,
+      "endMs": 268350,
+      "timestampMs": 268230,
+      "confidence": 1
+    },
+    {
+      "text": " en",
+      "startMs": 268390,
+      "endMs": 268430,
+      "timestampMs": 268410,
+      "confidence": 1
+    },
+    {
+      "text": " pelotas",
+      "startMs": 268590,
+      "endMs": 269150,
+      "timestampMs": 268870,
+      "confidence": 1
+    },
+    {
+      "text": " en",
+      "startMs": 269270,
+      "endMs": 269390,
+      "timestampMs": 269330,
+      "confidence": 1
+    },
+    {
+      "text": " plena",
+      "startMs": 269430,
+      "endMs": 269710,
+      "timestampMs": 269570,
+      "confidence": 1
+    },
+    {
+      "text": " calle",
+      "startMs": 269790,
+      "endMs": 270030,
+      "timestampMs": 269910,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 270070,
+      "endMs": 270110,
+      "timestampMs": 270090,
+      "confidence": 1
+    },
+    {
+      "text": " Nueva",
+      "startMs": 270190,
+      "endMs": 270430,
+      "timestampMs": 270310,
+      "confidence": 1
+    },
+    {
+      "text": " York,",
+      "startMs": 270510,
+      "endMs": 270910,
+      "timestampMs": 270710,
+      "confidence": 1
+    },
+    {
+      "text": " peleándose",
+      "startMs": 270950,
+      "endMs": 271470,
+      "timestampMs": 271210,
+      "confidence": 1
+    },
+    {
+      "text": " con",
+      "startMs": 271550,
+      "endMs": 271630,
+      "timestampMs": 271590,
+      "confidence": 1
+    },
+    {
+      "text": " un",
+      "startMs": 271670,
+      "endMs": 271710,
+      "timestampMs": 271690,
+      "confidence": 1
+    },
+    {
+      "text": " tacho",
+      "startMs": 271790,
+      "endMs": 272030,
+      "timestampMs": 271910,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 272070,
+      "endMs": 272110,
+      "timestampMs": 272090,
+      "confidence": 1
+    },
+    {
+      "text": " basura…",
+      "startMs": 272190,
+      "endMs": 273070,
+      "timestampMs": 272630,
+      "confidence": 1
+    },
+    {
+      "text": " porque",
+      "startMs": 273150,
+      "endMs": 273310,
+      "timestampMs": 273230,
+      "confidence": 1
+    },
+    {
+      "text": " está",
+      "startMs": 273350,
+      "endMs": 273470,
+      "timestampMs": 273410,
+      "confidence": 1
+    },
+    {
+      "text": " convencido",
+      "startMs": 273550,
+      "endMs": 274190,
+      "timestampMs": 273870,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 274270,
+      "endMs": 274350,
+      "timestampMs": 274310,
+      "confidence": 1
+    },
+    {
+      "text": " que",
+      "startMs": 274430,
+      "endMs": 274510,
+      "timestampMs": 274470,
+      "confidence": 1
+    },
+    {
+      "text": " un",
+      "startMs": 274550,
+      "endMs": 274590,
+      "timestampMs": 274570,
+      "confidence": 1
+    },
+    {
+      "text": " intruso",
+      "startMs": 274670,
+      "endMs": 275150,
+      "timestampMs": 274910,
+      "confidence": 1
+    },
+    {
+      "text": " se",
+      "startMs": 275230,
+      "endMs": 275310,
+      "timestampMs": 275270,
+      "confidence": 1
+    },
+    {
+      "text": " metió",
+      "startMs": 275390,
+      "endMs": 275550,
+      "timestampMs": 275470,
+      "confidence": 1
+    },
+    {
+      "text": " en",
+      "startMs": 275590,
+      "endMs": 275630,
+      "timestampMs": 275610,
+      "confidence": 1
+    },
+    {
+      "text": " su",
+      "startMs": 275710,
+      "endMs": 275790,
+      "timestampMs": 275750,
+      "confidence": 1
+    },
+    {
+      "text": " departamento.",
+      "startMs": 275950,
+      "endMs": 276830,
+      "timestampMs": 276390,
+      "confidence": 1
+    },
+    {
+      "text": " Para",
+      "startMs": 277070,
+      "endMs": 277230,
+      "timestampMs": 277150,
+      "confidence": 1
+    },
+    {
+      "text": " cualquiera",
+      "startMs": 277270,
+      "endMs": 277710,
+      "timestampMs": 277490,
+      "confidence": 1
+    },
+    {
+      "text": " que",
+      "startMs": 277790,
+      "endMs": 277870,
+      "timestampMs": 277830,
+      "confidence": 1
+    },
+    {
+      "text": " pasa,",
+      "startMs": 277910,
+      "endMs": 278430,
+      "timestampMs": 278170,
+      "confidence": 1
+    },
+    {
+      "text": " le",
+      "startMs": 278470,
+      "endMs": 278510,
+      "timestampMs": 278490,
+      "confidence": 1
+    },
+    {
+      "text": " está",
+      "startMs": 278590,
+      "endMs": 278750,
+      "timestampMs": 278670,
+      "confidence": 1
+    },
+    {
+      "text": " pegando",
+      "startMs": 278830,
+      "endMs": 279150,
+      "timestampMs": 278990,
+      "confidence": 1
+    },
+    {
+      "text": " a",
+      "startMs": 279190,
+      "endMs": 279230,
+      "timestampMs": 279210,
+      "confidence": 1
+    },
+    {
+      "text": " una",
+      "startMs": 279310,
+      "endMs": 279470,
+      "timestampMs": 279390,
+      "confidence": 1
+    },
+    {
+      "text": " lata",
+      "startMs": 279510,
+      "endMs": 279710,
+      "timestampMs": 279610,
+      "confidence": 1
+    },
+    {
+      "text": " en",
+      "startMs": 279750,
+      "endMs": 279790,
+      "timestampMs": 279770,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 279870,
+      "endMs": 279910,
+      "timestampMs": 279890,
+      "confidence": 1
+    },
+    {
+      "text": " vereda.",
+      "startMs": 279950,
+      "endMs": 280430,
+      "timestampMs": 280190,
+      "confidence": 1
+    },
+    {
+      "text": " Pero",
+      "startMs": 280830,
+      "endMs": 280990,
+      "timestampMs": 280910,
+      "confidence": 1
+    },
+    {
+      "text": " en",
+      "startMs": 281030,
+      "endMs": 281070,
+      "timestampMs": 281050,
+      "confidence": 1
+    },
+    {
+      "text": " su",
+      "startMs": 281150,
+      "endMs": 281230,
+      "timestampMs": 281190,
+      "confidence": 1
+    },
+    {
+      "text": " cabeza,",
+      "startMs": 281310,
+      "endMs": 282030,
+      "timestampMs": 281670,
+      "confidence": 1
+    },
+    {
+      "text": " sigue",
+      "startMs": 282150,
+      "endMs": 282350,
+      "timestampMs": 282250,
+      "confidence": 1
+    },
+    {
+      "text": " adentro",
+      "startMs": 282430,
+      "endMs": 282750,
+      "timestampMs": 282590,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 282830,
+      "endMs": 282910,
+      "timestampMs": 282870,
+      "confidence": 1
+    },
+    {
+      "text": " su",
+      "startMs": 282990,
+      "endMs": 283070,
+      "timestampMs": 283030,
+      "confidence": 1
+    },
+    {
+      "text": " living",
+      "startMs": 283270,
+      "endMs": 283470,
+      "timestampMs": 283370,
+      "confidence": 1
+    },
+    {
+      "text": " defendiéndose",
+      "startMs": 283590,
+      "endMs": 284350,
+      "timestampMs": 283970,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 284390,
+      "endMs": 284430,
+      "timestampMs": 284410,
+      "confidence": 1
+    },
+    {
+      "text": " una",
+      "startMs": 284510,
+      "endMs": 284670,
+      "timestampMs": 284590,
+      "confidence": 1
+    },
+    {
+      "text": " sombra.",
+      "startMs": 284750,
+      "endMs": 285470,
+      "timestampMs": 285110,
+      "confidence": 1
+    },
+    {
+      "text": " En",
+      "startMs": 285790,
+      "endMs": 285870,
+      "timestampMs": 285830,
+      "confidence": 1
+    },
+    {
+      "text": " este",
+      "startMs": 285950,
+      "endMs": 286110,
+      "timestampMs": 286030,
+      "confidence": 1
+    },
+    {
+      "text": " punto",
+      "startMs": 286190,
+      "endMs": 286430,
+      "timestampMs": 286310,
+      "confidence": 1
+    },
+    {
+      "text": " extremo,",
+      "startMs": 286510,
+      "endMs": 287310,
+      "timestampMs": 286910,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 287350,
+      "endMs": 287390,
+      "timestampMs": 287370,
+      "confidence": 1
+    },
+    {
+      "text": " falta",
+      "startMs": 287550,
+      "endMs": 287790,
+      "timestampMs": 287670,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 287870,
+      "endMs": 287950,
+      "timestampMs": 287910,
+      "confidence": 1
+    },
+    {
+      "text": " sueño",
+      "startMs": 288030,
+      "endMs": 288350,
+      "timestampMs": 288190,
+      "confidence": 1
+    },
+    {
+      "text": " desarma",
+      "startMs": 288510,
+      "endMs": 288910,
+      "timestampMs": 288710,
+      "confidence": 1
+    },
+    {
+      "text": " el",
+      "startMs": 288950,
+      "endMs": 288990,
+      "timestampMs": 288970,
+      "confidence": 1
+    },
+    {
+      "text": " contacto",
+      "startMs": 289070,
+      "endMs": 289470,
+      "timestampMs": 289270,
+      "confidence": 1
+    },
+    {
+      "text": " con",
+      "startMs": 289510,
+      "endMs": 289550,
+      "timestampMs": 289530,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 289630,
+      "endMs": 289710,
+      "timestampMs": 289670,
+      "confidence": 1
+    },
+    {
+      "text": " realidad.",
+      "startMs": 289790,
+      "endMs": 290350,
+      "timestampMs": 290070,
+      "confidence": 1
+    },
+    {
+      "text": " Después",
+      "startMs": 290830,
+      "endMs": 291070,
+      "timestampMs": 290950,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 291150,
+      "endMs": 291230,
+      "timestampMs": 291190,
+      "confidence": 1
+    },
+    {
+      "text": " tantos",
+      "startMs": 291310,
+      "endMs": 291630,
+      "timestampMs": 291470,
+      "confidence": 1
+    },
+    {
+      "text": " días",
+      "startMs": 291710,
+      "endMs": 291950,
+      "timestampMs": 291830,
+      "confidence": 1
+    },
+    {
+      "text": " sin",
+      "startMs": 292030,
+      "endMs": 292110,
+      "timestampMs": 292070,
+      "confidence": 1
+    },
+    {
+      "text": " descanso,",
+      "startMs": 292230,
+      "endMs": 292990,
+      "timestampMs": 292610,
+      "confidence": 1
+    },
+    {
+      "text": " las",
+      "startMs": 293070,
+      "endMs": 293150,
+      "timestampMs": 293110,
+      "confidence": 1
+    },
+    {
+      "text": " alucinaciones",
+      "startMs": 293230,
+      "endMs": 294030,
+      "timestampMs": 293630,
+      "confidence": 1
+    },
+    {
+      "text": " en",
+      "startMs": 294110,
+      "endMs": 294190,
+      "timestampMs": 294150,
+      "confidence": 1
+    },
+    {
+      "text": " varios",
+      "startMs": 294270,
+      "endMs": 294430,
+      "timestampMs": 294350,
+      "confidence": 1
+    },
+    {
+      "text": " sentidos,",
+      "startMs": 294510,
+      "endMs": 295310,
+      "timestampMs": 294910,
+      "confidence": 1
+    },
+    {
+      "text": " el",
+      "startMs": 295390,
+      "endMs": 295470,
+      "timestampMs": 295430,
+      "confidence": 1
+    },
+    {
+      "text": " pensamiento",
+      "startMs": 295510,
+      "endMs": 296030,
+      "timestampMs": 295770,
+      "confidence": 1
+    },
+    {
+      "text": " desorganizado",
+      "startMs": 296150,
+      "endMs": 296990,
+      "timestampMs": 296570,
+      "confidence": 1
+    },
+    {
+      "text": " y",
+      "startMs": 297030,
+      "endMs": 297070,
+      "timestampMs": 297050,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 297110,
+      "endMs": 297150,
+      "timestampMs": 297130,
+      "confidence": 1
+    },
+    {
+      "text": " paranoia",
+      "startMs": 297230,
+      "endMs": 297870,
+      "timestampMs": 297550,
+      "confidence": 1
+    },
+    {
+      "text": " se",
+      "startMs": 298030,
+      "endMs": 298190,
+      "timestampMs": 298110,
+      "confidence": 1
+    },
+    {
+      "text": " juntan",
+      "startMs": 298270,
+      "endMs": 298590,
+      "timestampMs": 298430,
+      "confidence": 1
+    },
+    {
+      "text": " en",
+      "startMs": 298670,
+      "endMs": 298750,
+      "timestampMs": 298710,
+      "confidence": 1
+    },
+    {
+      "text": " un",
+      "startMs": 298830,
+      "endMs": 298910,
+      "timestampMs": 298870,
+      "confidence": 1
+    },
+    {
+      "text": " cuadro",
+      "startMs": 298950,
+      "endMs": 299310,
+      "timestampMs": 299130,
+      "confidence": 1
+    },
+    {
+      "text": " parecido",
+      "startMs": 299390,
+      "endMs": 299790,
+      "timestampMs": 299590,
+      "confidence": 1
+    },
+    {
+      "text": " a",
+      "startMs": 299830,
+      "endMs": 299870,
+      "timestampMs": 299850,
+      "confidence": 1
+    },
+    {
+      "text": " una",
+      "startMs": 299950,
+      "endMs": 300110,
+      "timestampMs": 300030,
+      "confidence": 1
+    },
+    {
+      "text": " psicosis",
+      "startMs": 300150,
+      "endMs": 300670,
+      "timestampMs": 300410,
+      "confidence": 1
+    },
+    {
+      "text": " aguda.",
+      "startMs": 300750,
+      "endMs": 301150,
+      "timestampMs": 300950,
+      "confidence": 1
+    },
+    {
+      "text": " Su",
+      "startMs": 301630,
+      "endMs": 301710,
+      "timestampMs": 301670,
+      "confidence": 1
+    },
+    {
+      "text": " cerebro",
+      "startMs": 301790,
+      "endMs": 302270,
+      "timestampMs": 302030,
+      "confidence": 1
+    },
+    {
+      "text": " proyecta",
+      "startMs": 302390,
+      "endMs": 302790,
+      "timestampMs": 302590,
+      "confidence": 1
+    },
+    {
+      "text": " un",
+      "startMs": 302830,
+      "endMs": 302910,
+      "timestampMs": 302870,
+      "confidence": 1
+    },
+    {
+      "text": " sueño",
+      "startMs": 302950,
+      "endMs": 303230,
+      "timestampMs": 303090,
+      "confidence": 1
+    },
+    {
+      "text": " completo",
+      "startMs": 303310,
+      "endMs": 303870,
+      "timestampMs": 303590,
+      "confidence": 1
+    },
+    {
+      "text": " sobre",
+      "startMs": 303950,
+      "endMs": 304110,
+      "timestampMs": 304030,
+      "confidence": 1
+    },
+    {
+      "text": " el",
+      "startMs": 304190,
+      "endMs": 304230,
+      "timestampMs": 304210,
+      "confidence": 1
+    },
+    {
+      "text": " mundo",
+      "startMs": 304270,
+      "endMs": 304510,
+      "timestampMs": 304390,
+      "confidence": 1
+    },
+    {
+      "text": " real",
+      "startMs": 304590,
+      "endMs": 304990,
+      "timestampMs": 304790,
+      "confidence": 1
+    },
+    {
+      "text": " y",
+      "startMs": 305150,
+      "endMs": 305230,
+      "timestampMs": 305190,
+      "confidence": 1
+    },
+    {
+      "text": " ya",
+      "startMs": 305310,
+      "endMs": 305390,
+      "timestampMs": 305350,
+      "confidence": 1
+    },
+    {
+      "text": " no",
+      "startMs": 305470,
+      "endMs": 305550,
+      "timestampMs": 305510,
+      "confidence": 1
+    },
+    {
+      "text": " distingue",
+      "startMs": 305590,
+      "endMs": 306030,
+      "timestampMs": 305810,
+      "confidence": 1
+    },
+    {
+      "text": " dónde",
+      "startMs": 306110,
+      "endMs": 306350,
+      "timestampMs": 306230,
+      "confidence": 1
+    },
+    {
+      "text": " está.",
+      "startMs": 306430,
+      "endMs": 307150,
+      "timestampMs": 306790,
+      "confidence": 1
+    },
+    {
+      "text": " El",
+      "startMs": 307230,
+      "endMs": 307310,
+      "timestampMs": 307270,
+      "confidence": 1
+    },
+    {
+      "text": " golpe",
+      "startMs": 307390,
+      "endMs": 307630,
+      "timestampMs": 307510,
+      "confidence": 1
+    },
+    {
+      "text": " contra",
+      "startMs": 307710,
+      "endMs": 307950,
+      "timestampMs": 307830,
+      "confidence": 1
+    },
+    {
+      "text": " el",
+      "startMs": 307990,
+      "endMs": 308030,
+      "timestampMs": 308010,
+      "confidence": 1
+    },
+    {
+      "text": " metal",
+      "startMs": 308190,
+      "endMs": 308350,
+      "timestampMs": 308270,
+      "confidence": 1
+    },
+    {
+      "text": " frío",
+      "startMs": 308510,
+      "endMs": 308750,
+      "timestampMs": 308630,
+      "confidence": 1
+    },
+    {
+      "text": " y",
+      "startMs": 308790,
+      "endMs": 308830,
+      "timestampMs": 308810,
+      "confidence": 1
+    },
+    {
+      "text": " las",
+      "startMs": 308910,
+      "endMs": 308990,
+      "timestampMs": 308950,
+      "confidence": 1
+    },
+    {
+      "text": " luces",
+      "startMs": 309070,
+      "endMs": 309310,
+      "timestampMs": 309190,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 309390,
+      "endMs": 309443,
+      "timestampMs": 309417,
+      "confidence": 1
+    },
+    {
+      "text": " emergencia",
+      "startMs": 309497,
+      "endMs": 309950,
+      "timestampMs": 309724,
+      "confidence": 1
+    },
+    {
+      "text": " lo",
+      "startMs": 310030,
+      "endMs": 310110,
+      "timestampMs": 310070,
+      "confidence": 1
+    },
+    {
+      "text": " frenan.",
+      "startMs": 310190,
+      "endMs": 310870,
+      "timestampMs": 310530,
+      "confidence": 1
+    },
+    {
+      "text": " Lo",
+      "startMs": 311070,
+      "endMs": 311150,
+      "timestampMs": 311110,
+      "confidence": 1
+    },
+    {
+      "text": " envuelven",
+      "startMs": 311230,
+      "endMs": 311550,
+      "timestampMs": 311390,
+      "confidence": 1
+    },
+    {
+      "text": " en",
+      "startMs": 311630,
+      "endMs": 311710,
+      "timestampMs": 311670,
+      "confidence": 1
+    },
+    {
+      "text": " una",
+      "startMs": 311790,
+      "endMs": 311950,
+      "timestampMs": 311870,
+      "confidence": 1
+    },
+    {
+      "text": " manta",
+      "startMs": 311990,
+      "endMs": 312430,
+      "timestampMs": 312210,
+      "confidence": 1
+    },
+    {
+      "text": " y",
+      "startMs": 312590,
+      "endMs": 312750,
+      "timestampMs": 312670,
+      "confidence": 1
+    },
+    {
+      "text": " por",
+      "startMs": 312830,
+      "endMs": 312910,
+      "timestampMs": 312870,
+      "confidence": 1
+    },
+    {
+      "text": " fin",
+      "startMs": 313070,
+      "endMs": 313310,
+      "timestampMs": 313190,
+      "confidence": 1
+    },
+    {
+      "text": " lo",
+      "startMs": 313470,
+      "endMs": 313550,
+      "timestampMs": 313510,
+      "confidence": 1
+    },
+    {
+      "text": " llevan",
+      "startMs": 313630,
+      "endMs": 313870,
+      "timestampMs": 313750,
+      "confidence": 1
+    },
+    {
+      "text": " a",
+      "startMs": 313950,
+      "endMs": 313990,
+      "timestampMs": 313970,
+      "confidence": 1
+    },
+    {
+      "text": " dormir.",
+      "startMs": 314030,
+      "endMs": 314710,
+      "timestampMs": 314370,
+      "confidence": 1
+    },
+    {
+      "text": " Matute",
+      "startMs": 314990,
+      "endMs": 315470,
+      "timestampMs": 315230,
+      "confidence": 1
+    },
+    {
+      "text": " duerme",
+      "startMs": 315510,
+      "endMs": 315790,
+      "timestampMs": 315650,
+      "confidence": 1
+    },
+    {
+      "text": " casi",
+      "startMs": 315870,
+      "endMs": 316190,
+      "timestampMs": 316030,
+      "confidence": 1
+    },
+    {
+      "text": " quince",
+      "startMs": 316270,
+      "endMs": 316670,
+      "timestampMs": 316470,
+      "confidence": 1
+    },
+    {
+      "text": " horas",
+      "startMs": 316750,
+      "endMs": 316990,
+      "timestampMs": 316870,
+      "confidence": 1
+    },
+    {
+      "text": " seguidas.",
+      "startMs": 317070,
+      "endMs": 317910,
+      "timestampMs": 317490,
+      "confidence": 1
+    },
+    {
+      "text": " Cuando",
+      "startMs": 318110,
+      "endMs": 318350,
+      "timestampMs": 318230,
+      "confidence": 1
+    },
+    {
+      "text": " abre",
+      "startMs": 318430,
+      "endMs": 318590,
+      "timestampMs": 318510,
+      "confidence": 1
+    },
+    {
+      "text": " los",
+      "startMs": 318670,
+      "endMs": 318830,
+      "timestampMs": 318750,
+      "confidence": 1
+    },
+    {
+      "text": " ojos,",
+      "startMs": 318910,
+      "endMs": 319470,
+      "timestampMs": 319190,
+      "confidence": 1
+    },
+    {
+      "text": " los",
+      "startMs": 319550,
+      "endMs": 319630,
+      "timestampMs": 319590,
+      "confidence": 1
+    },
+    {
+      "text": " síntomas",
+      "startMs": 319670,
+      "endMs": 320110,
+      "timestampMs": 319890,
+      "confidence": 1
+    },
+    {
+      "text": " extremos",
+      "startMs": 320230,
+      "endMs": 320590,
+      "timestampMs": 320410,
+      "confidence": 1
+    },
+    {
+      "text": " desaparecieron",
+      "startMs": 320670,
+      "endMs": 321470,
+      "timestampMs": 321070,
+      "confidence": 1
+    },
+    {
+      "text": " y",
+      "startMs": 321790,
+      "endMs": 321830,
+      "timestampMs": 321810,
+      "confidence": 1
+    },
+    {
+      "text": " el",
+      "startMs": 321870,
+      "endMs": 321910,
+      "timestampMs": 321890,
+      "confidence": 1
+    },
+    {
+      "text": " perchero",
+      "startMs": 321950,
+      "endMs": 322430,
+      "timestampMs": 322190,
+      "confidence": 1
+    },
+    {
+      "text": " vuelve",
+      "startMs": 322670,
+      "endMs": 322910,
+      "timestampMs": 322790,
+      "confidence": 1
+    },
+    {
+      "text": " a",
+      "startMs": 322950,
+      "endMs": 322990,
+      "timestampMs": 322970,
+      "confidence": 1
+    },
+    {
+      "text": " ser",
+      "startMs": 323070,
+      "endMs": 323230,
+      "timestampMs": 323150,
+      "confidence": 1
+    },
+    {
+      "text": " solo",
+      "startMs": 323310,
+      "endMs": 323550,
+      "timestampMs": 323430,
+      "confidence": 1
+    },
+    {
+      "text": " un",
+      "startMs": 323590,
+      "endMs": 323630,
+      "timestampMs": 323610,
+      "confidence": 1
+    },
+    {
+      "text": " perchero.",
+      "startMs": 323750,
+      "endMs": 324430,
+      "timestampMs": 324090,
+      "confidence": 1
+    },
+    {
+      "text": " Pero",
+      "startMs": 324670,
+      "endMs": 324990,
+      "timestampMs": 324830,
+      "confidence": 1
+    },
+    {
+      "text": " ¿alcanza",
+      "startMs": 325310,
+      "endMs": 325870,
+      "timestampMs": 325590,
+      "confidence": 1
+    },
+    {
+      "text": " con",
+      "startMs": 325950,
+      "endMs": 326030,
+      "timestampMs": 325990,
+      "confidence": 1
+    },
+    {
+      "text": " dormir",
+      "startMs": 326070,
+      "endMs": 326430,
+      "timestampMs": 326250,
+      "confidence": 1
+    },
+    {
+      "text": " un",
+      "startMs": 326470,
+      "endMs": 326510,
+      "timestampMs": 326490,
+      "confidence": 1
+    },
+    {
+      "text": " montón",
+      "startMs": 326590,
+      "endMs": 326990,
+      "timestampMs": 326790,
+      "confidence": 1
+    },
+    {
+      "text": " una",
+      "startMs": 327230,
+      "endMs": 327470,
+      "timestampMs": 327350,
+      "confidence": 1
+    },
+    {
+      "text": " sola",
+      "startMs": 327550,
+      "endMs": 327790,
+      "timestampMs": 327670,
+      "confidence": 1
+    },
+    {
+      "text": " vez",
+      "startMs": 327870,
+      "endMs": 328110,
+      "timestampMs": 327990,
+      "confidence": 1
+    },
+    {
+      "text": " para",
+      "startMs": 328230,
+      "endMs": 328350,
+      "timestampMs": 328290,
+      "confidence": 1
+    },
+    {
+      "text": " recuperar",
+      "startMs": 328430,
+      "endMs": 328910,
+      "timestampMs": 328670,
+      "confidence": 1
+    },
+    {
+      "text": " todo",
+      "startMs": 329070,
+      "endMs": 329230,
+      "timestampMs": 329150,
+      "confidence": 1
+    },
+    {
+      "text": " el",
+      "startMs": 329310,
+      "endMs": 329350,
+      "timestampMs": 329330,
+      "confidence": 1
+    },
+    {
+      "text": " sueño",
+      "startMs": 329390,
+      "endMs": 329630,
+      "timestampMs": 329510,
+      "confidence": 1
+    },
+    {
+      "text": " perdido?",
+      "startMs": 329710,
+      "endMs": 330590,
+      "timestampMs": 330150,
+      "confidence": 1
+    },
+    {
+      "text": " No",
+      "startMs": 330910,
+      "endMs": 330990,
+      "timestampMs": 330950,
+      "confidence": 1
+    },
+    {
+      "text": " se",
+      "startMs": 331070,
+      "endMs": 331150,
+      "timestampMs": 331110,
+      "confidence": 1
+    },
+    {
+      "text": " recupera",
+      "startMs": 331230,
+      "endMs": 331710,
+      "timestampMs": 331470,
+      "confidence": 1
+    },
+    {
+      "text": " hora",
+      "startMs": 331830,
+      "endMs": 331950,
+      "timestampMs": 331890,
+      "confidence": 1
+    },
+    {
+      "text": " por",
+      "startMs": 332030,
+      "endMs": 332190,
+      "timestampMs": 332110,
+      "confidence": 1
+    },
+    {
+      "text": " hora.",
+      "startMs": 332310,
+      "endMs": 332630,
+      "timestampMs": 332470,
+      "confidence": 1
+    },
+    {
+      "text": " Al",
+      "startMs": 332830,
+      "endMs": 332990,
+      "timestampMs": 332910,
+      "confidence": 1
+    },
+    {
+      "text": " dormir",
+      "startMs": 333030,
+      "endMs": 333390,
+      "timestampMs": 333210,
+      "confidence": 1
+    },
+    {
+      "text": " después",
+      "startMs": 333470,
+      "endMs": 333710,
+      "timestampMs": 333590,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 333750,
+      "endMs": 333790,
+      "timestampMs": 333770,
+      "confidence": 1
+    },
+    {
+      "text": " una",
+      "startMs": 333870,
+      "endMs": 333950,
+      "timestampMs": 333910,
+      "confidence": 1
+    },
+    {
+      "text": " privación",
+      "startMs": 334030,
+      "endMs": 334430,
+      "timestampMs": 334230,
+      "confidence": 1
+    },
+    {
+      "text": " extrema,",
+      "startMs": 334510,
+      "endMs": 335230,
+      "timestampMs": 334870,
+      "confidence": 1
+    },
+    {
+      "text": " el",
+      "startMs": 335310,
+      "endMs": 335390,
+      "timestampMs": 335350,
+      "confidence": 1
+    },
+    {
+      "text": " cerebro",
+      "startMs": 335470,
+      "endMs": 335870,
+      "timestampMs": 335670,
+      "confidence": 1
+    },
+    {
+      "text": " prioriza",
+      "startMs": 336030,
+      "endMs": 336430,
+      "timestampMs": 336230,
+      "confidence": 1
+    },
+    {
+      "text": " un",
+      "startMs": 336470,
+      "endMs": 336510,
+      "timestampMs": 336490,
+      "confidence": 1
+    },
+    {
+      "text": " rebote",
+      "startMs": 336590,
+      "endMs": 336990,
+      "timestampMs": 336790,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 337030,
+      "endMs": 337070,
+      "timestampMs": 337050,
+      "confidence": 1
+    },
+    {
+      "text": " sueño",
+      "startMs": 337150,
+      "endMs": 337470,
+      "timestampMs": 337310,
+      "confidence": 1
+    },
+    {
+      "text": " profundo",
+      "startMs": 337550,
+      "endMs": 338030,
+      "timestampMs": 337790,
+      "confidence": 1
+    },
+    {
+      "text": " y",
+      "startMs": 338070,
+      "endMs": 338110,
+      "timestampMs": 338090,
+      "confidence": 1
+    },
+    {
+      "text": " sueño",
+      "startMs": 338190,
+      "endMs": 338510,
+      "timestampMs": 338350,
+      "confidence": 1
+    },
+    {
+      "text": " REM",
+      "startMs": 338590,
+      "endMs": 338830,
+      "timestampMs": 338710,
+      "confidence": 1
+    },
+    {
+      "text": " para",
+      "startMs": 338990,
+      "endMs": 339150,
+      "timestampMs": 339070,
+      "confidence": 1
+    },
+    {
+      "text": " reparar",
+      "startMs": 339230,
+      "endMs": 339630,
+      "timestampMs": 339430,
+      "confidence": 1
+    },
+    {
+      "text": " lo",
+      "startMs": 339710,
+      "endMs": 339790,
+      "timestampMs": 339750,
+      "confidence": 1
+    },
+    {
+      "text": " más",
+      "startMs": 339830,
+      "endMs": 339950,
+      "timestampMs": 339890,
+      "confidence": 1
+    },
+    {
+      "text": " urgente.",
+      "startMs": 340030,
+      "endMs": 341070,
+      "timestampMs": 340550,
+      "confidence": 1
+    },
+    {
+      "text": " Eso",
+      "startMs": 341110,
+      "endMs": 341390,
+      "timestampMs": 341250,
+      "confidence": 1
+    },
+    {
+      "text": " frena",
+      "startMs": 341550,
+      "endMs": 341870,
+      "timestampMs": 341710,
+      "confidence": 1
+    },
+    {
+      "text": " el",
+      "startMs": 341910,
+      "endMs": 341950,
+      "timestampMs": 341930,
+      "confidence": 1
+    },
+    {
+      "text": " delirio,",
+      "startMs": 342070,
+      "endMs": 342750,
+      "timestampMs": 342410,
+      "confidence": 1
+    },
+    {
+      "text": " pero",
+      "startMs": 342790,
+      "endMs": 342910,
+      "timestampMs": 342850,
+      "confidence": 1
+    },
+    {
+      "text": " recuperar",
+      "startMs": 342990,
+      "endMs": 343470,
+      "timestampMs": 343230,
+      "confidence": 1
+    },
+    {
+      "text": " por",
+      "startMs": 343550,
+      "endMs": 343710,
+      "timestampMs": 343630,
+      "confidence": 1
+    },
+    {
+      "text": " completo",
+      "startMs": 343790,
+      "endMs": 344270,
+      "timestampMs": 344030,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 344350,
+      "endMs": 344390,
+      "timestampMs": 344370,
+      "confidence": 1
+    },
+    {
+      "text": " atención",
+      "startMs": 344430,
+      "endMs": 344990,
+      "timestampMs": 344710,
+      "confidence": 1
+    },
+    {
+      "text": " y",
+      "startMs": 345030,
+      "endMs": 345070,
+      "timestampMs": 345050,
+      "confidence": 1
+    },
+    {
+      "text": " los",
+      "startMs": 345150,
+      "endMs": 345230,
+      "timestampMs": 345190,
+      "confidence": 1
+    },
+    {
+      "text": " reflejos",
+      "startMs": 345350,
+      "endMs": 345950,
+      "timestampMs": 345650,
+      "confidence": 1
+    },
+    {
+      "text": " tarda",
+      "startMs": 346110,
+      "endMs": 346350,
+      "timestampMs": 346230,
+      "confidence": 1
+    },
+    {
+      "text": " varios",
+      "startMs": 346430,
+      "endMs": 346750,
+      "timestampMs": 346590,
+      "confidence": 1
+    },
+    {
+      "text": " días",
+      "startMs": 346830,
+      "endMs": 347070,
+      "timestampMs": 346950,
+      "confidence": 1
+    },
+    {
+      "text": " más.",
+      "startMs": 347110,
+      "endMs": 347470,
+      "timestampMs": 347290,
+      "confidence": 1
+    },
+    {
+      "text": " Esa",
+      "startMs": 347950,
+      "endMs": 348190,
+      "timestampMs": 348070,
+      "confidence": 1
+    },
+    {
+      "text": " noche,",
+      "startMs": 348270,
+      "endMs": 348830,
+      "timestampMs": 348550,
+      "confidence": 1
+    },
+    {
+      "text": " Matute",
+      "startMs": 348910,
+      "endMs": 349310,
+      "timestampMs": 349110,
+      "confidence": 1
+    },
+    {
+      "text": " vuelve",
+      "startMs": 349390,
+      "endMs": 349630,
+      "timestampMs": 349510,
+      "confidence": 1
+    },
+    {
+      "text": " a",
+      "startMs": 349670,
+      "endMs": 349710,
+      "timestampMs": 349690,
+      "confidence": 1
+    },
+    {
+      "text": " estar",
+      "startMs": 349830,
+      "endMs": 349950,
+      "timestampMs": 349890,
+      "confidence": 1
+    },
+    {
+      "text": " frente",
+      "startMs": 350030,
+      "endMs": 350270,
+      "timestampMs": 350150,
+      "confidence": 1
+    },
+    {
+      "text": " a",
+      "startMs": 350310,
+      "endMs": 350350,
+      "timestampMs": 350330,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 350390,
+      "endMs": 350430,
+      "timestampMs": 350410,
+      "confidence": 1
+    },
+    {
+      "text": " computadora",
+      "startMs": 350590,
+      "endMs": 351070,
+      "timestampMs": 350830,
+      "confidence": 1
+    },
+    {
+      "text": " a",
+      "startMs": 351110,
+      "endMs": 351150,
+      "timestampMs": 351130,
+      "confidence": 1
+    },
+    {
+      "text": " las",
+      "startMs": 351230,
+      "endMs": 351310,
+      "timestampMs": 351270,
+      "confidence": 1
+    },
+    {
+      "text": " doce.",
+      "startMs": 351390,
+      "endMs": 351790,
+      "timestampMs": 351590,
+      "confidence": 1
+    },
+    {
+      "text": " Mira",
+      "startMs": 352270,
+      "endMs": 352430,
+      "timestampMs": 352350,
+      "confidence": 1
+    },
+    {
+      "text": " el",
+      "startMs": 352470,
+      "endMs": 352510,
+      "timestampMs": 352490,
+      "confidence": 1
+    },
+    {
+      "text": " café…",
+      "startMs": 352590,
+      "endMs": 353550,
+      "timestampMs": 353070,
+      "confidence": 1
+    },
+    {
+      "text": " pero",
+      "startMs": 353630,
+      "endMs": 353790,
+      "timestampMs": 353710,
+      "confidence": 1
+    },
+    {
+      "text": " esta",
+      "startMs": 353870,
+      "endMs": 353950,
+      "timestampMs": 353910,
+      "confidence": 1
+    },
+    {
+      "text": " vez",
+      "startMs": 354030,
+      "endMs": 354270,
+      "timestampMs": 354150,
+      "confidence": 1
+    },
+    {
+      "text": " cierra",
+      "startMs": 354590,
+      "endMs": 354910,
+      "timestampMs": 354750,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 354950,
+      "endMs": 354990,
+      "timestampMs": 354970,
+      "confidence": 1
+    },
+    {
+      "text": " pantalla",
+      "startMs": 355070,
+      "endMs": 355630,
+      "timestampMs": 355350,
+      "confidence": 1
+    },
+    {
+      "text": " y",
+      "startMs": 355790,
+      "endMs": 355870,
+      "timestampMs": 355830,
+      "confidence": 1
+    },
+    {
+      "text": " se",
+      "startMs": 355950,
+      "endMs": 356030,
+      "timestampMs": 355990,
+      "confidence": 1
+    },
+    {
+      "text": " va",
+      "startMs": 356070,
+      "endMs": 356110,
+      "timestampMs": 356090,
+      "confidence": 1
+    },
+    {
+      "text": " a",
+      "startMs": 356150,
+      "endMs": 356190,
+      "timestampMs": 356170,
+      "confidence": 1
+    },
+    {
+      "text": " dormir.",
+      "startMs": 356230,
+      "endMs": 356950,
+      "timestampMs": 356590,
+      "confidence": 1
+    },
+    {
+      "text": " ¿Cuál",
+      "startMs": 357310,
+      "endMs": 357390,
+      "timestampMs": 357350,
+      "confidence": 1
+    },
+    {
+      "text": " fue",
+      "startMs": 357550,
+      "endMs": 357630,
+      "timestampMs": 357590,
+      "confidence": 1
+    },
+    {
+      "text": " tu",
+      "startMs": 357710,
+      "endMs": 357790,
+      "timestampMs": 357750,
+      "confidence": 1
+    },
+    {
+      "text": " récord",
+      "startMs": 357870,
+      "endMs": 358190,
+      "timestampMs": 358030,
+      "confidence": 1
+    },
+    {
+      "text": " sin",
+      "startMs": 358270,
+      "endMs": 358350,
+      "timestampMs": 358310,
+      "confidence": 1
+    },
+    {
+      "text": " dormir?",
+      "startMs": 358430,
+      "endMs": 359230,
+      "timestampMs": 358830,
+      "confidence": 1
+    },
+    {
+      "text": " Contanos",
+      "startMs": 359390,
+      "endMs": 359870,
+      "timestampMs": 359630,
+      "confidence": 1
+    },
+    {
+      "text": " y",
+      "startMs": 359950,
+      "endMs": 360030,
+      "timestampMs": 359990,
+      "confidence": 1
+    },
+    {
+      "text": " seguinos",
+      "startMs": 360110,
+      "endMs": 360510,
+      "timestampMs": 360310,
+      "confidence": 1
+    },
+    {
+      "text": " para",
+      "startMs": 360590,
+      "endMs": 360670,
+      "timestampMs": 360630,
+      "confidence": 1
+    },
+    {
+      "text": " más",
+      "startMs": 360750,
+      "endMs": 360910,
+      "timestampMs": 360830,
+      "confidence": 1
+    },
+    {
+      "text": " historias",
+      "startMs": 360990,
+      "endMs": 361630,
+      "timestampMs": 361310,
+      "confidence": 1
+    },
+    {
+      "text": " en",
+      "startMs": 361710,
+      "endMs": 361790,
+      "timestampMs": 361750,
+      "confidence": 1
+    },
+    {
+      "text": " Plato",
+      "startMs": 361870,
+      "endMs": 362110,
+      "timestampMs": 361990,
+      "confidence": 1
+    },
+    {
+      "text": " Lógico.",
+      "startMs": 362190,
+      "endMs": 362990,
+      "timestampMs": 362590,
+      "confidence": 1
+    }
+  ],
+  "calidad": {
+    "palabrasGuion": 966,
+    "palabrasVoz": 966,
+    "emparejadas": 966,
+    "parecidas": 966,
+    "cobertura": 100
+  }
+}

@@ -1,0 +1,646 @@
+{
+  "origen": "elevenlabs-api-alineacion",
+  "hash": "1a12bead37e24df5",
+  "palabras": [
+    {
+      "texto": "¿Por",
+      "inicio": 0,
+      "fin": 0.16
+    },
+    {
+      "texto": "qué",
+      "inicio": 0.24,
+      "fin": 0.32
+    },
+    {
+      "texto": "podés",
+      "inicio": 0.4,
+      "fin": 0.72
+    },
+    {
+      "texto": "acabar",
+      "inicio": 0.8,
+      "fin": 1.12
+    },
+    {
+      "texto": "mientras",
+      "inicio": 1.16,
+      "fin": 1.44
+    },
+    {
+      "texto": "dormís?",
+      "inicio": 1.52,
+      "fin": 2.28
+    },
+    {
+      "texto": "Vos",
+      "inicio": 2.48,
+      "fin": 2.64
+    },
+    {
+      "texto": "no",
+      "inicio": 2.68,
+      "fin": 2.72
+    },
+    {
+      "texto": "te",
+      "inicio": 2.8,
+      "fin": 2.88
+    },
+    {
+      "texto": "enteraste",
+      "inicio": 3,
+      "fin": 3.36
+    },
+    {
+      "texto": "de",
+      "inicio": 3.44,
+      "fin": 3.52
+    },
+    {
+      "texto": "nada…",
+      "inicio": 3.6,
+      "fin": 4.48
+    },
+    {
+      "texto": "pero",
+      "inicio": 4.56,
+      "fin": 4.88
+    },
+    {
+      "texto": "tu",
+      "inicio": 5.04,
+      "fin": 5.12
+    },
+    {
+      "texto": "calzoncillo",
+      "inicio": 5.24,
+      "fin": 5.84
+    },
+    {
+      "texto": "tiene",
+      "inicio": 5.92,
+      "fin": 6.08
+    },
+    {
+      "texto": "pruebas.",
+      "inicio": 6.16,
+      "fin": 6.96
+    },
+    {
+      "texto": "Eso",
+      "inicio": 7.2,
+      "fin": 7.44
+    },
+    {
+      "texto": "se",
+      "inicio": 7.52,
+      "fin": 7.6
+    },
+    {
+      "texto": "llama",
+      "inicio": 7.68,
+      "fin": 7.92
+    },
+    {
+      "texto": "emisión",
+      "inicio": 8.08,
+      "fin": 8.56
+    },
+    {
+      "texto": "nocturna:",
+      "inicio": 8.64,
+      "fin": 9.6
+    },
+    {
+      "texto": "una",
+      "inicio": 9.68,
+      "fin": 9.76
+    },
+    {
+      "texto": "eyaculación",
+      "inicio": 9.84,
+      "fin": 10.48
+    },
+    {
+      "texto": "involuntaria",
+      "inicio": 10.56,
+      "fin": 11.2
+    },
+    {
+      "texto": "durante",
+      "inicio": 11.28,
+      "fin": 11.6
+    },
+    {
+      "texto": "el",
+      "inicio": 11.64,
+      "fin": 11.68
+    },
+    {
+      "texto": "sueño.",
+      "inicio": 11.76,
+      "fin": 12.36
+    },
+    {
+      "texto": "Tu",
+      "inicio": 12.56,
+      "fin": 12.64
+    },
+    {
+      "texto": "sistema",
+      "inicio": 12.68,
+      "fin": 13.04
+    },
+    {
+      "texto": "nervioso",
+      "inicio": 13.12,
+      "fin": 13.6
+    },
+    {
+      "texto": "sigue",
+      "inicio": 13.68,
+      "fin": 13.92
+    },
+    {
+      "texto": "activo",
+      "inicio": 14.16,
+      "fin": 14.4
+    },
+    {
+      "texto": "mientras",
+      "inicio": 14.48,
+      "fin": 14.8
+    },
+    {
+      "texto": "dormís.",
+      "inicio": 14.84,
+      "fin": 15.52
+    },
+    {
+      "texto": "Circuitos",
+      "inicio": 15.68,
+      "fin": 16.16
+    },
+    {
+      "texto": "que",
+      "inicio": 16.2,
+      "fin": 16.24
+    },
+    {
+      "texto": "incluyen",
+      "inicio": 16.32,
+      "fin": 16.72
+    },
+    {
+      "texto": "la",
+      "inicio": 16.8,
+      "fin": 16.88
+    },
+    {
+      "texto": "médula",
+      "inicio": 16.96,
+      "fin": 17.2
+    },
+    {
+      "texto": "espinal",
+      "inicio": 17.28,
+      "fin": 17.76
+    },
+    {
+      "texto": "pueden",
+      "inicio": 17.84,
+      "fin": 18.16
+    },
+    {
+      "texto": "coordinar",
+      "inicio": 18.2,
+      "fin": 18.64
+    },
+    {
+      "texto": "ese",
+      "inicio": 18.76,
+      "fin": 18.88
+    },
+    {
+      "texto": "reflejo",
+      "inicio": 19,
+      "fin": 19.44
+    },
+    {
+      "texto": "sin",
+      "inicio": 19.52,
+      "fin": 19.76
+    },
+    {
+      "texto": "una",
+      "inicio": 19.84,
+      "fin": 19.92
+    },
+    {
+      "texto": "decisión",
+      "inicio": 20,
+      "fin": 20.4
+    },
+    {
+      "texto": "consciente.",
+      "inicio": 20.48,
+      "fin": 21.28
+    },
+    {
+      "texto": "Primero,",
+      "inicio": 21.44,
+      "fin": 22.04
+    },
+    {
+      "texto": "contracciones",
+      "inicio": 22.16,
+      "fin": 22.72
+    },
+    {
+      "texto": "internas",
+      "inicio": 22.8,
+      "fin": 23.36
+    },
+    {
+      "texto": "llevan",
+      "inicio": 23.52,
+      "fin": 23.76
+    },
+    {
+      "texto": "espermatozoides",
+      "inicio": 23.84,
+      "fin": 24.8
+    },
+    {
+      "texto": "y",
+      "inicio": 24.88,
+      "fin": 24.96
+    },
+    {
+      "texto": "líquidos",
+      "inicio": 25.04,
+      "fin": 25.44
+    },
+    {
+      "texto": "de",
+      "inicio": 25.48,
+      "fin": 25.52
+    },
+    {
+      "texto": "la",
+      "inicio": 25.56,
+      "fin": 25.6
+    },
+    {
+      "texto": "próstata",
+      "inicio": 25.68,
+      "fin": 26.16
+    },
+    {
+      "texto": "y",
+      "inicio": 26.2,
+      "fin": 26.24
+    },
+    {
+      "texto": "las",
+      "inicio": 26.28,
+      "fin": 26.32
+    },
+    {
+      "texto": "vesículas",
+      "inicio": 26.4,
+      "fin": 26.88
+    },
+    {
+      "texto": "seminales",
+      "inicio": 26.96,
+      "fin": 27.52
+    },
+    {
+      "texto": "hasta",
+      "inicio": 27.6,
+      "fin": 27.84
+    },
+    {
+      "texto": "la",
+      "inicio": 27.92,
+      "fin": 28
+    },
+    {
+      "texto": "uretra.",
+      "inicio": 28.12,
+      "fin": 28.64
+    },
+    {
+      "texto": "Allí",
+      "inicio": 28.8,
+      "fin": 29.2
+    },
+    {
+      "texto": "se",
+      "inicio": 29.36,
+      "fin": 29.52
+    },
+    {
+      "texto": "mezclan",
+      "inicio": 29.64,
+      "fin": 30
+    },
+    {
+      "texto": "y",
+      "inicio": 30.16,
+      "fin": 30.24
+    },
+    {
+      "texto": "forman",
+      "inicio": 30.32,
+      "fin": 30.64
+    },
+    {
+      "texto": "el",
+      "inicio": 30.68,
+      "fin": 30.72
+    },
+    {
+      "texto": "semen.",
+      "inicio": 30.8,
+      "fin": 31.4
+    },
+    {
+      "texto": "Al",
+      "inicio": 31.6,
+      "fin": 31.68
+    },
+    {
+      "texto": "mismo",
+      "inicio": 31.76,
+      "fin": 31.92
+    },
+    {
+      "texto": "tiempo,",
+      "inicio": 32,
+      "fin": 32.52
+    },
+    {
+      "texto": "se",
+      "inicio": 32.56,
+      "fin": 32.72
+    },
+    {
+      "texto": "cierra",
+      "inicio": 32.8,
+      "fin": 33.12
+    },
+    {
+      "texto": "la",
+      "inicio": 33.16,
+      "fin": 33.2
+    },
+    {
+      "texto": "salida",
+      "inicio": 33.28,
+      "fin": 33.6
+    },
+    {
+      "texto": "de",
+      "inicio": 33.68,
+      "fin": 33.76
+    },
+    {
+      "texto": "la",
+      "inicio": 33.8,
+      "fin": 33.84
+    },
+    {
+      "texto": "vejiga,",
+      "inicio": 33.92,
+      "fin": 34.48
+    },
+    {
+      "texto": "evitando",
+      "inicio": 34.56,
+      "fin": 35.04
+    },
+    {
+      "texto": "que",
+      "inicio": 35.08,
+      "fin": 35.12
+    },
+    {
+      "texto": "el",
+      "inicio": 35.2,
+      "fin": 35.28
+    },
+    {
+      "texto": "semen",
+      "inicio": 35.36,
+      "fin": 35.68
+    },
+    {
+      "texto": "entre",
+      "inicio": 35.8,
+      "fin": 35.92
+    },
+    {
+      "texto": "en",
+      "inicio": 36,
+      "fin": 36.08
+    },
+    {
+      "texto": "ella.",
+      "inicio": 36.16,
+      "fin": 36.6
+    },
+    {
+      "texto": "Después,",
+      "inicio": 36.8,
+      "fin": 37.36
+    },
+    {
+      "texto": "contracciones",
+      "inicio": 37.6,
+      "fin": 38.24
+    },
+    {
+      "texto": "rítmicas",
+      "inicio": 38.32,
+      "fin": 38.8
+    },
+    {
+      "texto": "de",
+      "inicio": 38.84,
+      "fin": 38.88
+    },
+    {
+      "texto": "músculos",
+      "inicio": 38.96,
+      "fin": 39.28
+    },
+    {
+      "texto": "de",
+      "inicio": 39.36,
+      "fin": 39.44
+    },
+    {
+      "texto": "la",
+      "inicio": 39.48,
+      "fin": 39.52
+    },
+    {
+      "texto": "pelvis",
+      "inicio": 39.6,
+      "fin": 40
+    },
+    {
+      "texto": "lo",
+      "inicio": 40.16,
+      "fin": 40.24
+    },
+    {
+      "texto": "expulsan",
+      "inicio": 40.36,
+      "fin": 40.8
+    },
+    {
+      "texto": "al",
+      "inicio": 40.88,
+      "fin": 40.96
+    },
+    {
+      "texto": "exterior.",
+      "inicio": 41.04,
+      "fin": 41.68
+    },
+    {
+      "texto": "Y",
+      "inicio": 41.84,
+      "fin": 42
+    },
+    {
+      "texto": "puede",
+      "inicio": 42.08,
+      "fin": 42.24
+    },
+    {
+      "texto": "pasar",
+      "inicio": 42.32,
+      "fin": 42.56
+    },
+    {
+      "texto": "sin",
+      "inicio": 42.72,
+      "fin": 42.88
+    },
+    {
+      "texto": "un",
+      "inicio": 42.96,
+      "fin": 43.04
+    },
+    {
+      "texto": "sueño",
+      "inicio": 43.08,
+      "fin": 43.36
+    },
+    {
+      "texto": "erótico:",
+      "inicio": 43.44,
+      "fin": 44.24
+    },
+    {
+      "texto": "la",
+      "inicio": 44.28,
+      "fin": 44.32
+    },
+    {
+      "texto": "eyaculación",
+      "inicio": 44.4,
+      "fin": 45.12
+    },
+    {
+      "texto": "y",
+      "inicio": 45.16,
+      "fin": 45.2
+    },
+    {
+      "texto": "lo",
+      "inicio": 45.24,
+      "fin": 45.28
+    },
+    {
+      "texto": "que",
+      "inicio": 45.36,
+      "fin": 45.44
+    },
+    {
+      "texto": "soñás",
+      "inicio": 45.52,
+      "fin": 46.08
+    },
+    {
+      "texto": "no",
+      "inicio": 46.16,
+      "fin": 46.24
+    },
+    {
+      "texto": "están",
+      "inicio": 46.36,
+      "fin": 46.56
+    },
+    {
+      "texto": "necesariamente",
+      "inicio": 46.64,
+      "fin": 47.44
+    },
+    {
+      "texto": "unidos.",
+      "inicio": 47.52,
+      "fin": 48.16
+    },
+    {
+      "texto": "Seguinos",
+      "inicio": 48.4,
+      "fin": 48.88
+    },
+    {
+      "texto": "para",
+      "inicio": 49.04,
+      "fin": 49.2
+    },
+    {
+      "texto": "descubrir",
+      "inicio": 49.32,
+      "fin": 49.76
+    },
+    {
+      "texto": "la",
+      "inicio": 49.8,
+      "fin": 49.84
+    },
+    {
+      "texto": "ciencia",
+      "inicio": 50,
+      "fin": 50.48
+    },
+    {
+      "texto": "detrás",
+      "inicio": 50.52,
+      "fin": 50.88
+    },
+    {
+      "texto": "de",
+      "inicio": 50.92,
+      "fin": 50.96
+    },
+    {
+      "texto": "lo",
+      "inicio": 51.04,
+      "fin": 51.08
+    },
+    {
+      "texto": "cotidiano.",
+      "inicio": 51.12,
+      "fin": 52
+    }
+  ]
+}

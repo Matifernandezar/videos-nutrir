@@ -1,0 +1,119 @@
+{
+  "id": "2026-11-09-matute-1",
+  "formato": "short",
+  "mostrarSubtitulos": true,
+  "mostrarGuias": false,
+  "marcaDeAgua": true,
+  "acabado": true,
+  "reemplazosSubtitulos": [
+    {
+      "de": "cero coma uno por ciento",
+      "a": "0,1 %"
+    },
+    {
+      "de": "veinticuatro horas",
+      "a": "24 horas"
+    },
+    {
+      "de": "once días",
+      "a": "11 días"
+    }
+  ],
+  "escenas": [
+    {
+      "id": "adelanto",
+      "tipo": "animada",
+      "componente": "matute1/adelanto",
+      "narracion": "Él es Matute. Lleva once días sin dormir. Cree que está en su departamento… pero está en pelotas en plena calle de Nueva York, invitando a pelear a un tacho de basura. Regresemos al primer día."
+    },
+    {
+      "id": "noche",
+      "tipo": "animada",
+      "componente": "matute1/noche",
+      "narracion": "Matute está frente a la computadora. Le llega la hora de dormir, pero decide quedarse un ratito más."
+    },
+    {
+      "id": "adenosina",
+      "tipo": "animada",
+      "componente": "matute1/adenosina",
+      "narracion": "Mientras tanto, en su cerebro aumenta la adenosina. Esa sustancia contribuye a la presión de sueño: cuanto más tiempo sigue despierto, más necesita descansar."
+    },
+    {
+      "id": "cafe",
+      "tipo": "animada",
+      "componente": "matute1/cafe",
+      "narracion": "Matute se prepara un café y cree que remontó. La cafeína bloquea receptores de adenosina; reduce temporalmente la señal, pero no reemplaza el sueño."
+    },
+    {
+      "id": "manana",
+      "tipo": "animada",
+      "componente": "matute1/manana",
+      "narracion": "Amanece. Ya lleva veinticuatro horas despierto. Relee el mismo mensaje y tarda en reaccionar cuando se le cae un vaso."
+    },
+    {
+      "id": "coordinacion",
+      "tipo": "animada",
+      "componente": "matute1/coordinacion",
+      "narracion": "En una prueba de coordinación, el deterioro tras veinticuatro horas despierto fue comparable al de una alcoholemia de cero coma uno por ciento."
+    },
+    {
+      "id": "intriga",
+      "tipo": "animada",
+      "componente": "matute1/intriga",
+      "narracion": "Y Matute sigue convencido de que está bien. En la próxima parte, va a perder segundos sin darse cuenta."
+    },
+    {
+      "id": "redes",
+      "tipo": "animada",
+      "componente": "matute1/redes",
+      "narracion": "Seguinos para no perderte la parte dos.",
+      "subtitulos": "ocultos"
+    }
+  ],
+  "pausas": [
+    {
+      "enSeg": 11.06,
+      "duracionSeg": 0.8
+    },
+    {
+      "enSeg": 13,
+      "duracionSeg": 1.2
+    },
+    {
+      "enSeg": 19.24,
+      "duracionSeg": 1
+    },
+    {
+      "enSeg": 30.1,
+      "duracionSeg": 0.8
+    },
+    {
+      "enSeg": 33.26,
+      "duracionSeg": 0.6
+    },
+    {
+      "enSeg": 40.4,
+      "duracionSeg": 1
+    },
+    {
+      "enSeg": 44.22,
+      "duracionSeg": 0.6
+    },
+    {
+      "enSeg": 48.7,
+      "duracionSeg": 0.6
+    },
+    {
+      "enSeg": 56.9,
+      "duracionSeg": 1.4
+    },
+    {
+      "enSeg": 64.13,
+      "duracionSeg": 0.8
+    },
+    {
+      "enSeg": 66.74,
+      "duracionSeg": 2.6
+    }
+  ]
+}

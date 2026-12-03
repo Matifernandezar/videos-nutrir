@@ -1,0 +1,93 @@
+{
+  "id": "2026-11-17-cerveza-marihuana-olor",
+  "formato": "short",
+  "mostrarSubtitulos": true,
+  "mostrarGuias": false,
+  "marcaDeAgua": true,
+  "acabado": true,
+  "subtitulosBanda": true,
+  "transiciones": "barrido",
+  "reemplazosSubtitulos": [
+    {
+      "de": "dos mil veintiuno",
+      "a": "2021"
+    }
+  ],
+  "escenas": [
+    {
+      "id": "gancho",
+      "tipo": "animada",
+      "componente": "cerveza/gancho",
+      "narracion": "¿Olor a marihuana al destapar una cerveza? No estás loco: es literalmente la misma molécula."
+    },
+    {
+      "id": "terpenos",
+      "tipo": "animada",
+      "componente": "cerveza/terpenos",
+      "narracion": "Durante años se creyó que el olor clásico del cannabis venía solo de los terpenos, esos aceites que huelen a limón o a pino.",
+      "transicion": "corte"
+    },
+    {
+      "id": "cromatografo",
+      "tipo": "animada",
+      "componente": "cerveza/cromatografo",
+      "narracion": "Pero en dos mil veintiuno, un equipo científico pasó la planta por un cromatógrafo para separar su aroma pieza por pieza… y encontró al verdadero culpable: una molécula con azufre llamada preniltiol.",
+      "transicion": "corte"
+    },
+    {
+      "id": "potencia",
+      "tipo": "animada",
+      "componente": "cerveza/potencia",
+      "narracion": "Su olor es tan potente que el olfato humano lo detecta en cantidades microscópicas, y en la planta se dispara justo al final de la floración y durante el curado.",
+      "transicion": "zoom"
+    },
+    {
+      "id": "primos",
+      "tipo": "animada",
+      "componente": "cerveza/primos",
+      "narracion": "¿Y qué tiene que ver la cerveza? Que el lúpulo y el cannabis son primos botánicos, de la misma familia de plantas.",
+      "transicion": "barrido"
+    },
+    {
+      "id": "luz",
+      "tipo": "animada",
+      "componente": "cerveza/luz",
+      "narracion": "Cuando una cerveza queda expuesta a la luz del sol o de la heladera, los rayos rompen un compuesto del lúpulo y lo combinan con azufre, fabricando exactamente ese mismo preniltiol.",
+      "transicion": "zoom"
+    },
+    {
+      "id": "vidrios",
+      "tipo": "animada",
+      "componente": "cerveza/vidrios",
+      "narracion": "Por eso la mayoría de las cervezas usan vidrio marrón oscuro, que bloquea esa luz. En cambio, las botellas verdes o transparentes dejan pasar más rayos",
+      "transicion": "barrido"
+    },
+    {
+      "id": "regreso",
+      "tipo": "animada",
+      "componente": "cerveza/regreso",
+      "narracion": "y por eso tantas veces te da ese golpe de olor al destaparlas.",
+      "transicion": "corte"
+    },
+    {
+      "id": "cta",
+      "tipo": "animada",
+      "componente": "cerveza/cta",
+      "narracion": "Mandáselo a ese amigo que alguna vez dijo «che, esta birra huele raro»",
+      "transicion": "corte"
+    },
+    {
+      "id": "redes",
+      "tipo": "animada",
+      "componente": "cerveza/redes",
+      "narracion": "y seguinos en Plato Lógico.",
+      "transicion": "barrido"
+    }
+  ],
+  "pausas": [
+    {
+      "enSeg": 74.38,
+      "duracionSeg": 3.2
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "id": "2026-11-21-prensado-vs-flor",
+  "formato": "short",
+  "mostrarSubtitulos": true,
+  "mostrarGuias": false,
+  "marcaDeAgua": true,
+  "acabado": true,
+  "subtitulosBanda": true,
+  "transiciones": "barrido",
+  "reemplazosSubtitulos": [
+    {
+      "de": "te hache ce",
+      "a": "THC"
+    },
+    {
+      "de": "ce be ene",
+      "a": "CBN"
+    },
+    {
+      "de": "Aspérgilus",
+      "a": "Aspergillus"
+    }
+  ],
+  "escenas": [
+    {
+      "id": "gancho",
+      "tipo": "animada",
+      "componente": "prensado/gancho",
+      "narracion": "Parecen dos sustancias de otro planeta… pero el prensado y la flor vienen exactamente de la misma planta. La diferencia está en qué metieron adentro y cómo se pudrió en el camino."
+    },
+    {
+      "id": "volumen",
+      "tipo": "animada",
+      "componente": "prensado/volumen",
+      "narracion": "En el mercado ilegal de bloque prensado, la prioridad nunca es la calidad, sino el volumen.",
+      "transicion": "barrido"
+    },
+    {
+      "id": "prensa",
+      "tipo": "animada",
+      "componente": "prensado/prensa",
+      "narracion": "Se cosecha la planta entera, con hojas, tallos gruesos y semillas, casi sin secar, y se aplasta con una prensa hidráulica para que ocupe poco lugar en el viaje.",
+      "transicion": "corte"
+    },
+    {
+      "id": "fermenta",
+      "tipo": "animada",
+      "componente": "prensado/fermenta",
+      "narracion": "¿Qué pasa cuando encerrás material vegetal húmedo, caliente y sin aire? Empieza a fermentar. Ahí proliferan hongos y moho, como el Aspérgilus, cuyas esporas pueden llegar a los pulmones y causar infecciones.",
+      "transicion": "corte"
+    },
+    {
+      "id": "tricomas",
+      "tipo": "animada",
+      "componente": "prensado/tricomas",
+      "narracion": "Además, la presión extrema revienta los tricomas, que son las glándulas microscópicas donde la planta guarda sus compuestos activos.",
+      "transicion": "zoom"
+    },
+    {
+      "id": "oxida",
+      "tipo": "animada",
+      "componente": "prensado/oxida",
+      "narracion": "Sin esa protección, el te hache ce se oxida y se degrada en otro compuesto llamado ce be ene, que es mucho menos psicoactivo y se estudia por su efecto sobre el sueño.",
+      "transicion": "corte"
+    },
+    {
+      "id": "flor",
+      "tipo": "animada",
+      "componente": "prensado/flor",
+      "narracion": "La flor, en cambio, es solo el brote femenino sin semillas ni ramas, secado lento y al aire libre.",
+      "transicion": "destello"
+    },
+    {
+      "id": "intacta",
+      "tipo": "animada",
+      "componente": "prensado/intacta",
+      "narracion": "Así los tricomas quedan enteros, conservando mucho más te hache ce y sus aromas intactos.",
+      "transicion": "zoom"
+    },
+    {
+      "id": "advertencia",
+      "tipo": "animada",
+      "componente": "prensado/advertencia",
+      "narracion": "Pero ojo: que la flor sea más limpia no la vuelve inofensiva.",
+      "transicion": "barrido"
+    },
+    {
+      "id": "cta",
+      "tipo": "animada",
+      "componente": "prensado/cta",
+      "narracion": "Mandáselo a ese amigo que creía que eran plantas distintas",
+      "transicion": "barrido"
+    },
+    {
+      "id": "redes",
+      "tipo": "animada",
+      "componente": "prensado/redes",
+      "narracion": "y seguinos en Plato Lógico.",
+      "transicion": "barrido"
+    }
+  ],
+  "pausas": [
+    {
+      "enSeg": 82.5,
+      "duracionSeg": 2.6
+    }
+  ]
+}

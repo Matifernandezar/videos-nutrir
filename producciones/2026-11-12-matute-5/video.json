@@ -1,0 +1,66 @@
+{
+  "id": "2026-11-12-matute-5",
+  "formato": "short",
+  "mostrarSubtitulos": true,
+  "mostrarGuias": false,
+  "marcaDeAgua": true,
+  "acabado": true,
+  "reemplazosSubtitulos": [],
+  "subtitulosBanda": true,
+  "escenas": [
+    {
+      "id": "adelanto",
+      "tipo": "animada",
+      "componente": "matute5/adelanto",
+      "narracion": "Él es Matute. Llegamos al día once. Está en pelotas en plena calle de Nueva York, peleándose con un tacho de basura… porque está convencido de que un intruso se metió en su departamento."
+    },
+    {
+      "id": "doble",
+      "tipo": "animada",
+      "componente": "matute5/doble",
+      "narracion": "Para cualquiera que pasa, le está pegando a una lata en la vereda. Pero en su cabeza, sigue adentro de su living defendiéndose de una sombra."
+    },
+    {
+      "id": "colapso",
+      "tipo": "animada",
+      "componente": "matute5/colapso",
+      "narracion": "En este punto extremo, la falta de sueño desarma el contacto con la realidad. Después de tantos días sin descanso, las alucinaciones en varios sentidos, el pensamiento desorganizado y la paranoia se juntan en un cuadro parecido a una psicosis aguda. Su cerebro proyecta un sueño completo sobre el mundo real y ya no distingue dónde está."
+    },
+    {
+      "id": "frenado",
+      "tipo": "animada",
+      "componente": "matute5/frenado",
+      "narracion": "El golpe contra el metal frío y las luces de emergencia lo frenan. Lo envuelven en una manta y por fin lo llevan a dormir."
+    },
+    {
+      "id": "despertar",
+      "tipo": "animada",
+      "componente": "matute5/despertar",
+      "narracion": "Matute duerme casi quince horas seguidas. Cuando abre los ojos, los síntomas extremos desaparecieron y el perchero vuelve a ser solo un perchero. Pero ¿alcanza con dormir un montón una sola vez para recuperar todo el sueño perdido?"
+    },
+    {
+      "id": "recuperacion",
+      "tipo": "animada",
+      "componente": "matute5/recuperacion",
+      "narracion": "No se recupera hora por hora. Al dormir después de una privación extrema, el cerebro prioriza un rebote de sueño profundo y sueño REM para reparar lo más urgente. Eso frena el delirio, pero recuperar por completo la atención y los reflejos tarda varios días más."
+    },
+    {
+      "id": "escritorio",
+      "tipo": "animada",
+      "componente": "matute5/escritorio",
+      "narracion": "Esa noche, Matute vuelve a estar frente a la computadora a las doce. Mira el café… pero esta vez cierra la pantalla y se va a dormir."
+    },
+    {
+      "id": "redes",
+      "tipo": "animada",
+      "componente": "matute5/redes",
+      "narracion": "¿Cuál fue tu récord sin dormir? Contanos y seguinos para más historias en Plato Lógico."
+    }
+  ],
+  "pausas": [
+    {
+      "enSeg": 98.42,
+      "duracionSeg": 1.6
+    }
+  ]
+}

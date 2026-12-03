@@ -120,12 +120,12 @@ const KefirGrainsHook: React.FC<PropsEscena> = () => {
           <div style={{ display: "flex", alignItems: "center", gap: 20, padding: "10px 40px 14px", borderRadius: 70, background: NUTRIR.bosque, border: `6px solid ${NUTRIR.ocre}`, boxShadow: "0 14px 30px rgba(20,30,12,0.35)", whiteSpace: "nowrap" }}>
             <span style={{ fontFamily: FUENTE_TEXTO, fontWeight: 800, fontSize: 46, color: NUTRIR.marfil }}>Hasta</span>
             <Contador valor={50} desde={mViva + 4} duracion={Math.max(14, mCin - mViva)} estilo={{ fontFamily: FUENTE_TITULO, fontWeight: 900, fontSize: 124, color: NUTRIR.ocreClaro, lineHeight: 1 }} />
-            <span style={{ fontFamily: FUENTE_TEXTO, fontWeight: 800, fontSize: 44, color: NUTRIR.marfil, lineHeight: 1.05 }}>cepas<br />vivas <span style={{ color: NUTRIR.ocreClaro }}>↑↑</span></span>
+            <span style={{ fontFamily: FUENTE_TEXTO, fontWeight: 800, fontSize: 44, color: NUTRIR.marfil, lineHeight: 1.05 }}>especies<br />vivas <span style={{ color: NUTRIR.ocreClaro }}>↑↑</span></span>
           </div>
         </div>
       ) : null}
       <Ondas x={540} y={505} desde={mInf} hasta={mInf + 50} color="199,148,74" radio={260} />
-      <EtiquetaNutrir texto="Apaga *inflamación* desde adentro" x={540} y={505} desde={mInf} tono="ocre" tam={44} icono={
+      <EtiquetaNutrir texto="Ayuda a bajar la *inflamación*" x={540} y={505} desde={mInf} tono="ocre" tam={44} icono={
         <svg width={44} height={52} viewBox="-22 -46 44 52" style={{ scale: String(0.2 + 0.8 * llama), opacity: 0.25 + 0.75 * llama }}>
           <path d="M 0 4 C -18 4 -20 -14 -10 -26 C -8 -16 -2 -16 -2 -22 C -2 -32 4 -40 6 -44 C 10 -30 20 -22 18 -8 C 16 2 8 4 0 4 Z" fill={NUTRIR.alerta} />
           <path d="M 0 2 C -8 2 -10 -8 -4 -14 C -2 -8 4 -10 4 -16 C 10 -8 10 2 0 2 Z" fill="#F4C26B" />

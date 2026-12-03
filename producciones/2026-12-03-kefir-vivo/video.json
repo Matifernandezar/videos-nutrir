@@ -19,7 +19,7 @@
       "id": "gancho",
       "tipo": "animada",
       "componente": "kefir/gancho",
-      "narracion": "Estos granitos blancos parecen pedacitos de coliflor… pero fabrican una bebida viva con hasta cincuenta cepas distintas de bacterias y levaduras que ayudan a bajar la inflamación desde adentro."
+      "narracion": "Estos granitos blancos parecen pedacitos de coliflor… pero fabrican una bebida viva con hasta cincuenta especies distintas de bacterias y levaduras que ayudan a bajar la inflamación desde adentro."
     },
     {
       "id": "nace",
@@ -47,7 +47,7 @@
       "tipo": "animada",
       "componente": "kefir/lactosa",
       "transicion": "zoom",
-      "narracion": "Por eso mucha gente a la que le cae pesada la leche común, tolera el kéfir sin problemas."
+      "narracion": "Por eso mucha gente a la que le cae pesada la leche común, suele tolerar mejor el kéfir."
     },
     {
       "id": "pregunta",
@@ -82,7 +82,7 @@
       "tipo": "animada",
       "componente": "kefir/reales",
       "transicion": "corte",
-      "narracion": "Por eso conviene elegir fermentos reales sin pasteurizar, combinando yogur natural con kéfir vivo… que además existe en versión de agua si evitás los lácteos."
+      "narracion": "Por eso conviene elegir fermentos reales, que no se calientan después de fermentar, combinando yogur natural con kéfir vivo… que además existe en versión de agua si evitás los lácteos."
     },
     {
       "id": "cierre",
@@ -102,8 +102,8 @@
   ],
   "pausas": [
     {
-      "enSeg": 96.8,
-      "duracionSeg": 3.6
+      "enSeg": 91.6,
+      "duracionSeg": 3.4
     }
   ]
 }

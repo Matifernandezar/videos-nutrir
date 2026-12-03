@@ -1,0 +1,1196 @@
+{
+  "origen": "elevenlabs-api-alineacion",
+  "hash": "82f07f8fd0865dc2",
+  "palabras": [
+    {
+      "texto": "Estos",
+      "inicio": 0,
+      "fin": 0.32
+    },
+    {
+      "texto": "granitos",
+      "inicio": 0.44,
+      "fin": 0.8
+    },
+    {
+      "texto": "blancos",
+      "inicio": 0.88,
+      "fin": 1.44
+    },
+    {
+      "texto": "parecen",
+      "inicio": 1.52,
+      "fin": 1.92
+    },
+    {
+      "texto": "pedacitos",
+      "inicio": 2,
+      "fin": 2.48
+    },
+    {
+      "texto": "de",
+      "inicio": 2.52,
+      "fin": 2.56
+    },
+    {
+      "texto": "coliflor…",
+      "inicio": 2.64,
+      "fin": 3.76
+    },
+    {
+      "texto": "pero",
+      "inicio": 3.84,
+      "fin": 3.96
+    },
+    {
+      "texto": "fabrican",
+      "inicio": 4,
+      "fin": 4.48
+    },
+    {
+      "texto": "una",
+      "inicio": 4.56,
+      "fin": 4.64
+    },
+    {
+      "texto": "bebida",
+      "inicio": 4.72,
+      "fin": 5.04
+    },
+    {
+      "texto": "viva",
+      "inicio": 5.2,
+      "fin": 5.52
+    },
+    {
+      "texto": "con",
+      "inicio": 5.6,
+      "fin": 5.76
+    },
+    {
+      "texto": "hasta",
+      "inicio": 5.84,
+      "fin": 6
+    },
+    {
+      "texto": "cincuenta",
+      "inicio": 6.08,
+      "fin": 6.64
+    },
+    {
+      "texto": "especies",
+      "inicio": 6.72,
+      "fin": 7.12
+    },
+    {
+      "texto": "distintas",
+      "inicio": 7.24,
+      "fin": 7.6
+    },
+    {
+      "texto": "de",
+      "inicio": 7.68,
+      "fin": 7.72
+    },
+    {
+      "texto": "bacterias",
+      "inicio": 7.76,
+      "fin": 8.32
+    },
+    {
+      "texto": "y",
+      "inicio": 8.36,
+      "fin": 8.4
+    },
+    {
+      "texto": "levaduras",
+      "inicio": 8.48,
+      "fin": 9.04
+    },
+    {
+      "texto": "que",
+      "inicio": 9.36,
+      "fin": 9.44
+    },
+    {
+      "texto": "ayudan",
+      "inicio": 9.52,
+      "fin": 9.84
+    },
+    {
+      "texto": "a",
+      "inicio": 9.88,
+      "fin": 9.92
+    },
+    {
+      "texto": "bajar",
+      "inicio": 10.027,
+      "fin": 10.24
+    },
+    {
+      "texto": "la",
+      "inicio": 10.28,
+      "fin": 10.32
+    },
+    {
+      "texto": "inflamación",
+      "inicio": 10.36,
+      "fin": 10.96
+    },
+    {
+      "texto": "desde",
+      "inicio": 11.04,
+      "fin": 11.2
+    },
+    {
+      "texto": "adentro.",
+      "inicio": 11.28,
+      "fin": 12.16
+    },
+    {
+      "texto": "Así",
+      "inicio": 12.28,
+      "fin": 12.56
+    },
+    {
+      "texto": "nace",
+      "inicio": 12.8,
+      "fin": 13.04
+    },
+    {
+      "texto": "el",
+      "inicio": 13.12,
+      "fin": 13.2
+    },
+    {
+      "texto": "kéfir,",
+      "inicio": 13.28,
+      "fin": 13.92
+    },
+    {
+      "texto": "y",
+      "inicio": 13.96,
+      "fin": 14
+    },
+    {
+      "texto": "adentro",
+      "inicio": 14.08,
+      "fin": 14.56
+    },
+    {
+      "texto": "pasa",
+      "inicio": 14.72,
+      "fin": 14.96
+    },
+    {
+      "texto": "algo",
+      "inicio": 15.12,
+      "fin": 15.28
+    },
+    {
+      "texto": "fascinante.",
+      "inicio": 15.44,
+      "fin": 16.52
+    },
+    {
+      "texto": "Esos",
+      "inicio": 16.72,
+      "fin": 16.96
+    },
+    {
+      "texto": "nódulos",
+      "inicio": 17.04,
+      "fin": 17.52
+    },
+    {
+      "texto": "no",
+      "inicio": 17.6,
+      "fin": 17.68
+    },
+    {
+      "texto": "son",
+      "inicio": 17.76,
+      "fin": 18
+    },
+    {
+      "texto": "cereales:",
+      "inicio": 18.08,
+      "fin": 18.96
+    },
+    {
+      "texto": "son",
+      "inicio": 19.04,
+      "fin": 19.12
+    },
+    {
+      "texto": "una",
+      "inicio": 19.2,
+      "fin": 19.28
+    },
+    {
+      "texto": "comunidad",
+      "inicio": 19.36,
+      "fin": 19.92
+    },
+    {
+      "texto": "viva",
+      "inicio": 20.08,
+      "fin": 20.4
+    },
+    {
+      "texto": "unida",
+      "inicio": 20.56,
+      "fin": 20.88
+    },
+    {
+      "texto": "en",
+      "inicio": 20.96,
+      "fin": 21.04
+    },
+    {
+      "texto": "una",
+      "inicio": 21.12,
+      "fin": 21.2
+    },
+    {
+      "texto": "matriz",
+      "inicio": 21.32,
+      "fin": 21.52
+    },
+    {
+      "texto": "natural",
+      "inicio": 21.6,
+      "fin": 22.08
+    },
+    {
+      "texto": "llamada",
+      "inicio": 22.16,
+      "fin": 22.56
+    },
+    {
+      "texto": "kefiran.",
+      "inicio": 22.72,
+      "fin": 23.56
+    },
+    {
+      "texto": "Mientras",
+      "inicio": 23.76,
+      "fin": 24.08
+    },
+    {
+      "texto": "fermentan",
+      "inicio": 24.16,
+      "fin": 24.56
+    },
+    {
+      "texto": "durante",
+      "inicio": 24.64,
+      "fin": 24.88
+    },
+    {
+      "texto": "veinticuatro",
+      "inicio": 24.96,
+      "fin": 25.52
+    },
+    {
+      "texto": "horas,",
+      "inicio": 25.6,
+      "fin": 26.16
+    },
+    {
+      "texto": "las",
+      "inicio": 26.24,
+      "fin": 26.32
+    },
+    {
+      "texto": "bacterias",
+      "inicio": 26.427,
+      "fin": 26.8
+    },
+    {
+      "texto": "y",
+      "inicio": 26.88,
+      "fin": 26.92
+    },
+    {
+      "texto": "levaduras",
+      "inicio": 26.96,
+      "fin": 27.44
+    },
+    {
+      "texto": "trabajan",
+      "inicio": 27.52,
+      "fin": 27.92
+    },
+    {
+      "texto": "en",
+      "inicio": 28,
+      "fin": 28.08
+    },
+    {
+      "texto": "equipo,",
+      "inicio": 28.2,
+      "fin": 28.88
+    },
+    {
+      "texto": "fabrican",
+      "inicio": 28.96,
+      "fin": 29.36
+    },
+    {
+      "texto": "vitaminas",
+      "inicio": 29.44,
+      "fin": 29.84
+    },
+    {
+      "texto": "del",
+      "inicio": 29.92,
+      "fin": 30
+    },
+    {
+      "texto": "grupo",
+      "inicio": 30.08,
+      "fin": 30.4
+    },
+    {
+      "texto": "be",
+      "inicio": 30.52,
+      "fin": 30.64
+    },
+    {
+      "texto": "y",
+      "inicio": 30.8,
+      "fin": 30.88
+    },
+    {
+      "texto": "predigieren",
+      "inicio": 30.96,
+      "fin": 31.6
+    },
+    {
+      "texto": "parte",
+      "inicio": 31.76,
+      "fin": 32
+    },
+    {
+      "texto": "de",
+      "inicio": 32.08,
+      "fin": 32.12
+    },
+    {
+      "texto": "la",
+      "inicio": 32.16,
+      "fin": 32.24
+    },
+    {
+      "texto": "lactosa.",
+      "inicio": 32.32,
+      "fin": 33.08
+    },
+    {
+      "texto": "Por",
+      "inicio": 33.28,
+      "fin": 33.36
+    },
+    {
+      "texto": "eso",
+      "inicio": 33.44,
+      "fin": 33.68
+    },
+    {
+      "texto": "mucha",
+      "inicio": 33.84,
+      "fin": 34.08
+    },
+    {
+      "texto": "gente",
+      "inicio": 34.16,
+      "fin": 34.4
+    },
+    {
+      "texto": "a",
+      "inicio": 34.427,
+      "fin": 34.453
+    },
+    {
+      "texto": "la",
+      "inicio": 34.48,
+      "fin": 34.56
+    },
+    {
+      "texto": "que",
+      "inicio": 34.6,
+      "fin": 34.64
+    },
+    {
+      "texto": "le",
+      "inicio": 34.72,
+      "fin": 34.8
+    },
+    {
+      "texto": "cae",
+      "inicio": 34.88,
+      "fin": 34.96
+    },
+    {
+      "texto": "pesada",
+      "inicio": 35.04,
+      "fin": 35.44
+    },
+    {
+      "texto": "la",
+      "inicio": 35.52,
+      "fin": 35.6
+    },
+    {
+      "texto": "leche",
+      "inicio": 35.68,
+      "fin": 35.92
+    },
+    {
+      "texto": "común,",
+      "inicio": 36.04,
+      "fin": 36.48
+    },
+    {
+      "texto": "suele",
+      "inicio": 36.56,
+      "fin": 36.8
+    },
+    {
+      "texto": "tolerar",
+      "inicio": 36.88,
+      "fin": 37.28
+    },
+    {
+      "texto": "mejor",
+      "inicio": 37.36,
+      "fin": 37.6
+    },
+    {
+      "texto": "el",
+      "inicio": 37.68,
+      "fin": 37.76
+    },
+    {
+      "texto": "kéfir.",
+      "inicio": 37.8,
+      "fin": 38.44
+    },
+    {
+      "texto": "¿Y",
+      "inicio": 38.64,
+      "fin": 38.72
+    },
+    {
+      "texto": "qué",
+      "inicio": 38.8,
+      "fin": 38.88
+    },
+    {
+      "texto": "pasa",
+      "inicio": 38.96,
+      "fin": 39.2
+    },
+    {
+      "texto": "en",
+      "inicio": 39.24,
+      "fin": 39.28
+    },
+    {
+      "texto": "tu",
+      "inicio": 39.36,
+      "fin": 39.44
+    },
+    {
+      "texto": "cuerpo",
+      "inicio": 39.48,
+      "fin": 39.76
+    },
+    {
+      "texto": "cuando",
+      "inicio": 39.84,
+      "fin": 40.08
+    },
+    {
+      "texto": "sumás",
+      "inicio": 40.2,
+      "fin": 40.4
+    },
+    {
+      "texto": "fermentos",
+      "inicio": 40.48,
+      "fin": 40.96
+    },
+    {
+      "texto": "vivos",
+      "inicio": 41.04,
+      "fin": 41.28
+    },
+    {
+      "texto": "todos",
+      "inicio": 41.44,
+      "fin": 41.68
+    },
+    {
+      "texto": "los",
+      "inicio": 41.76,
+      "fin": 41.84
+    },
+    {
+      "texto": "días?",
+      "inicio": 41.92,
+      "fin": 42.52
+    },
+    {
+      "texto": "En",
+      "inicio": 42.72,
+      "fin": 42.88
+    },
+    {
+      "texto": "un",
+      "inicio": 42.92,
+      "fin": 42.96
+    },
+    {
+      "texto": "ensayo",
+      "inicio": 43.04,
+      "fin": 43.36
+    },
+    {
+      "texto": "clínico",
+      "inicio": 43.44,
+      "fin": 43.84
+    },
+    {
+      "texto": "de",
+      "inicio": 43.88,
+      "fin": 43.92
+    },
+    {
+      "texto": "la",
+      "inicio": 44,
+      "fin": 44.04
+    },
+    {
+      "texto": "Universidad",
+      "inicio": 44.08,
+      "fin": 44.56
+    },
+    {
+      "texto": "de",
+      "inicio": 44.6,
+      "fin": 44.64
+    },
+    {
+      "texto": "Stanford,",
+      "inicio": 44.72,
+      "fin": 45.44
+    },
+    {
+      "texto": "durante",
+      "inicio": 45.52,
+      "fin": 45.84
+    },
+    {
+      "texto": "diez",
+      "inicio": 45.92,
+      "fin": 46.12
+    },
+    {
+      "texto": "semanas",
+      "inicio": 46.16,
+      "fin": 46.72
+    },
+    {
+      "texto": "dieron",
+      "inicio": 46.88,
+      "fin": 47.2
+    },
+    {
+      "texto": "una",
+      "inicio": 47.28,
+      "fin": 47.36
+    },
+    {
+      "texto": "dieta",
+      "inicio": 47.44,
+      "fin": 47.68
+    },
+    {
+      "texto": "rica",
+      "inicio": 47.84,
+      "fin": 48.08
+    },
+    {
+      "texto": "en",
+      "inicio": 48.12,
+      "fin": 48.16
+    },
+    {
+      "texto": "fermentos",
+      "inicio": 48.24,
+      "fin": 48.72
+    },
+    {
+      "texto": "como",
+      "inicio": 48.8,
+      "fin": 48.96
+    },
+    {
+      "texto": "el",
+      "inicio": 49,
+      "fin": 49.04
+    },
+    {
+      "texto": "kéfir",
+      "inicio": 49.12,
+      "fin": 49.52
+    },
+    {
+      "texto": "y",
+      "inicio": 49.6,
+      "fin": 49.64
+    },
+    {
+      "texto": "el",
+      "inicio": 49.68,
+      "fin": 49.76
+    },
+    {
+      "texto": "yogur",
+      "inicio": 49.84,
+      "fin": 50.08
+    },
+    {
+      "texto": "natural.",
+      "inicio": 50.16,
+      "fin": 50.84
+    },
+    {
+      "texto": "El",
+      "inicio": 51.04,
+      "fin": 51.12
+    },
+    {
+      "texto": "resultado",
+      "inicio": 51.2,
+      "fin": 51.84
+    },
+    {
+      "texto": "sorprendió",
+      "inicio": 52,
+      "fin": 52.56
+    },
+    {
+      "texto": "a",
+      "inicio": 52.6,
+      "fin": 52.64
+    },
+    {
+      "texto": "todos:",
+      "inicio": 52.8,
+      "fin": 53.52
+    },
+    {
+      "texto": "no",
+      "inicio": 53.6,
+      "fin": 53.68
+    },
+    {
+      "texto": "solo",
+      "inicio": 53.76,
+      "fin": 54
+    },
+    {
+      "texto": "subió",
+      "inicio": 54.12,
+      "fin": 54.32
+    },
+    {
+      "texto": "la",
+      "inicio": 54.4,
+      "fin": 54.48
+    },
+    {
+      "texto": "diversidad",
+      "inicio": 54.56,
+      "fin": 54.96
+    },
+    {
+      "texto": "de",
+      "inicio": 55.04,
+      "fin": 55.08
+    },
+    {
+      "texto": "bacterias",
+      "inicio": 55.12,
+      "fin": 55.6
+    },
+    {
+      "texto": "buenas",
+      "inicio": 55.68,
+      "fin": 55.92
+    },
+    {
+      "texto": "en",
+      "inicio": 56,
+      "fin": 56.08
+    },
+    {
+      "texto": "el",
+      "inicio": 56.12,
+      "fin": 56.16
+    },
+    {
+      "texto": "intestino,",
+      "inicio": 56.24,
+      "fin": 57.2
+    },
+    {
+      "texto": "sino",
+      "inicio": 57.24,
+      "fin": 57.44
+    },
+    {
+      "texto": "que",
+      "inicio": 57.52,
+      "fin": 57.6
+    },
+    {
+      "texto": "bajaron",
+      "inicio": 57.653,
+      "fin": 58.08
+    },
+    {
+      "texto": "diecinueve",
+      "inicio": 58.2,
+      "fin": 58.72
+    },
+    {
+      "texto": "marcadores",
+      "inicio": 58.88,
+      "fin": 59.36
+    },
+    {
+      "texto": "de",
+      "inicio": 59.44,
+      "fin": 59.493
+    },
+    {
+      "texto": "inflamación",
+      "inicio": 59.547,
+      "fin": 60
+    },
+    {
+      "texto": "en",
+      "inicio": 60.08,
+      "fin": 60.16
+    },
+    {
+      "texto": "sangre",
+      "inicio": 60.24,
+      "fin": 60.72
+    },
+    {
+      "texto": "al",
+      "inicio": 60.8,
+      "fin": 61.04
+    },
+    {
+      "texto": "mismo",
+      "inicio": 61.147,
+      "fin": 61.36
+    },
+    {
+      "texto": "tiempo.",
+      "inicio": 61.44,
+      "fin": 62.32
+    },
+    {
+      "texto": "Pero",
+      "inicio": 62.36,
+      "fin": 62.64
+    },
+    {
+      "texto": "ojo",
+      "inicio": 62.72,
+      "fin": 63.04
+    },
+    {
+      "texto": "con",
+      "inicio": 63.12,
+      "fin": 63.2
+    },
+    {
+      "texto": "la",
+      "inicio": 63.24,
+      "fin": 63.28
+    },
+    {
+      "texto": "trampa",
+      "inicio": 63.36,
+      "fin": 63.6
+    },
+    {
+      "texto": "del",
+      "inicio": 63.68,
+      "fin": 63.76
+    },
+    {
+      "texto": "supermercado:",
+      "inicio": 63.92,
+      "fin": 64.88
+    },
+    {
+      "texto": "muchas",
+      "inicio": 65,
+      "fin": 65.2
+    },
+    {
+      "texto": "bebidas",
+      "inicio": 65.28,
+      "fin": 65.52
+    },
+    {
+      "texto": "comerciales",
+      "inicio": 65.6,
+      "fin": 66.24
+    },
+    {
+      "texto": "se",
+      "inicio": 66.32,
+      "fin": 66.4
+    },
+    {
+      "texto": "pasteurizan",
+      "inicio": 66.56,
+      "fin": 67.12
+    },
+    {
+      "texto": "después",
+      "inicio": 67.2,
+      "fin": 67.6
+    },
+    {
+      "texto": "de",
+      "inicio": 67.64,
+      "fin": 67.68
+    },
+    {
+      "texto": "fermentar,",
+      "inicio": 67.76,
+      "fin": 68.64
+    },
+    {
+      "texto": "y",
+      "inicio": 68.72,
+      "fin": 68.76
+    },
+    {
+      "texto": "ese",
+      "inicio": 68.8,
+      "fin": 68.96
+    },
+    {
+      "texto": "calor",
+      "inicio": 69.04,
+      "fin": 69.36
+    },
+    {
+      "texto": "mata",
+      "inicio": 69.6,
+      "fin": 69.84
+    },
+    {
+      "texto": "los",
+      "inicio": 69.92,
+      "fin": 70
+    },
+    {
+      "texto": "probióticos",
+      "inicio": 70.08,
+      "fin": 70.64
+    },
+    {
+      "texto": "vivos,",
+      "inicio": 70.72,
+      "fin": 71.36
+    },
+    {
+      "texto": "o",
+      "inicio": 71.48,
+      "fin": 71.6
+    },
+    {
+      "texto": "vienen",
+      "inicio": 71.84,
+      "fin": 72.08
+    },
+    {
+      "texto": "cargadas",
+      "inicio": 72.16,
+      "fin": 72.56
+    },
+    {
+      "texto": "de",
+      "inicio": 72.6,
+      "fin": 72.64
+    },
+    {
+      "texto": "azúcar.",
+      "inicio": 72.72,
+      "fin": 73.44
+    },
+    {
+      "texto": "Por",
+      "inicio": 73.52,
+      "fin": 73.6
+    },
+    {
+      "texto": "eso",
+      "inicio": 73.72,
+      "fin": 73.84
+    },
+    {
+      "texto": "conviene",
+      "inicio": 73.92,
+      "fin": 74.24
+    },
+    {
+      "texto": "elegir",
+      "inicio": 74.32,
+      "fin": 74.64
+    },
+    {
+      "texto": "fermentos",
+      "inicio": 74.72,
+      "fin": 75.2
+    },
+    {
+      "texto": "reales,",
+      "inicio": 75.28,
+      "fin": 75.92
+    },
+    {
+      "texto": "que",
+      "inicio": 76,
+      "fin": 76.08
+    },
+    {
+      "texto": "no",
+      "inicio": 76.16,
+      "fin": 76.32
+    },
+    {
+      "texto": "se",
+      "inicio": 76.4,
+      "fin": 76.48
+    },
+    {
+      "texto": "calientan",
+      "inicio": 76.56,
+      "fin": 76.96
+    },
+    {
+      "texto": "después",
+      "inicio": 77.04,
+      "fin": 77.28
+    },
+    {
+      "texto": "de",
+      "inicio": 77.32,
+      "fin": 77.36
+    },
+    {
+      "texto": "fermentar,",
+      "inicio": 77.44,
+      "fin": 78.24
+    },
+    {
+      "texto": "combinando",
+      "inicio": 78.32,
+      "fin": 78.8
+    },
+    {
+      "texto": "yogur",
+      "inicio": 78.88,
+      "fin": 79.2
+    },
+    {
+      "texto": "natural",
+      "inicio": 79.28,
+      "fin": 79.68
+    },
+    {
+      "texto": "con",
+      "inicio": 79.84,
+      "fin": 80
+    },
+    {
+      "texto": "kéfir",
+      "inicio": 80.04,
+      "fin": 80.4
+    },
+    {
+      "texto": "vivo…",
+      "inicio": 80.44,
+      "fin": 81.04
+    },
+    {
+      "texto": "que",
+      "inicio": 81.08,
+      "fin": 81.12
+    },
+    {
+      "texto": "además",
+      "inicio": 81.2,
+      "fin": 81.6
+    },
+    {
+      "texto": "existe",
+      "inicio": 81.68,
+      "fin": 82.08
+    },
+    {
+      "texto": "en",
+      "inicio": 82.12,
+      "fin": 82.16
+    },
+    {
+      "texto": "versión",
+      "inicio": 82.28,
+      "fin": 82.48
+    },
+    {
+      "texto": "de",
+      "inicio": 82.56,
+      "fin": 82.64
+    },
+    {
+      "texto": "agua",
+      "inicio": 82.72,
+      "fin": 82.96
+    },
+    {
+      "texto": "si",
+      "inicio": 83.04,
+      "fin": 83.12
+    },
+    {
+      "texto": "evitás",
+      "inicio": 83.16,
+      "fin": 83.44
+    },
+    {
+      "texto": "los",
+      "inicio": 83.52,
+      "fin": 83.6
+    },
+    {
+      "texto": "lácteos.",
+      "inicio": 83.68,
+      "fin": 84.36
+    },
+    {
+      "texto": "¿Ya",
+      "inicio": 84.56,
+      "fin": 84.72
+    },
+    {
+      "texto": "probaste",
+      "inicio": 84.8,
+      "fin": 85.12
+    },
+    {
+      "texto": "kéfir",
+      "inicio": 85.2,
+      "fin": 85.52
+    },
+    {
+      "texto": "alguna",
+      "inicio": 85.6,
+      "fin": 85.84
+    },
+    {
+      "texto": "vez",
+      "inicio": 85.92,
+      "fin": 86.16
+    },
+    {
+      "texto": "o",
+      "inicio": 86.4,
+      "fin": 86.48
+    },
+    {
+      "texto": "querés",
+      "inicio": 86.56,
+      "fin": 86.88
+    },
+    {
+      "texto": "aprender",
+      "inicio": 86.92,
+      "fin": 87.28
+    },
+    {
+      "texto": "a",
+      "inicio": 87.307,
+      "fin": 87.333
+    },
+    {
+      "texto": "sumarlo",
+      "inicio": 87.36,
+      "fin": 87.68
+    },
+    {
+      "texto": "en",
+      "inicio": 87.76,
+      "fin": 87.84
+    },
+    {
+      "texto": "casa?",
+      "inicio": 87.88,
+      "fin": 88.24
+    },
+    {
+      "texto": "Guardá",
+      "inicio": 88.64,
+      "fin": 88.92
+    },
+    {
+      "texto": "este",
+      "inicio": 88.96,
+      "fin": 89.12
+    },
+    {
+      "texto": "video",
+      "inicio": 89.2,
+      "fin": 89.6
+    },
+    {
+      "texto": "y",
+      "inicio": 89.76,
+      "fin": 89.84
+    },
+    {
+      "texto": "seguinos",
+      "inicio": 89.92,
+      "fin": 90.32
+    },
+    {
+      "texto": "en",
+      "inicio": 90.36,
+      "fin": 90.4
+    },
+    {
+      "texto": "Nutrir",
+      "inicio": 90.48,
+      "fin": 90.8
+    },
+    {
+      "texto": "Salta.",
+      "inicio": 90.88,
+      "fin": 91.6
+    }
+  ]
+}

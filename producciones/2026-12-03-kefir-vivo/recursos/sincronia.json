@@ -1,0 +1,1742 @@
+{
+  "hash": "82f07f8fd0865dc2",
+  "metodo": "alineacion-api",
+  "duracionSeg": 91.7,
+  "escenas": [
+    {
+      "id": "gancho",
+      "inicioSeg": 0,
+      "finSeg": 12.16
+    },
+    {
+      "id": "nace",
+      "inicioSeg": 12.16,
+      "finSeg": 16.52
+    },
+    {
+      "id": "nodulo",
+      "inicioSeg": 16.6,
+      "finSeg": 23.56
+    },
+    {
+      "id": "equipo",
+      "inicioSeg": 23.64,
+      "finSeg": 33.08
+    },
+    {
+      "id": "lactosa",
+      "inicioSeg": 33.16,
+      "finSeg": 38.44
+    },
+    {
+      "id": "pregunta",
+      "inicioSeg": 38.52,
+      "finSeg": 42.52
+    },
+    {
+      "id": "stanford",
+      "inicioSeg": 42.6,
+      "finSeg": 50.84
+    },
+    {
+      "id": "resultado",
+      "inicioSeg": 50.92,
+      "finSeg": 62.32
+    },
+    {
+      "id": "trampa",
+      "inicioSeg": 62.27,
+      "finSeg": 73.44
+    },
+    {
+      "id": "reales",
+      "inicioSeg": 73.4,
+      "finSeg": 84.36
+    },
+    {
+      "id": "cierre",
+      "inicioSeg": 84.44,
+      "finSeg": 89.6
+    },
+    {
+      "id": "redes",
+      "inicioSeg": 89.64,
+      "finSeg": 91.6
+    }
+  ],
+  "subtitulos": [
+    {
+      "text": "Estos",
+      "startMs": 0,
+      "endMs": 320,
+      "timestampMs": 160,
+      "confidence": 1
+    },
+    {
+      "text": " granitos",
+      "startMs": 440,
+      "endMs": 800,
+      "timestampMs": 620,
+      "confidence": 1
+    },
+    {
+      "text": " blancos",
+      "startMs": 880,
+      "endMs": 1440,
+      "timestampMs": 1160,
+      "confidence": 1
+    },
+    {
+      "text": " parecen",
+      "startMs": 1520,
+      "endMs": 1920,
+      "timestampMs": 1720,
+      "confidence": 1
+    },
+    {
+      "text": " pedacitos",
+      "startMs": 2000,
+      "endMs": 2480,
+      "timestampMs": 2240,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 2520,
+      "endMs": 2560,
+      "timestampMs": 2540,
+      "confidence": 1
+    },
+    {
+      "text": " coliflor…",
+      "startMs": 2640,
+      "endMs": 3760,
+      "timestampMs": 3200,
+      "confidence": 1
+    },
+    {
+      "text": " pero",
+      "startMs": 3840,
+      "endMs": 3960,
+      "timestampMs": 3900,
+      "confidence": 1
+    },
+    {
+      "text": " fabrican",
+      "startMs": 4000,
+      "endMs": 4480,
+      "timestampMs": 4240,
+      "confidence": 1
+    },
+    {
+      "text": " una",
+      "startMs": 4560,
+      "endMs": 4640,
+      "timestampMs": 4600,
+      "confidence": 1
+    },
+    {
+      "text": " bebida",
+      "startMs": 4720,
+      "endMs": 5040,
+      "timestampMs": 4880,
+      "confidence": 1
+    },
+    {
+      "text": " viva",
+      "startMs": 5200,
+      "endMs": 5520,
+      "timestampMs": 5360,
+      "confidence": 1
+    },
+    {
+      "text": " con",
+      "startMs": 5600,
+      "endMs": 5760,
+      "timestampMs": 5680,
+      "confidence": 1
+    },
+    {
+      "text": " hasta",
+      "startMs": 5840,
+      "endMs": 6000,
+      "timestampMs": 5920,
+      "confidence": 1
+    },
+    {
+      "text": " cincuenta",
+      "startMs": 6080,
+      "endMs": 6640,
+      "timestampMs": 6360,
+      "confidence": 1
+    },
+    {
+      "text": " especies",
+      "startMs": 6720,
+      "endMs": 7120,
+      "timestampMs": 6920,
+      "confidence": 1
+    },
+    {
+      "text": " distintas",
+      "startMs": 7240,
+      "endMs": 7600,
+      "timestampMs": 7420,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 7680,
+      "endMs": 7720,
+      "timestampMs": 7700,
+      "confidence": 1
+    },
+    {
+      "text": " bacterias",
+      "startMs": 7760,
+      "endMs": 8320,
+      "timestampMs": 8040,
+      "confidence": 1
+    },
+    {
+      "text": " y",
+      "startMs": 8360,
+      "endMs": 8400,
+      "timestampMs": 8380,
+      "confidence": 1
+    },
+    {
+      "text": " levaduras",
+      "startMs": 8480,
+      "endMs": 9040,
+      "timestampMs": 8760,
+      "confidence": 1
+    },
+    {
+      "text": " que",
+      "startMs": 9360,
+      "endMs": 9440,
+      "timestampMs": 9400,
+      "confidence": 1
+    },
+    {
+      "text": " ayudan",
+      "startMs": 9520,
+      "endMs": 9840,
+      "timestampMs": 9680,
+      "confidence": 1
+    },
+    {
+      "text": " a",
+      "startMs": 9880,
+      "endMs": 9920,
+      "timestampMs": 9900,
+      "confidence": 1
+    },
+    {
+      "text": " bajar",
+      "startMs": 10027,
+      "endMs": 10240,
+      "timestampMs": 10134,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 10280,
+      "endMs": 10320,
+      "timestampMs": 10300,
+      "confidence": 1
+    },
+    {
+      "text": " inflamación",
+      "startMs": 10360,
+      "endMs": 10960,
+      "timestampMs": 10660,
+      "confidence": 1
+    },
+    {
+      "text": " desde",
+      "startMs": 11040,
+      "endMs": 11200,
+      "timestampMs": 11120,
+      "confidence": 1
+    },
+    {
+      "text": " adentro.",
+      "startMs": 11280,
+      "endMs": 12160,
+      "timestampMs": 11720,
+      "confidence": 1
+    },
+    {
+      "text": " Así",
+      "startMs": 12280,
+      "endMs": 12560,
+      "timestampMs": 12420,
+      "confidence": 1
+    },
+    {
+      "text": " nace",
+      "startMs": 12800,
+      "endMs": 13040,
+      "timestampMs": 12920,
+      "confidence": 1
+    },
+    {
+      "text": " el",
+      "startMs": 13120,
+      "endMs": 13200,
+      "timestampMs": 13160,
+      "confidence": 1
+    },
+    {
+      "text": " kéfir,",
+      "startMs": 13280,
+      "endMs": 13920,
+      "timestampMs": 13600,
+      "confidence": 1
+    },
+    {
+      "text": " y",
+      "startMs": 13960,
+      "endMs": 14000,
+      "timestampMs": 13980,
+      "confidence": 1
+    },
+    {
+      "text": " adentro",
+      "startMs": 14080,
+      "endMs": 14560,
+      "timestampMs": 14320,
+      "confidence": 1
+    },
+    {
+      "text": " pasa",
+      "startMs": 14720,
+      "endMs": 14960,
+      "timestampMs": 14840,
+      "confidence": 1
+    },
+    {
+      "text": " algo",
+      "startMs": 15120,
+      "endMs": 15280,
+      "timestampMs": 15200,
+      "confidence": 1
+    },
+    {
+      "text": " fascinante.",
+      "startMs": 15440,
+      "endMs": 16520,
+      "timestampMs": 15980,
+      "confidence": 1
+    },
+    {
+      "text": " Esos",
+      "startMs": 16720,
+      "endMs": 16960,
+      "timestampMs": 16840,
+      "confidence": 1
+    },
+    {
+      "text": " nódulos",
+      "startMs": 17040,
+      "endMs": 17520,
+      "timestampMs": 17280,
+      "confidence": 1
+    },
+    {
+      "text": " no",
+      "startMs": 17600,
+      "endMs": 17680,
+      "timestampMs": 17640,
+      "confidence": 1
+    },
+    {
+      "text": " son",
+      "startMs": 17760,
+      "endMs": 18000,
+      "timestampMs": 17880,
+      "confidence": 1
+    },
+    {
+      "text": " cereales:",
+      "startMs": 18080,
+      "endMs": 18960,
+      "timestampMs": 18520,
+      "confidence": 1
+    },
+    {
+      "text": " son",
+      "startMs": 19040,
+      "endMs": 19120,
+      "timestampMs": 19080,
+      "confidence": 1
+    },
+    {
+      "text": " una",
+      "startMs": 19200,
+      "endMs": 19280,
+      "timestampMs": 19240,
+      "confidence": 1
+    },
+    {
+      "text": " comunidad",
+      "startMs": 19360,
+      "endMs": 19920,
+      "timestampMs": 19640,
+      "confidence": 1
+    },
+    {
+      "text": " viva",
+      "startMs": 20080,
+      "endMs": 20400,
+      "timestampMs": 20240,
+      "confidence": 1
+    },
+    {
+      "text": " unida",
+      "startMs": 20560,
+      "endMs": 20880,
+      "timestampMs": 20720,
+      "confidence": 1
+    },
+    {
+      "text": " en",
+      "startMs": 20960,
+      "endMs": 21040,
+      "timestampMs": 21000,
+      "confidence": 1
+    },
+    {
+      "text": " una",
+      "startMs": 21120,
+      "endMs": 21200,
+      "timestampMs": 21160,
+      "confidence": 1
+    },
+    {
+      "text": " matriz",
+      "startMs": 21320,
+      "endMs": 21520,
+      "timestampMs": 21420,
+      "confidence": 1
+    },
+    {
+      "text": " natural",
+      "startMs": 21600,
+      "endMs": 22080,
+      "timestampMs": 21840,
+      "confidence": 1
+    },
+    {
+      "text": " llamada",
+      "startMs": 22160,
+      "endMs": 22560,
+      "timestampMs": 22360,
+      "confidence": 1
+    },
+    {
+      "text": " kefiran.",
+      "startMs": 22720,
+      "endMs": 23560,
+      "timestampMs": 23140,
+      "confidence": 1
+    },
+    {
+      "text": " Mientras",
+      "startMs": 23760,
+      "endMs": 24080,
+      "timestampMs": 23920,
+      "confidence": 1
+    },
+    {
+      "text": " fermentan",
+      "startMs": 24160,
+      "endMs": 24560,
+      "timestampMs": 24360,
+      "confidence": 1
+    },
+    {
+      "text": " durante",
+      "startMs": 24640,
+      "endMs": 24880,
+      "timestampMs": 24760,
+      "confidence": 1
+    },
+    {
+      "text": " veinticuatro",
+      "startMs": 24960,
+      "endMs": 25520,
+      "timestampMs": 25240,
+      "confidence": 1
+    },
+    {
+      "text": " horas,",
+      "startMs": 25600,
+      "endMs": 26160,
+      "timestampMs": 25880,
+      "confidence": 1
+    },
+    {
+      "text": " las",
+      "startMs": 26240,
+      "endMs": 26320,
+      "timestampMs": 26280,
+      "confidence": 1
+    },
+    {
+      "text": " bacterias",
+      "startMs": 26427,
+      "endMs": 26800,
+      "timestampMs": 26614,
+      "confidence": 1
+    },
+    {
+      "text": " y",
+      "startMs": 26880,
+      "endMs": 26920,
+      "timestampMs": 26900,
+      "confidence": 1
+    },
+    {
+      "text": " levaduras",
+      "startMs": 26960,
+      "endMs": 27440,
+      "timestampMs": 27200,
+      "confidence": 1
+    },
+    {
+      "text": " trabajan",
+      "startMs": 27520,
+      "endMs": 27920,
+      "timestampMs": 27720,
+      "confidence": 1
+    },
+    {
+      "text": " en",
+      "startMs": 28000,
+      "endMs": 28080,
+      "timestampMs": 28040,
+      "confidence": 1
+    },
+    {
+      "text": " equipo,",
+      "startMs": 28200,
+      "endMs": 28880,
+      "timestampMs": 28540,
+      "confidence": 1
+    },
+    {
+      "text": " fabrican",
+      "startMs": 28960,
+      "endMs": 29360,
+      "timestampMs": 29160,
+      "confidence": 1
+    },
+    {
+      "text": " vitaminas",
+      "startMs": 29440,
+      "endMs": 29840,
+      "timestampMs": 29640,
+      "confidence": 1
+    },
+    {
+      "text": " del",
+      "startMs": 29920,
+      "endMs": 30000,
+      "timestampMs": 29960,
+      "confidence": 1
+    },
+    {
+      "text": " grupo",
+      "startMs": 30080,
+      "endMs": 30400,
+      "timestampMs": 30240,
+      "confidence": 1
+    },
+    {
+      "text": " be",
+      "startMs": 30520,
+      "endMs": 30640,
+      "timestampMs": 30580,
+      "confidence": 1
+    },
+    {
+      "text": " y",
+      "startMs": 30800,
+      "endMs": 30880,
+      "timestampMs": 30840,
+      "confidence": 1
+    },
+    {
+      "text": " predigieren",
+      "startMs": 30960,
+      "endMs": 31600,
+      "timestampMs": 31280,
+      "confidence": 1
+    },
+    {
+      "text": " parte",
+      "startMs": 31760,
+      "endMs": 32000,
+      "timestampMs": 31880,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 32080,
+      "endMs": 32120,
+      "timestampMs": 32100,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 32160,
+      "endMs": 32240,
+      "timestampMs": 32200,
+      "confidence": 1
+    },
+    {
+      "text": " lactosa.",
+      "startMs": 32320,
+      "endMs": 33080,
+      "timestampMs": 32700,
+      "confidence": 1
+    },
+    {
+      "text": " Por",
+      "startMs": 33280,
+      "endMs": 33360,
+      "timestampMs": 33320,
+      "confidence": 1
+    },
+    {
+      "text": " eso",
+      "startMs": 33440,
+      "endMs": 33680,
+      "timestampMs": 33560,
+      "confidence": 1
+    },
+    {
+      "text": " mucha",
+      "startMs": 33840,
+      "endMs": 34080,
+      "timestampMs": 33960,
+      "confidence": 1
+    },
+    {
+      "text": " gente",
+      "startMs": 34160,
+      "endMs": 34400,
+      "timestampMs": 34280,
+      "confidence": 1
+    },
+    {
+      "text": " a",
+      "startMs": 34427,
+      "endMs": 34453,
+      "timestampMs": 34440,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 34480,
+      "endMs": 34560,
+      "timestampMs": 34520,
+      "confidence": 1
+    },
+    {
+      "text": " que",
+      "startMs": 34600,
+      "endMs": 34640,
+      "timestampMs": 34620,
+      "confidence": 1
+    },
+    {
+      "text": " le",
+      "startMs": 34720,
+      "endMs": 34800,
+      "timestampMs": 34760,
+      "confidence": 1
+    },
+    {
+      "text": " cae",
+      "startMs": 34880,
+      "endMs": 34960,
+      "timestampMs": 34920,
+      "confidence": 1
+    },
+    {
+      "text": " pesada",
+      "startMs": 35040,
+      "endMs": 35440,
+      "timestampMs": 35240,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 35520,
+      "endMs": 35600,
+      "timestampMs": 35560,
+      "confidence": 1
+    },
+    {
+      "text": " leche",
+      "startMs": 35680,
+      "endMs": 35920,
+      "timestampMs": 35800,
+      "confidence": 1
+    },
+    {
+      "text": " común,",
+      "startMs": 36040,
+      "endMs": 36480,
+      "timestampMs": 36260,
+      "confidence": 1
+    },
+    {
+      "text": " suele",
+      "startMs": 36560,
+      "endMs": 36800,
+      "timestampMs": 36680,
+      "confidence": 1
+    },
+    {
+      "text": " tolerar",
+      "startMs": 36880,
+      "endMs": 37280,
+      "timestampMs": 37080,
+      "confidence": 1
+    },
+    {
+      "text": " mejor",
+      "startMs": 37360,
+      "endMs": 37600,
+      "timestampMs": 37480,
+      "confidence": 1
+    },
+    {
+      "text": " el",
+      "startMs": 37680,
+      "endMs": 37760,
+      "timestampMs": 37720,
+      "confidence": 1
+    },
+    {
+      "text": " kéfir.",
+      "startMs": 37800,
+      "endMs": 38440,
+      "timestampMs": 38120,
+      "confidence": 1
+    },
+    {
+      "text": " ¿Y",
+      "startMs": 38640,
+      "endMs": 38720,
+      "timestampMs": 38680,
+      "confidence": 1
+    },
+    {
+      "text": " qué",
+      "startMs": 38800,
+      "endMs": 38880,
+      "timestampMs": 38840,
+      "confidence": 1
+    },
+    {
+      "text": " pasa",
+      "startMs": 38960,
+      "endMs": 39200,
+      "timestampMs": 39080,
+      "confidence": 1
+    },
+    {
+      "text": " en",
+      "startMs": 39240,
+      "endMs": 39280,
+      "timestampMs": 39260,
+      "confidence": 1
+    },
+    {
+      "text": " tu",
+      "startMs": 39360,
+      "endMs": 39440,
+      "timestampMs": 39400,
+      "confidence": 1
+    },
+    {
+      "text": " cuerpo",
+      "startMs": 39480,
+      "endMs": 39760,
+      "timestampMs": 39620,
+      "confidence": 1
+    },
+    {
+      "text": " cuando",
+      "startMs": 39840,
+      "endMs": 40080,
+      "timestampMs": 39960,
+      "confidence": 1
+    },
+    {
+      "text": " sumás",
+      "startMs": 40200,
+      "endMs": 40400,
+      "timestampMs": 40300,
+      "confidence": 1
+    },
+    {
+      "text": " fermentos",
+      "startMs": 40480,
+      "endMs": 40960,
+      "timestampMs": 40720,
+      "confidence": 1
+    },
+    {
+      "text": " vivos",
+      "startMs": 41040,
+      "endMs": 41280,
+      "timestampMs": 41160,
+      "confidence": 1
+    },
+    {
+      "text": " todos",
+      "startMs": 41440,
+      "endMs": 41680,
+      "timestampMs": 41560,
+      "confidence": 1
+    },
+    {
+      "text": " los",
+      "startMs": 41760,
+      "endMs": 41840,
+      "timestampMs": 41800,
+      "confidence": 1
+    },
+    {
+      "text": " días?",
+      "startMs": 41920,
+      "endMs": 42520,
+      "timestampMs": 42220,
+      "confidence": 1
+    },
+    {
+      "text": " En",
+      "startMs": 42720,
+      "endMs": 42880,
+      "timestampMs": 42800,
+      "confidence": 1
+    },
+    {
+      "text": " un",
+      "startMs": 42920,
+      "endMs": 42960,
+      "timestampMs": 42940,
+      "confidence": 1
+    },
+    {
+      "text": " ensayo",
+      "startMs": 43040,
+      "endMs": 43360,
+      "timestampMs": 43200,
+      "confidence": 1
+    },
+    {
+      "text": " clínico",
+      "startMs": 43440,
+      "endMs": 43840,
+      "timestampMs": 43640,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 43880,
+      "endMs": 43920,
+      "timestampMs": 43900,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 44000,
+      "endMs": 44040,
+      "timestampMs": 44020,
+      "confidence": 1
+    },
+    {
+      "text": " Universidad",
+      "startMs": 44080,
+      "endMs": 44560,
+      "timestampMs": 44320,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 44600,
+      "endMs": 44640,
+      "timestampMs": 44620,
+      "confidence": 1
+    },
+    {
+      "text": " Stanford,",
+      "startMs": 44720,
+      "endMs": 45440,
+      "timestampMs": 45080,
+      "confidence": 1
+    },
+    {
+      "text": " durante",
+      "startMs": 45520,
+      "endMs": 45840,
+      "timestampMs": 45680,
+      "confidence": 1
+    },
+    {
+      "text": " diez",
+      "startMs": 45920,
+      "endMs": 46120,
+      "timestampMs": 46020,
+      "confidence": 1
+    },
+    {
+      "text": " semanas",
+      "startMs": 46160,
+      "endMs": 46720,
+      "timestampMs": 46440,
+      "confidence": 1
+    },
+    {
+      "text": " dieron",
+      "startMs": 46880,
+      "endMs": 47200,
+      "timestampMs": 47040,
+      "confidence": 1
+    },
+    {
+      "text": " una",
+      "startMs": 47280,
+      "endMs": 47360,
+      "timestampMs": 47320,
+      "confidence": 1
+    },
+    {
+      "text": " dieta",
+      "startMs": 47440,
+      "endMs": 47680,
+      "timestampMs": 47560,
+      "confidence": 1
+    },
+    {
+      "text": " rica",
+      "startMs": 47840,
+      "endMs": 48080,
+      "timestampMs": 47960,
+      "confidence": 1
+    },
+    {
+      "text": " en",
+      "startMs": 48120,
+      "endMs": 48160,
+      "timestampMs": 48140,
+      "confidence": 1
+    },
+    {
+      "text": " fermentos",
+      "startMs": 48240,
+      "endMs": 48720,
+      "timestampMs": 48480,
+      "confidence": 1
+    },
+    {
+      "text": " como",
+      "startMs": 48800,
+      "endMs": 48960,
+      "timestampMs": 48880,
+      "confidence": 1
+    },
+    {
+      "text": " el",
+      "startMs": 49000,
+      "endMs": 49040,
+      "timestampMs": 49020,
+      "confidence": 1
+    },
+    {
+      "text": " kéfir",
+      "startMs": 49120,
+      "endMs": 49520,
+      "timestampMs": 49320,
+      "confidence": 1
+    },
+    {
+      "text": " y",
+      "startMs": 49600,
+      "endMs": 49640,
+      "timestampMs": 49620,
+      "confidence": 1
+    },
+    {
+      "text": " el",
+      "startMs": 49680,
+      "endMs": 49760,
+      "timestampMs": 49720,
+      "confidence": 1
+    },
+    {
+      "text": " yogur",
+      "startMs": 49840,
+      "endMs": 50080,
+      "timestampMs": 49960,
+      "confidence": 1
+    },
+    {
+      "text": " natural.",
+      "startMs": 50160,
+      "endMs": 50840,
+      "timestampMs": 50500,
+      "confidence": 1
+    },
+    {
+      "text": " El",
+      "startMs": 51040,
+      "endMs": 51120,
+      "timestampMs": 51080,
+      "confidence": 1
+    },
+    {
+      "text": " resultado",
+      "startMs": 51200,
+      "endMs": 51840,
+      "timestampMs": 51520,
+      "confidence": 1
+    },
+    {
+      "text": " sorprendió",
+      "startMs": 52000,
+      "endMs": 52560,
+      "timestampMs": 52280,
+      "confidence": 1
+    },
+    {
+      "text": " a",
+      "startMs": 52600,
+      "endMs": 52640,
+      "timestampMs": 52620,
+      "confidence": 1
+    },
+    {
+      "text": " todos:",
+      "startMs": 52800,
+      "endMs": 53520,
+      "timestampMs": 53160,
+      "confidence": 1
+    },
+    {
+      "text": " no",
+      "startMs": 53600,
+      "endMs": 53680,
+      "timestampMs": 53640,
+      "confidence": 1
+    },
+    {
+      "text": " solo",
+      "startMs": 53760,
+      "endMs": 54000,
+      "timestampMs": 53880,
+      "confidence": 1
+    },
+    {
+      "text": " subió",
+      "startMs": 54120,
+      "endMs": 54320,
+      "timestampMs": 54220,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 54400,
+      "endMs": 54480,
+      "timestampMs": 54440,
+      "confidence": 1
+    },
+    {
+      "text": " diversidad",
+      "startMs": 54560,
+      "endMs": 54960,
+      "timestampMs": 54760,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 55040,
+      "endMs": 55080,
+      "timestampMs": 55060,
+      "confidence": 1
+    },
+    {
+      "text": " bacterias",
+      "startMs": 55120,
+      "endMs": 55600,
+      "timestampMs": 55360,
+      "confidence": 1
+    },
+    {
+      "text": " buenas",
+      "startMs": 55680,
+      "endMs": 55920,
+      "timestampMs": 55800,
+      "confidence": 1
+    },
+    {
+      "text": " en",
+      "startMs": 56000,
+      "endMs": 56080,
+      "timestampMs": 56040,
+      "confidence": 1
+    },
+    {
+      "text": " el",
+      "startMs": 56120,
+      "endMs": 56160,
+      "timestampMs": 56140,
+      "confidence": 1
+    },
+    {
+      "text": " intestino,",
+      "startMs": 56240,
+      "endMs": 57200,
+      "timestampMs": 56720,
+      "confidence": 1
+    },
+    {
+      "text": " sino",
+      "startMs": 57240,
+      "endMs": 57440,
+      "timestampMs": 57340,
+      "confidence": 1
+    },
+    {
+      "text": " que",
+      "startMs": 57520,
+      "endMs": 57600,
+      "timestampMs": 57560,
+      "confidence": 1
+    },
+    {
+      "text": " bajaron",
+      "startMs": 57653,
+      "endMs": 58080,
+      "timestampMs": 57867,
+      "confidence": 1
+    },
+    {
+      "text": " diecinueve",
+      "startMs": 58200,
+      "endMs": 58720,
+      "timestampMs": 58460,
+      "confidence": 1
+    },
+    {
+      "text": " marcadores",
+      "startMs": 58880,
+      "endMs": 59360,
+      "timestampMs": 59120,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 59440,
+      "endMs": 59493,
+      "timestampMs": 59467,
+      "confidence": 1
+    },
+    {
+      "text": " inflamación",
+      "startMs": 59547,
+      "endMs": 60000,
+      "timestampMs": 59774,
+      "confidence": 1
+    },
+    {
+      "text": " en",
+      "startMs": 60080,
+      "endMs": 60160,
+      "timestampMs": 60120,
+      "confidence": 1
+    },
+    {
+      "text": " sangre",
+      "startMs": 60240,
+      "endMs": 60720,
+      "timestampMs": 60480,
+      "confidence": 1
+    },
+    {
+      "text": " al",
+      "startMs": 60800,
+      "endMs": 61040,
+      "timestampMs": 60920,
+      "confidence": 1
+    },
+    {
+      "text": " mismo",
+      "startMs": 61147,
+      "endMs": 61360,
+      "timestampMs": 61254,
+      "confidence": 1
+    },
+    {
+      "text": " tiempo.",
+      "startMs": 61440,
+      "endMs": 62320,
+      "timestampMs": 61880,
+      "confidence": 1
+    },
+    {
+      "text": " Pero",
+      "startMs": 62360,
+      "endMs": 62640,
+      "timestampMs": 62500,
+      "confidence": 1
+    },
+    {
+      "text": " ojo",
+      "startMs": 62720,
+      "endMs": 63040,
+      "timestampMs": 62880,
+      "confidence": 1
+    },
+    {
+      "text": " con",
+      "startMs": 63120,
+      "endMs": 63200,
+      "timestampMs": 63160,
+      "confidence": 1
+    },
+    {
+      "text": " la",
+      "startMs": 63240,
+      "endMs": 63280,
+      "timestampMs": 63260,
+      "confidence": 1
+    },
+    {
+      "text": " trampa",
+      "startMs": 63360,
+      "endMs": 63600,
+      "timestampMs": 63480,
+      "confidence": 1
+    },
+    {
+      "text": " del",
+      "startMs": 63680,
+      "endMs": 63760,
+      "timestampMs": 63720,
+      "confidence": 1
+    },
+    {
+      "text": " supermercado:",
+      "startMs": 63920,
+      "endMs": 64880,
+      "timestampMs": 64400,
+      "confidence": 1
+    },
+    {
+      "text": " muchas",
+      "startMs": 65000,
+      "endMs": 65200,
+      "timestampMs": 65100,
+      "confidence": 1
+    },
+    {
+      "text": " bebidas",
+      "startMs": 65280,
+      "endMs": 65520,
+      "timestampMs": 65400,
+      "confidence": 1
+    },
+    {
+      "text": " comerciales",
+      "startMs": 65600,
+      "endMs": 66240,
+      "timestampMs": 65920,
+      "confidence": 1
+    },
+    {
+      "text": " se",
+      "startMs": 66320,
+      "endMs": 66400,
+      "timestampMs": 66360,
+      "confidence": 1
+    },
+    {
+      "text": " pasteurizan",
+      "startMs": 66560,
+      "endMs": 67120,
+      "timestampMs": 66840,
+      "confidence": 1
+    },
+    {
+      "text": " después",
+      "startMs": 67200,
+      "endMs": 67600,
+      "timestampMs": 67400,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 67640,
+      "endMs": 67680,
+      "timestampMs": 67660,
+      "confidence": 1
+    },
+    {
+      "text": " fermentar,",
+      "startMs": 67760,
+      "endMs": 68640,
+      "timestampMs": 68200,
+      "confidence": 1
+    },
+    {
+      "text": " y",
+      "startMs": 68720,
+      "endMs": 68760,
+      "timestampMs": 68740,
+      "confidence": 1
+    },
+    {
+      "text": " ese",
+      "startMs": 68800,
+      "endMs": 68960,
+      "timestampMs": 68880,
+      "confidence": 1
+    },
+    {
+      "text": " calor",
+      "startMs": 69040,
+      "endMs": 69360,
+      "timestampMs": 69200,
+      "confidence": 1
+    },
+    {
+      "text": " mata",
+      "startMs": 69600,
+      "endMs": 69840,
+      "timestampMs": 69720,
+      "confidence": 1
+    },
+    {
+      "text": " los",
+      "startMs": 69920,
+      "endMs": 70000,
+      "timestampMs": 69960,
+      "confidence": 1
+    },
+    {
+      "text": " probióticos",
+      "startMs": 70080,
+      "endMs": 70640,
+      "timestampMs": 70360,
+      "confidence": 1
+    },
+    {
+      "text": " vivos,",
+      "startMs": 70720,
+      "endMs": 71360,
+      "timestampMs": 71040,
+      "confidence": 1
+    },
+    {
+      "text": " o",
+      "startMs": 71480,
+      "endMs": 71600,
+      "timestampMs": 71540,
+      "confidence": 1
+    },
+    {
+      "text": " vienen",
+      "startMs": 71840,
+      "endMs": 72080,
+      "timestampMs": 71960,
+      "confidence": 1
+    },
+    {
+      "text": " cargadas",
+      "startMs": 72160,
+      "endMs": 72560,
+      "timestampMs": 72360,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 72600,
+      "endMs": 72640,
+      "timestampMs": 72620,
+      "confidence": 1
+    },
+    {
+      "text": " azúcar.",
+      "startMs": 72720,
+      "endMs": 73440,
+      "timestampMs": 73080,
+      "confidence": 1
+    },
+    {
+      "text": " Por",
+      "startMs": 73520,
+      "endMs": 73600,
+      "timestampMs": 73560,
+      "confidence": 1
+    },
+    {
+      "text": " eso",
+      "startMs": 73720,
+      "endMs": 73840,
+      "timestampMs": 73780,
+      "confidence": 1
+    },
+    {
+      "text": " conviene",
+      "startMs": 73920,
+      "endMs": 74240,
+      "timestampMs": 74080,
+      "confidence": 1
+    },
+    {
+      "text": " elegir",
+      "startMs": 74320,
+      "endMs": 74640,
+      "timestampMs": 74480,
+      "confidence": 1
+    },
+    {
+      "text": " fermentos",
+      "startMs": 74720,
+      "endMs": 75200,
+      "timestampMs": 74960,
+      "confidence": 1
+    },
+    {
+      "text": " reales,",
+      "startMs": 75280,
+      "endMs": 75920,
+      "timestampMs": 75600,
+      "confidence": 1
+    },
+    {
+      "text": " que",
+      "startMs": 76000,
+      "endMs": 76080,
+      "timestampMs": 76040,
+      "confidence": 1
+    },
+    {
+      "text": " no",
+      "startMs": 76160,
+      "endMs": 76320,
+      "timestampMs": 76240,
+      "confidence": 1
+    },
+    {
+      "text": " se",
+      "startMs": 76400,
+      "endMs": 76480,
+      "timestampMs": 76440,
+      "confidence": 1
+    },
+    {
+      "text": " calientan",
+      "startMs": 76560,
+      "endMs": 76960,
+      "timestampMs": 76760,
+      "confidence": 1
+    },
+    {
+      "text": " después",
+      "startMs": 77040,
+      "endMs": 77280,
+      "timestampMs": 77160,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 77320,
+      "endMs": 77360,
+      "timestampMs": 77340,
+      "confidence": 1
+    },
+    {
+      "text": " fermentar,",
+      "startMs": 77440,
+      "endMs": 78240,
+      "timestampMs": 77840,
+      "confidence": 1
+    },
+    {
+      "text": " combinando",
+      "startMs": 78320,
+      "endMs": 78800,
+      "timestampMs": 78560,
+      "confidence": 1
+    },
+    {
+      "text": " yogur",
+      "startMs": 78880,
+      "endMs": 79200,
+      "timestampMs": 79040,
+      "confidence": 1
+    },
+    {
+      "text": " natural",
+      "startMs": 79280,
+      "endMs": 79680,
+      "timestampMs": 79480,
+      "confidence": 1
+    },
+    {
+      "text": " con",
+      "startMs": 79840,
+      "endMs": 80000,
+      "timestampMs": 79920,
+      "confidence": 1
+    },
+    {
+      "text": " kéfir",
+      "startMs": 80040,
+      "endMs": 80400,
+      "timestampMs": 80220,
+      "confidence": 1
+    },
+    {
+      "text": " vivo…",
+      "startMs": 80440,
+      "endMs": 81040,
+      "timestampMs": 80740,
+      "confidence": 1
+    },
+    {
+      "text": " que",
+      "startMs": 81080,
+      "endMs": 81120,
+      "timestampMs": 81100,
+      "confidence": 1
+    },
+    {
+      "text": " además",
+      "startMs": 81200,
+      "endMs": 81600,
+      "timestampMs": 81400,
+      "confidence": 1
+    },
+    {
+      "text": " existe",
+      "startMs": 81680,
+      "endMs": 82080,
+      "timestampMs": 81880,
+      "confidence": 1
+    },
+    {
+      "text": " en",
+      "startMs": 82120,
+      "endMs": 82160,
+      "timestampMs": 82140,
+      "confidence": 1
+    },
+    {
+      "text": " versión",
+      "startMs": 82280,
+      "endMs": 82480,
+      "timestampMs": 82380,
+      "confidence": 1
+    },
+    {
+      "text": " de",
+      "startMs": 82560,
+      "endMs": 82640,
+      "timestampMs": 82600,
+      "confidence": 1
+    },
+    {
+      "text": " agua",
+      "startMs": 82720,
+      "endMs": 82960,
+      "timestampMs": 82840,
+      "confidence": 1
+    },
+    {
+      "text": " si",
+      "startMs": 83040,
+      "endMs": 83120,
+      "timestampMs": 83080,
+      "confidence": 1
+    },
+    {
+      "text": " evitás",
+      "startMs": 83160,
+      "endMs": 83440,
+      "timestampMs": 83300,
+      "confidence": 1
+    },
+    {
+      "text": " los",
+      "startMs": 83520,
+      "endMs": 83600,
+      "timestampMs": 83560,
+      "confidence": 1
+    },
+    {
+      "text": " lácteos.",
+      "startMs": 83680,
+      "endMs": 84360,
+      "timestampMs": 84020,
+      "confidence": 1
+    },
+    {
+      "text": " ¿Ya",
+      "startMs": 84560,
+      "endMs": 84720,
+      "timestampMs": 84640,
+      "confidence": 1
+    },
+    {
+      "text": " probaste",
+      "startMs": 84800,
+      "endMs": 85120,
+      "timestampMs": 84960,
+      "confidence": 1
+    },
+    {
+      "text": " kéfir",
+      "startMs": 85200,
+      "endMs": 85520,
+      "timestampMs": 85360,
+      "confidence": 1
+    },
+    {
+      "text": " alguna",
+      "startMs": 85600,
+      "endMs": 85840,
+      "timestampMs": 85720,
+      "confidence": 1
+    },
+    {
+      "text": " vez",
+      "startMs": 85920,
+      "endMs": 86160,
+      "timestampMs": 86040,
+      "confidence": 1
+    },
+    {
+      "text": " o",
+      "startMs": 86400,
+      "endMs": 86480,
+      "timestampMs": 86440,
+      "confidence": 1
+    },
+    {
+      "text": " querés",
+      "startMs": 86560,
+      "endMs": 86880,
+      "timestampMs": 86720,
+      "confidence": 1
+    },
+    {
+      "text": " aprender",
+      "startMs": 86920,
+      "endMs": 87280,
+      "timestampMs": 87100,
+      "confidence": 1
+    },
+    {
+      "text": " a",
+      "startMs": 87307,
+      "endMs": 87333,
+      "timestampMs": 87320,
+      "confidence": 1
+    },
+    {
+      "text": " sumarlo",
+      "startMs": 87360,
+      "endMs": 87680,
+      "timestampMs": 87520,
+      "confidence": 1
+    },
+    {
+      "text": " en",
+      "startMs": 87760,
+      "endMs": 87840,
+      "timestampMs": 87800,
+      "confidence": 1
+    },
+    {
+      "text": " casa?",
+      "startMs": 87880,
+      "endMs": 88240,
+      "timestampMs": 88060,
+      "confidence": 1
+    },
+    {
+      "text": " Guardá",
+      "startMs": 88640,
+      "endMs": 88920,
+      "timestampMs": 88780,
+      "confidence": 1
+    },
+    {
+      "text": " este",
+      "startMs": 88960,
+      "endMs": 89120,
+      "timestampMs": 89040,
+      "confidence": 1
+    },
+    {
+      "text": " video",
+      "startMs": 89200,
+      "endMs": 89600,
+      "timestampMs": 89400,
+      "confidence": 1
+    },
+    {
+      "text": " y",
+      "startMs": 89760,
+      "endMs": 89840,
+      "timestampMs": 89800,
+      "confidence": 1
+    },
+    {
+      "text": " seguinos",
+      "startMs": 89920,
+      "endMs": 90320,
+      "timestampMs": 90120,
+      "confidence": 1
+    },
+    {
+      "text": " en",
+      "startMs": 90360,
+      "endMs": 90400,
+      "timestampMs": 90380,
+      "confidence": 1
+    },
+    {
+      "text": " Nutrir",
+      "startMs": 90480,
+      "endMs": 90800,
+      "timestampMs": 90640,
+      "confidence": 1
+    },
+    {
+      "text": " Salta.",
+      "startMs": 90880,
+      "endMs": 91600,
+      "timestampMs": 91240,
+      "confidence": 1
+    }
+  ],
+  "calidad": {
+    "palabrasGuion": 238,
+    "palabrasVoz": 238,
+    "emparejadas": 238,
+    "parecidas": 238,
+    "cobertura": 100
+  }
+}

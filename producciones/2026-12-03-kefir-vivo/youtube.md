@@ -3,11 +3,11 @@
 > Borrador para subir a mano. No se publica automáticamente. Títulos y kit SEO del prompt del usuario (ajustes marcados ⚠).
 
 ## Títulos
-- **Reels / TikTok:** Parecen pedacitos de coliflor… pero meten hasta 50 CEPAS VIVAS a tu intestino 🥛✨
+- **Reels / TikTok:** Parecen pedacitos de coliflor… pero meten hasta 50 ESPECIES VIVAS a tu intestino 🥛✨
 - **YouTube Shorts:** La trampa de los «fermentos» del súper (y qué pasa en tu cuerpo con el KÉFIR vivo) 🧬🌿
 - **Alternativa:** El poder oculto del KÉFIR vivo: por qué baja la inflamación (Estudio de Stanford) 👀🥛
   ⚠ Lo medido en Stanford fue una dieta rica en fermentados (yogur, kéfir y otros), no el kéfir solo: «por qué **ayuda a bajar** la inflamación» es más fiel.
-- **Portada:** 50 CEPAS VIVAS (⚠ las fuentes dicen «especies»; si cambiás la voz a «especies», usar «50 ESPECIES VIVAS»).
+- **Portada:** 50 ESPECIES VIVAS
 
 ## Descripción
 Estos granitos que parecen coliflor esconden hasta **50 especies de bacterias y levaduras benéficas** trabajando juntas. 🥛🌿

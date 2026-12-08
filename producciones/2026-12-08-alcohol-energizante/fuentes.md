@@ -21,15 +21,15 @@ Consultadas el 2026-12-08. **En esta sesión la red bloquea** cdc.gov, acmt.net 
 ## Afirmaciones del guion y su respaldo
 - «Mezclar alcohol con energizante no te despeja la cabeza» [F1][F3][F4].
 - «solo te convierte en un "borracho despierto"» [F5] (término de la FDA y de la literatura; el enmascaramiento tiene evidencia mixta, ver arriba).
-- «y **hace que tomes hasta tres veces más** sin darte cuenta»: ⚠ **no lo respalda ninguna fuente.** El dato es **3 veces más probabilidad de atracón** [F1] (o de salir del bar con alcoholemia alta [F2]), no tomar el triple de cantidad; además es una asociación observacional. → **Propuesta**: «…y quienes la piden tienen hasta tres veces más riesgo de tomar de más».
+- «y **hace que tomes hasta tres veces más** sin darte cuenta»: ⚠ **no lo respalda ninguna fuente.** El dato es **3 veces más probabilidad de atracón** [F1] (o de salir del bar con alcoholemia alta [F2]), no tomar el triple de cantidad; además es una asociación observacional. → **reemplazo aceptado (2026-12-08)**: «…y quienes la piden tienen hasta tres veces más riesgo de tomar de más».
 - «El alcohol es un depresor del sistema nervioso: cuando tomás de más, te da sueño y pesadez» [F6].
 - «ese cansancio es el freno natural… para avisarte que ya es hora de parar»: metáfora razonable de la sedación del alcohol [F5][F6].
 - «la cafeína bloquea los receptores de adenosina y apaga la sensación de sueño» [F6].
 - «Sentís que recuperaste la energía» [F4] (más sensación de estímulo); «pero tus reflejos y tu coordinación siguen igual de lentos» [F3] (sin mejora objetiva de coordinación ni de tiempo de reacción visual) [F4] (control inhibitorio).
 - «tapar con cinta negra la luz de alerta del tablero»: metáfora del prompt [F5].
 - «la cafeína no acelera ni un segundo el trabajo de tu hígado. Tu nivel de alcohol en sangre sigue siendo exactamente el mismo» [F1][F3] («no reduce la alcoholemia»; en [F3] la alcoholemia no cambió).
-- «estudios de salud pública vieron que quienes mezclan estas dos bebidas tienen tres veces más riesgo de terminar en un exceso grave» [F1][F2] (3 veces más probabilidad de atracón / de salir con alcoholemia ≥ 0,08). «grave» es una lectura fuerte de «atracón»; aceptable porque [F2] mide intoxicación legal. Opcional: «de terminar en un exceso».
-- «además de sumar doble deshidratación»: la CDC nombra la deshidratación entre los riesgos de mezclar [F1]; el alcohol es diurético; el efecto diurético de la cafeína es **leve** y menor en quien la toma seguido. «doble» es una forma de decir que las dos sustancias hacen orinar más. Opcional: «además de sumar más deshidratación».
+- «estudios de salud pública vieron que quienes mezclan estas dos bebidas tienen tres veces más riesgo de terminar en un exceso grave» [F1][F2] (3 veces más probabilidad de atracón / de salir con alcoholemia ≥ 0,08). «grave» es una lectura fuerte de «atracón»; aceptable porque [F2] mide intoxicación legal. → **reemplazo aceptado**: «de terminar en un exceso».
+- «además de sumar doble deshidratación»: la CDC nombra la deshidratación entre los riesgos de mezclar [F1]; el alcohol es diurético; el efecto diurético de la cafeína es **leve** y menor en quien la toma seguido. «doble» es una forma de decir que las dos sustancias hacen orinar más. → **reemplazo aceptado**: «además de sumar más deshidratación».
 - «y exigir el corazón de más» [F7] (energizantes: presión y ritmo; datos directos de la mezcla, escasos).
 
 ## En pantalla
@@ -38,4 +38,4 @@ Consultadas el 2026-12-08. **En esta sesión la red bloquea** cdc.gov, acmt.net 
 - Latas, vasos y botellas genéricos, sin marcas.
 
 ## Afirmaciones descartadas
-- Ninguna por ahora (pendiente la decisión del usuario sobre el gancho).
+- «hace que tomes hasta tres veces más» (sin respaldo; reemplazada).

@@ -206,12 +206,11 @@ const Gancho: React.FC<PropsEscena> = () => {
 // =====================================================================================
 const Triple: React.FC<PropsEscena> = () => {
   const f = useCurrentFrame();
-  const fTomes = useMomento("tomes", 0.18);
+  const fTomes = useMomento("piden", 0.22);
   const fTres = useMomento("tres", 0.42);
   const fVeces = useMomento("veces", 0.58);
-  const fCuenta = useMomento("cuenta", 0.86);
+  const fCuenta = useMomento("riesgo", 0.7);
   const llegadas = [fTomes, fTres, Math.max(fTres + 6, fVeces - 2)];
-  const n = llegadas.filter((l) => f >= l).length;
   const BARRA = 1190;
   return (
     <AbsoluteFill style={{ background: M.fondo }}>
@@ -235,10 +234,11 @@ const Triple: React.FC<PropsEscena> = () => {
           <Estallido key={i} x={250 + i * 290} y={BARRA - 100} desde={l + 7} color={M.ambar} radio={180} semilla={`tr${i}`} />
         ))}
       </Sacudida>
-      <div style={{ position: "absolute", left: 540, top: 420, translate: "-50% -50%", fontFamily: FUENTE_TEXTO, fontWeight: 900, fontSize: 200, color: M.ambar, WebkitTextStroke: "8px #0A1220", textShadow: "0 10px 0 #0A1220, 0 0 40px rgba(255,197,61,0.6)", opacity: n > 0 ? 1 : 0, scale: String(1 + 0.25 * Math.max(0, 1 - (f - llegadas[Math.max(0, n - 1)]) / 6)) }}>
-        ×{Math.max(1, n)}
+      <div style={{ position: "absolute", left: 540, top: 430, translate: "-50% -50%", textAlign: "center", fontFamily: FUENTE_TEXTO, fontWeight: 900, color: M.ambar, WebkitTextStroke: "8px #0A1220", textShadow: "0 10px 0 #0A1220, 0 0 40px rgba(255,197,61,0.6)", ...estiloEntrada(f, fVeces, "pop", 10) }}>
+        <div style={{ fontSize: 200, lineHeight: 1 }}>3×</div>
+        <div style={{ fontSize: 76, color: M.tinta, WebkitTextStroke: "5px #0A1220" }}>RIESGO</div>
       </div>
-      <Pildora texto="SIN DARTE CUENTA 🙈" x={540} y={640} desde={fCuenta} color={M.coral} tamano={48} />
+      <Pildora texto="MÁS RIESGO DE TOMAR DE MÁS ⚠" x={540} y={640} desde={fCuenta} color={M.coral} tamano={44} />
       {llegadas.map((l, i) => (
         <Sfx key={i} archivo="vidrio" en={l + 6} volumen={0.16} duracion={14} />
       ))}
@@ -606,7 +606,7 @@ const Riesgo: React.FC<PropsEscena> = () => {
           <Sello texto="3×" x={600} y={BASE - 560} desde={fTres + 10} color={M.coral} tamano={120} rot={-8} />
           <Estallido x={780} y={BASE - 630} desde={fTres + 10} color={M.coral} radio={300} />
         </Sacudida>
-        <Pildora texto="exceso grave ⚠" x={300} y={760} desde={fExceso} color={M.ambar} tamano={36} />
+        <Pildora texto="exceso ⚠" x={300} y={760} desde={fExceso} color={M.ambar} tamano={36} />
       </Panel>
       <Sfx archivo="pop" en={8} volumen={0.14} />
       <Sfx archivo="ascensor" en={Math.max(fMezclan, fTres - 14)} volumen={0.12} duracion={24} />

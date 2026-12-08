@@ -26,7 +26,7 @@ const enPj = (x: number, top: number, u: P2): P2 => [x + u[0] * K, top + (u[1] +
 const dePj = (x: number, top: number, p: P2): P2 => [(p[0] - x) / K, (p[1] - top) / K - 40];
 const VERDE = "142,224,90";
 const AMARILLO_RGB = "255,210,63";
-const AMIGO = { ojosRojos: 0, pelo: "#B4602A", gorra: "#E8505B", barba: false, ropa: { base: "#2FBF9B", sombra: "#1F8F72", luz: "#62DDBE" } };
+export const AMIGO = { ojosRojos: 0, pelo: "#B4602A", gorra: "#E8505B", barba: false, ropa: { base: "#2FBF9B", sombra: "#1F8F72", luz: "#62DDBE" } };
 
 // Panel de «pausa» con fondo azul oscuro espacial.
 const PanelEspacio: React.FC<{ o: number; acento?: string; children: React.ReactNode }> = ({ o, acento = "77,212,236", children }) => (

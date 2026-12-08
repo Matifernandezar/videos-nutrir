@@ -294,3 +294,28 @@ export const MesaBistro: React.FC<{ x: number; y: number; ancho?: number; piso?:
     </svg>
   );
 };
+
+// Guirnalda de lamparitas colgada de `desde` a `hasta` (pantalla) con `comba` (cuánto cuelga). Titilan suave.
+export const Guirnalda: React.FC<{ desde: [number, number]; hasta: [number, number]; comba?: number; cantidad?: number; colores?: string[]; brillo?: number }> = ({ desde, hasta, comba = 90, cantidad = 12, colores = ["#FFD27A", "#FF8FB1", "#8FE3FF", "#B6F23E"], brillo = 1 }) => {
+  const f = useCurrentFrame();
+  const punto = (u: number): [number, number] => [desde[0] + (hasta[0] - desde[0]) * u, desde[1] + (hasta[1] - desde[1]) * u + comba * 4 * u * (1 - u)];
+  const d = Array.from({ length: 31 }, (_, i) => punto(i / 30)).map((p, i) => `${i ? "L" : "M"} ${p[0].toFixed(1)} ${p[1].toFixed(1)}`).join(" ");
+  return (
+    <svg width={1080} height={1920} style={{ position: "absolute", inset: 0, overflow: "visible", pointerEvents: "none" }}>
+      <path d={d} stroke="#1A1410" strokeWidth={4} fill="none" />
+      {Array.from({ length: cantidad }, (_, i) => {
+        const [x, y] = punto((i + 0.5) / cantidad);
+        const c = colores[i % colores.length];
+        const luz = brillo * (0.7 + 0.3 * Math.sin(f / 9 + i * 1.9));
+        return (
+          <g key={i} transform={`translate(${x} ${y})`}>
+            <circle cx={0} cy={22} r={34} fill={c} opacity={0.22 * luz} />
+            <rect x={-6} y={0} width={12} height={10} rx={2} fill="#3A3A40" />
+            <ellipse cx={0} cy={22} rx={10} ry={14} fill={c} opacity={0.55 + 0.45 * luz} />
+            <ellipse cx={-3} cy={17} rx={3} ry={5} fill="#FFFFFF" opacity={0.7} />
+          </g>
+        );
+      })}
+    </svg>
+  );
+};

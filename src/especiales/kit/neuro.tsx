@@ -290,3 +290,41 @@ export const Mascara: React.FC<{ x: number; y: number; ancho?: number; rot?: num
     </svg>
   );
 };
+
+// ---------- cafeína, adenosina y etanol (para `MoleculaBolas`) ----------
+// Cafeína (1,3,7-trimetilxantina) y adenosina comparten el núcleo de purina (mismas coordenadas): por eso la cafeína
+// «encaja» en el receptor de adenosina y lo tapa sin activarlo. Sin hidrógenos (esqueleto + heteroátomos), salvo el etanol.
+// Núcleo de purina común (hexágono a la izquierda, pentágono a la derecha).
+const PURINA: Record<string, P2> = {
+  n1: [-104, -30], c2: [-104, 30], n3: [-52, 60], c4: [0, 30], c5: [0, -30], c6: [-52, -60], n7: [57, -48.5], c8: [92, 0], n9: [57, 48.5],
+};
+export const CAFEINA_ATOMOS: Atomo[] = [
+  { id: "n1", el: "N", p: PURINA.n1 }, { id: "c2", el: "C", p: PURINA.c2 }, { id: "n3", el: "N", p: PURINA.n3 }, { id: "c4", el: "C", p: PURINA.c4 },
+  { id: "c5", el: "C", p: PURINA.c5 }, { id: "c6", el: "C", p: PURINA.c6 }, { id: "n7", el: "N", p: PURINA.n7 }, { id: "c8", el: "C", p: PURINA.c8 }, { id: "n9", el: "N", p: PURINA.n9 },
+  { id: "o2", el: "O", p: [-156, 60] }, { id: "o6", el: "O", p: [-52, -120] },
+  { id: "me1", el: "C", p: [-156, -60] }, { id: "me3", el: "C", p: [-52, 120] }, { id: "me7", el: "C", p: [76, -105.5] },
+];
+export const CAFEINA_ENLACES: Enlace[] = [
+  ["n1", "c2"], ["c2", "n3"], ["n3", "c4"], ["c4", "c5", 2], ["c5", "c6"], ["c6", "n1"], ["c5", "n7"], ["n7", "c8"], ["c8", "n9", 2], ["n9", "c4"],
+  ["c2", "o2", 2], ["c6", "o6", 2], ["n1", "me1"], ["n3", "me3"], ["n7", "me7"],
+];
+// Adenosina = adenina (purina con NH2) + ribosa. Centrada (corrida −30, −70 respecto de la purina de la cafeína).
+const AD = (p: P2): P2 => [p[0] - 30, p[1] - 70];
+export const ADENOSINA_ATOMOS: Atomo[] = [
+  ...(["n1", "c2", "n3", "c4", "c5", "c6", "n7", "c8", "n9"] as const).map((id) => ({ id, el: (id[0] === "n" ? "N" : "C") as "N" | "C", p: AD(PURINA[id]) })),
+  { id: "n6", el: "N", p: AD([-52, -120]) },
+  { id: "c1r", el: "C", p: AD([75.7, 105.5]) }, { id: "c2r", el: "C", p: AD([135.2, 98.1]) }, { id: "c3r", el: "C", p: AD([160.6, 152.4]) },
+  { id: "c4r", el: "C", p: AD([116.8, 193.4]) }, { id: "o4r", el: "O", p: AD([64.3, 164.4]) },
+  { id: "o2r", el: "O", p: AD([163.2, 47.3]) }, { id: "o3r", el: "O", p: AD([217.6, 163.4]) }, { id: "c5r", el: "C", p: AD([123.9, 251]) }, { id: "o5r", el: "O", p: AD([178, 281]) },
+];
+export const ADENOSINA_ENLACES: Enlace[] = [
+  ["n1", "c2"], ["c2", "n3", 2], ["n3", "c4"], ["c4", "c5", 2], ["c5", "c6"], ["c6", "n1", 2], ["c5", "n7"], ["n7", "c8", 2], ["c8", "n9"], ["n9", "c4"],
+  ["c6", "n6"], ["n9", "c1r"], ["c1r", "c2r"], ["c2r", "c3r"], ["c3r", "c4r"], ["c4r", "o4r"], ["o4r", "c1r"], ["c2r", "o2r"], ["c3r", "o3r"], ["c4r", "c5r"], ["c5r", "o5r"],
+];
+export const ATOMOS_RIBOSA = ["c1r", "c2r", "c3r", "c4r", "o4r", "o2r", "o3r", "c5r", "o5r"];
+// Etanol (CH3–CH2–OH) con sus hidrógenos.
+export const ETANOL_ATOMOS: Atomo[] = [
+  { id: "c1", el: "C", p: [-55, 15] }, { id: "c2", el: "C", p: [0, -15] }, { id: "o", el: "O", p: [55, 15] }, { id: "ho", el: "H", p: [98, -12] },
+  { id: "h1a", el: "H", p: [-100, -10] }, { id: "h1b", el: "H", p: [-82, 58] }, { id: "h1c", el: "H", p: [-30, 60] }, { id: "h2a", el: "H", p: [-24, -60] }, { id: "h2b", el: "H", p: [26, -60] },
+];
+export const ETANOL_ENLACES: Enlace[] = [["c1", "c2"], ["c2", "o"], ["o", "ho"], ["c1", "h1a"], ["c1", "h1b"], ["c1", "h1c"], ["c2", "h2a"], ["c2", "h2b"]];

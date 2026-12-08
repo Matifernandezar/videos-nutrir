@@ -20,3 +20,5 @@ export * from "./bano";
 export * from "./rebote";
 export * from "./hongos";
 export * from "./neuro";
+export * from "./bebidas";
+export * from "./tablero";

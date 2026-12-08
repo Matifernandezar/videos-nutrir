@@ -636,7 +636,7 @@ const Corazon: React.FC<PropsEscena> = () => {
         <Pildora texto="💧 alcohol + 💧 cafeína" x={540} y={240} desde={fDeshidratacion} color={M.celeste} tamano={38} />
         <CorazonRitmo x={540} y={880} fase={fase} tam={360} o={tramo(f, 0, 10)} />
         {f >= fCorazon ? <Ondas x={540} y={880} desde={fCorazon} color="255,94,91" radio={300} /> : null}
-        <Electro x={540} y={1110} ancho={760} o={tramo(f, 4, 14)} velocidad={f >= fCorazon ? 7 : 3} />
+        <Electro x={160} y={1110} ancho={760} o={tramo(f, 4, 14)} velocidad={f >= fCorazon ? 7 : 3} />
         <Pildora texto="❤️ CORAZÓN EXIGIDO ⚠" x={540} y={1290} desde={fCorazon} color={M.coral} tamano={44} />
       </Panel>
       <Sfx archivo="gota" en={fDeshidratacion} volumen={0.18} />

@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-08-alcohol-energizante",
+  "formato": "short",
+  "mostrarSubtitulos": true,
+  "mostrarGuias": false,
+  "marcaDeAgua": true,
+  "acabado": true,
+  "subtitulosBanda": true,
+  "transiciones": "barrido",
+  "escenas": [
+    { "id": "gancho", "tipo": "animada", "componente": "energizante/gancho", "narracion": "Mezclar alcohol con energizante no te despeja la cabeza: solo te convierte en un «borracho despierto»…" },
+    { "id": "triple", "tipo": "animada", "componente": "energizante/triple", "narracion": "y hace que tomes hasta tres veces más sin darte cuenta.", "transicion": "corte" },
+    { "id": "error", "tipo": "animada", "componente": "energizante/error", "narracion": "El error está en creer que uno anula al otro.", "transicion": "corte" },
+    { "id": "depresor", "tipo": "animada", "componente": "energizante/depresor", "narracion": "El alcohol es un depresor del sistema nervioso: cuando tomás de más, te da sueño y pesadez.", "transicion": "zoom" },
+    { "id": "freno", "tipo": "animada", "componente": "energizante/freno", "narracion": "Y aunque moleste, ese cansancio es el freno natural que usa tu cuerpo para avisarte que ya es hora de parar.", "transicion": "corte" },
+    { "id": "cafeina", "tipo": "animada", "componente": "energizante/cafeina", "narracion": "Cuando le sumás un energizante cargado de cafeína, pasa algo engañoso: la cafeína bloquea los receptores de adenosina y apaga la sensación de sueño.", "transicion": "zoom" },
+    { "id": "energia", "tipo": "animada", "componente": "energizante/energia", "narracion": "Sentís que recuperaste la energía, pero tus reflejos y tu coordinación siguen igual de lentos.", "transicion": "barrido" },
+    { "id": "cinta", "tipo": "animada", "componente": "energizante/cinta", "narracion": "Es como tapar con cinta negra la luz de alerta del tablero del auto: el problema sigue ahí, pero vos dejás de verlo.", "transicion": "zoom" },
+    { "id": "higado", "tipo": "animada", "componente": "energizante/higado", "narracion": "Peor todavía: la cafeína no acelera ni un segundo el trabajo de tu hígado. Tu nivel de alcohol en sangre sigue siendo exactamente el mismo.", "transicion": "barrido" },
+    { "id": "riesgo", "tipo": "animada", "componente": "energizante/riesgo", "narracion": "Por eso estudios de salud pública vieron que quienes mezclan estas dos bebidas tienen tres veces más riesgo de terminar en un exceso grave,", "transicion": "barrido" },
+    { "id": "corazon", "tipo": "animada", "componente": "energizante/corazon", "narracion": "además de sumar doble deshidratación y exigir el corazón de más.", "transicion": "corte" },
+    { "id": "alarma", "tipo": "animada", "componente": "energizante/alarma", "narracion": "No te despierta: solo te apaga la alarma.", "transicion": "zoom" },
+    { "id": "cta", "tipo": "animada", "componente": "energizante/cta", "narracion": "Mandáselo a ese amigo que siempre pide esa mezcla", "transicion": "corte" },
+    { "id": "redes", "tipo": "animada", "componente": "energizante/redes", "narracion": "y seguinos en Plato Lógico.", "transicion": "barrido" }
+  ]
+}
